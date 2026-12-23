@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; connect-src 'self'">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
@@ -336,7 +336,62 @@ body:has(dialog[open]){overflow:hidden}
 
 .edition{display:inline-flex;gap:6px;align-items:center;color:#52617b;font-size:.875rem}.edition svg{flex:none}@media(max-width:400px){.edition svg{display:none}.edition{font-size:.8rem}}
 
-.fallback{padding:28px 0}.fallback h2{margin:25px 0 12px}.fallback h3{margin:14px 0 4px}.fallback li{margin:9px 0}.fallback a{color:var(--blue)}.fallback ol{padding-left:24px}</style></head>
+.fallback{padding:28px 0}.fallback h2{margin:25px 0 12px}.fallback h3{margin:14px 0 4px}.fallback li{margin:9px 0}.fallback a{color:var(--blue)}.fallback ol{padding-left:24px}
+/* Live Research Pulse */
+.live-pulse{margin:8px 0 28px;padding:22px 24px 18px;border:1px solid #dbe4f5;border-radius:16px;background:linear-gradient(125deg,#f8fbff,#fff 65%);box-shadow:0 8px 28px rgba(31,64,125,.055)}
+.live-top,.live-meta,.live-activity-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.live-kicker{font-size:.78rem;letter-spacing:.14em;font-weight:700;color:#49618e}
+.live-indicator{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:#58708f}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#269b70;box-shadow:0 0 0 0 rgba(38,155,112,.35);animation:livepulse 2s infinite}
+@keyframes livepulse{70%{box-shadow:0 0 0 8px rgba(38,155,112,0)}100%{box-shadow:0 0 0 0 rgba(38,155,112,0)}}
+.live-card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(220px,.8fr);gap:28px;padding:18px 0 14px}
+.live-card h3{font-family:var(--serif);font-size:1.55rem;margin:7px 0}
+.live-card p{line-height:1.75;margin:7px 0;color:#34445f}
+.live-card .live-label{font-size:.76rem;letter-spacing:.08em;color:#71809a;font-weight:700;margin-top:12px}
+.live-state{display:inline-flex;border:1px solid #e4c98e;background:#fff9e9;color:#805a12;padding:4px 9px;border-radius:30px;font-size:.77rem}
+.live-stage{margin:10px 0 5px;display:flex;flex-wrap:wrap;gap:6px}
+.live-stage span{font-size:.76rem;padding:5px 8px;border-radius:6px;background:#eef2f8;color:#65728a}
+.live-stage span.done{background:#e7f4ee;color:#26734e}
+.live-stage span.active{background:#eaf0ff;color:#2854bc;font-weight:650}
+.live-actions{display:flex;gap:14px;align-items:center;margin-top:12px}
+.live-controls{display:flex;gap:8px;align-items:center}
+.live-controls button{border:1px solid #d9e2f2;border-radius:50%;width:30px;height:30px;color:#526482}
+.live-side{border-left:1px solid #e1e8f3;padding-left:22px}
+.live-activity{border-top:1px solid #e6ebf3;padding-top:13px;margin-top:5px}
+.live-activity-head{margin-bottom:6px}
+.live-activity-head h3{font-size:1rem;margin:0}
+.live-activity-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.live-activity-item{padding:10px 11px;border-radius:9px;background:#fff;border:1px solid #e8edf5;min-width:0}
+.live-activity-item time{display:block;color:#73819a;font-size:.75rem;margin-bottom:5px}
+.live-activity-item b{display:block;font-size:.78rem;color:#3156a5;margin-bottom:4px}
+.live-activity-item p{font-size:.83rem;line-height:1.55;margin:0;color:#4d5c73}
+.live-foot{display:flex;justify-content:space-between;gap:10px;color:#8390a4;font-size:.75rem;margin-top:12px}
+.live-foot .stale{color:#a66a25}
+@media(max-width:850px){.live-card{grid-template-columns:1fr;gap:12px}.live-side{border-left:0;border-top:1px solid #e1e8f3;padding:14px 0 0}.live-activity-list{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.live-pulse{padding:16px}.live-activity-list{grid-template-columns:1fr}.live-foot{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.live-dot{animation:none}}
+#projects{scroll-margin-top:90px;overflow-wrap:anywhere}
+#projects h2{margin:4px 0;font-size:21px}
+#projects .live-dot{animation:none;background:#a3adc1}
+#projects.online .live-dot{animation:livepulse 2s infinite;background:#219968}
+#projects .live-stage{display:grid;gap:0;margin:0}
+.live-stage div{position:relative;padding:6px 0 6px 26px;color:#697991;font-size:14px}
+.live-stage div:before{content:"";position:absolute;left:5px;top:0;height:100%;width:2px;background:#dce5f6}
+.live-stage div:first-child:before{top:50%;height:50%}
+.live-stage div:last-child:before{height:50%}
+.live-stage div:after{content:"";position:absolute;left:0;top:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:#dce5f6}
+.live-stage .done:after{background:#2d55d8}
+.live-stage .active:after{background:#c27814;box-shadow:0 0 0 5px #f9ebd5}
+.live-stage .active{font-weight:700;color:#965008}
+.live-activity-item{transition:background .6s}
+.live-activity-item.current{background:#eaf0ff;border-color:#adc3fa;box-shadow:inset 0 3px #305ad9}
+.live-actions,.live-top,.live-meta,.live-activity-head{flex-wrap:wrap}
+.live-actions a{color:#264cc9;font-weight:600}
+.live-controls button{cursor:pointer}
+#projects .live-foot{color:#516381}
+#projects .live-activity-item time{color:#566480}
+@media(prefers-reduced-motion:reduce){#projects.online .live-dot{animation:none}}
+</style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
 <header><div class="wrap header-inner">
@@ -1378,18 +1433,50 @@ function itemLink(what,id,str){
 function dataList(filter){
  return portfolio.datasets.filter(x=>filter==='全部'||x.species===filter).map(x=>'<button class="resource" data-dataset="'+x.id+'"><span class="species">'+x.species+'</span><span class="dataset-title">'+safe(x.name)+'</span><span class="type">'+safe(x.type)+'</span><span class="plus" aria-hidden="true">+</span></button>').join('');
 }
+
+let liveFeed={"updated_at": "2026-12-22T17:07:42+08:00", "refresh_seconds": 60, "carousel_seconds": 8, "projects": [{"id": "A01-R01", "title": "衰老有记忆吗？", "status": "HOLD · 暂缓确证", "phase": "稳健性检验", "summary": "DRiDO 小鼠早期虚弱评分顺序的预测增益对分组方式敏感，尚无稳定的历史顺序增益证据。", "latest": "完成第二套算法复算，并构造无生物学记忆的测量误差模拟反例。", "next": "获取同日重复评分，估计测量误差，再决定是否进入确证分析。", "stage": "假说与查新 ✓　数据审计 ✓　开发分析 ✓　稳健性检验进行中　独立验证待启动", "detail": "#project/A01-R01", "milestones": [{"name": "假说与查新", "state": "done"}, {"name": "数据核对", "state": "done"}, {"name": "开发集分析", "state": "done"}, {"name": "稳健性检验", "state": "active"}, {"name": "独立验证", "state": "pending"}, {"name": "论文决策", "state": "pending"}]}], "activities": [{"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "研究决策", "text": "按繁育世代划分后增益反转，暂缓确证。"}, {"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "追加模拟", "text": "即使没有生物学记忆，测量误差也可能产生正增益。"}, {"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "数值复核", "text": "两套实现的最大绝对差为 1.24 × 10⁻⁸。"}, {"date": "2026-12-22T17:02:52+08:00", "project": "A01-R01", "type": "分析代码", "text": "实现分组交叉验证和逐组删除分析。"}, {"date": "2026-12-22T17:01:44+08:00", "project": "A01-R01", "type": "研究设计", "text": "预先记录顺序对照方案，保留 G28 组用于后续验证。"}]};
+let li=0,ai=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,cycle,poll,epoch=0;
+function livePulseMarkup(){return `<div class="live-top"><div><div class="live-kicker">LIVE RESEARCH PULSE</div><h2>在研项目</h2></div><div class="live-indicator"><i class="live-dot"></i><span id="sync">正在连接</span></div></div>
+<div id="feature"></div><div class="live-activity"><div class="live-activity-head"><h3>最近科研动态</h3><div class="live-controls"><button id="prevP" aria-label="上一项">‹</button><button id="pauseP"></button><button id="nextP" aria-label="下一项">›</button></div></div><div id="recent" class="live-activity-list"></div></div><div class="live-foot"><span>北京时间 · 活动按提交时间记录</span><span>每 60 秒检查更新</span></div>`}
+function paintPulse(){
+ const p=liveFeed.projects[li],id=safe(p.id),has=runs.some(r=>r.id===p.id);
+ const log=has?path('log',id):'#recent';
+ $('#feature').innerHTML=`<article class="live-card"><div><div class="live-meta"><span class="mono">${id}　/　${safe(p.phase)}</span><span class="live-state">${safe(p.status)}</span></div><h3><a href="${log}">${safe(p.title)}</a></h3><p>${safe(p.summary||p.latest)}</p><div class="live-label">最近进展</div><p>${safe(p.latest)}</p><div class="live-label">下一步</div><p>${safe(p.next)}</p><div class="live-actions">${has?'<a href="'+log+'">完整研究日志 →</a><a href="'+path('project',id)+'">课题详情</a><button class="textlink" data-run="'+id+'" data-decision>决策依据</button>':'<button class="textlink" id="moreP">项目活动记录 →</button>'}</div></div><aside class="live-side"><div class="live-label">研究阶段</div><div class="live-stage">${p.milestones.map(m=>'<div class="'+safe(m.state)+'">'+safe(m.name)+(m.state==='done'?' ✓':m.state==='active'?' · 当前':'')+'</div>').join('')}</div></aside></article>`;
+ if(!has)$('#moreP').onclick=()=>openRecord(id,p.title,liveFeed.activities.filter(a=>a.project===p.id).map(a=>'<p>'+safe(a.date)+' '+safe(a.text)+'</p>').join('')||'<p>暂无记录</p>');
+ $('#recent').innerHTML=liveFeed.activities.slice(0,5).map((a,i)=>`<article class="live-activity-item ${i===ai?'current':''}"><time>${safe(new Date(a.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'}))}</time><b>${safe(a.type)} · ${safe(a.project)}</b><p>${safe(a.text)}</p></article>`).join('');
+}
+function stepPulse(n){
+ const count=liveFeed.projects.length,len=Math.min(5,liveFeed.activities.length)||1;
+ li=(li+n+count)%count;ai=(ai+n+len)%len;
+ if(count>1)paintPulse();else document.querySelectorAll('#recent article').forEach((a,i)=>a.classList.toggle('current',i===ai))
+}
+function startLiveDashboard(){
+ clearInterval(cycle);clearInterval(poll);const token=++epoch;
+ const el=$('#projects');if(!el||!$('#sync'))return;
+ const pause=$('#pauseP'),label=()=>{pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'播放轮播':'暂停轮播')};
+ pause.onclick=()=>{paused=!paused;label()};label();
+ $('#prevP').onclick=()=>stepPulse(-1);$('#nextP').onclick=()=>stepPulse(1);paintPulse();
+ async function syncPulse(){
+ try{
+ const res=await fetch('./research-live.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+ if(!res.ok)throw Error();
+ const d=await res.json();
+ if(token!==epoch)return;
+ if(!Array.isArray(d.projects)||!d.projects.length||!d.projects.every(p=>/^[\w-]+$/.test(p.id)&&p.title&&p.next&&p.milestones.every(m=>m.name))||!d.activities.every(a=>a.text&&Number.isFinite(Date.parse(a.date))))throw Error();
+ d.activities.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+ if(JSON.stringify(d)!==JSON.stringify(liveFeed)){liveFeed=d;li=ai=0;paintPulse()}
+ el.classList.add('online');$('#sync').textContent='LIVE · 已同步 '+new Date().toLocaleTimeString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false})
+ }catch(e){if(token===epoch){el.classList.remove('online');$('#sync').textContent='连接不可用 · 最近快照'}}
+ }
+ syncPulse();poll=setInterval(syncPulse,60000);
+ cycle=setInterval(()=>{if(!paused&&!document.hidden&&!$('#feature').contains(document.activeElement)&&!$('#details').open)stepPulse(1)},8000)
+}
 function portfolioHome(){
  species='全部';
  const {datasets,projects,questions,files}=portfolio;
  const jumps=[['questions',questions.length,'关键问题'],['datasets',datasets.length,'公共数据'],['projects',projects.length,'在研项目']];
  return '<section class="overview-hero"><div><h1>健康长寿研究总览</h1><p class="aim">如何延缓功能衰退，让人们更长久地保持独立生活的能力？</p><div class="jumps">'+jumps.map(([id,n,label])=>'<button data-jump="'+id+'"><b>'+n+'</b>'+label+'</button>').join('')+'</div></div><div id="art" aria-hidden="true"></div></section>'+
- '<section id="projects" class="project-list" tabindex="-1"><div class="topic-head"><h2>在研项目</h2><span class="metadata">'+icon('calendar',16)+' 更新于 '+date(files.checked)+'</span></div>'+
- projects.map(p=>{
-  let r=runs.find(e=>e.id===p.run);
-  return '<article class="project-row"><div class="project-name"><div class="eyebrow"><span class="mono run">'+r.id+'</span><span class="status '+r.route+'">'+(r.route==='HOLD'?icon('pause',14):'')+r.status+'</span></div><h3><a href="'+path('project',r.id)+'">'+safe(r.title)+'</a></h3></div>'+
-   '<div class="progress"><p><b>本轮结果</b><span>'+safe(p.result)+'</span></p><p><b>下一步</b><span>'+safe(p.action)+'</span></p></div>'+
-   '<div class="project-links"><a class="btn primary" href="'+path('project',r.id)+'">'+icon('book')+'课题详情</a><button class="textlink" data-run="'+r.id+'" data-decision>决策依据</button></div></article>'
- }).join('')+'</section>'+
+ '<section id="projects" tabindex="-1" class="live-pulse">'+livePulseMarkup()+'</section>'+
  '<div class="home-columns"><section id="questions" class="catalog" tabindex="-1"><div class="topic-head"><h2>健康长寿研究的关键未解问题</h2></div><p class="deck">按科学主题整理，展开可查研究思路和代表文献</p><div class="topics">'+
  questions.map(q=>'<button class="topic" data-question="'+q.id+'"><span class="discipline">'+q.area+'</span><span class="question-label"><b>'+safe(q.title)+'</b><span>'+safe(q.summary)+'</span></span><span class="plus" aria-hidden="true">+</span></button>').join('')+
  '</div></section><section id="datasets" class="catalog" tabindex="-1"><div class="topic-head"><h2>已获取的公共数据</h2><button class="textlink" data-inventory>数据说明</button></div>'+
@@ -1655,8 +1742,9 @@ document.addEventListener('click',e=>{
  if('reset'in d){query='';filter='全部';$('#query').value='';files();$('#query').focus()}
 });
 document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&$('#expand'))$('#expand').textContent=$('details:not([open])')?'全部展开':'全部收起'},true);
-window.addEventListener('hashchange',render);
+window.addEventListener('hashchange',()=>{render();startLiveDashboard()});
 render();
+startLiveDashboard();
 
 </script>
 <script type="text/plain" id="font-license">Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
