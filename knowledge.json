@@ -8,7 +8,63 @@
       "topics": [
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Cassandra O Blew",
+        "Michael R Duggan",
+        "Dimitrios Tsitsipatis",
+        "Gabriela T Gomez",
+        "Zulema Rodriguez-Hernandez",
+        "Luke C Pilling",
+        "Jingsha Chen",
+        "Eva Jacobsen",
+        "Heather E Dark",
+        "Yifei Lu",
+        "Shannon M Drouin",
+        "Cassandra M Joynes",
+        "Minhao Yao",
+        "Murat Bilgel",
+        "Abhay Moghekar",
+        "Qu Tian",
+        "Julián Candia",
+        "Mary Kaileh",
+        "Aditi Gupta",
+        "Krystyna Mazan-Mamczarz",
+        "Myriam Gorospe",
+        "Alexey Lyashkov",
+        "Yevgeniya Lukyanenko",
+        "Mika Kivimaki",
+        "Philipp Frank",
+        "Lori L Jennings",
+        "Valborg Gudmundsdottir",
+        "Vilmundur Gudnason",
+        "Lenore J Launer",
+        "Naoto Kaneko",
+        "Shintaro Kato",
+        "Makio Furuichi",
+        "Masaki Shibayama",
+        "Masahisa Katsuno",
+        "Keita Hiraga",
+        "Yukiko Nishita",
+        "Rei Otsuka",
+        "James R Pike",
+        "Mary R Rooney",
+        "Pascal Schlosser",
+        "Yuhan Cui",
+        "Guray Erus",
+        "Christos Davatzikos",
+        "Rebecca F Gottesman",
+        "Iwao Waga",
+        "Priya Palta",
+        "Christie Ballantyne",
+        "Michael Griswold",
+        "Zhonghua Liu",
+        "Luigi Ferrucci",
+        "Allison B Herman",
+        "Keenan A Walker"
+      ],
+      "keywords": [],
+      "abbr": "Sci Adv"
     },
     {
       "doi": "10.1038/s42255-026-01660-3",
@@ -18,7 +74,22 @@
       "topics": [
         "衰老测量"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Diana Romenskaja-Avgul",
+        "Deimantė Stakelytė",
+        "Audrius Laurynėnas",
+        "Eimantas Ramonas",
+        "Rūta Zabitaitė",
+        "Simona Cibulskė",
+        "Sigita Danilevičienė",
+        "Rapolas Danilevičius",
+        "Kristina Ratautė",
+        "Marius Dagys",
+        "Dalius Ratautas"
+      ],
+      "keywords": [],
+      "abbr": "Nat Metab"
     },
     {
       "doi": "10.1038/s42255-026-01537-5",
@@ -29,7 +100,43 @@
         "衰老测量",
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Maria M Trętowicz",
+        "Angelique M L Scantlebery",
+        "Bauke V Schomakers",
+        "Kaan D Eroğlu",
+        "Michel van Weeghel",
+        "Vera Spek",
+        "Kasper T Vinten",
+        "Luc Legon",
+        "Evrim Coskun",
+        "Fernando Millan-Domingo",
+        "Gloria Olaso-Gonzalez",
+        "Maria Carmen Gomez-Cabrera",
+        "Silvia Montoro-García",
+        "Clara Noguera-Navarro",
+        "André B P van Kuilenburg",
+        "Sofia Moco",
+        "Juliette C van Hattum",
+        "Harald T Jørstad",
+        "Mohammed Benali",
+        "Jantine van der Helder",
+        "Esmee J M Biersteker",
+        "Maheswary Muniandy",
+        "Kirsi H Pietiläinen",
+        "Eija Pirinen",
+        "P Eline Slagboom",
+        "Marian Beekman",
+        "Joris Deelen",
+        "Rubén Zapata-Pérez",
+        "Peter J M Weijs",
+        "Michael Tieland",
+        "Georges E Janssens",
+        "Riekelt H Houtkooper"
+      ],
+      "keywords": [],
+      "abbr": "Nat Metab"
     },
     {
       "doi": "10.1111/acel.70397",
@@ -40,7 +147,25 @@
         "健康寿命",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Gabin Drouard",
+        "M Austin Argentieri",
+        "Aino Heikkinen",
+        "Miina Ollikainen",
+        "Jaakko Kaprio"
+      ],
+      "keywords": [
+        "Obesity",
+        "Proteomics",
+        "Interactions",
+        "Nonlinearity",
+        "Epigenetics",
+        "body mass index",
+        "Biological Aging",
+        "Weight Change"
+      ],
+      "abbr": "Aging Cell"
     },
     {
       "doi": "10.1111/acel.70362",
@@ -52,7 +177,29 @@
         "遗传与多组学",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Xueqing Jia",
+        "Hongwei Chen",
+        "Liming Zhang",
+        "Jingyun Zhang",
+        "Yuyang Zheng",
+        "Weicheng Wu",
+        "Xuehui Sun",
+        "Xiaoyan Jiang",
+        "Yin Yao",
+        "Li Jin",
+        "Xiaofeng Wang",
+        "Zuyun Liu"
+      ],
+      "keywords": [
+        "Longitudinal study",
+        "Epigenetic Clock",
+        "Dna Methylation Variability",
+        "Aging Heterogeneity",
+        "Organ Systems Aging"
+      ],
+      "abbr": "Aging Cell"
     },
     {
       "doi": "10.1111/acel.70353",
@@ -63,7 +210,20 @@
         "个体差异",
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Shabnam Salimi",
+        "Daniel Raftery",
+        "Luigi Ferrucci"
+      ],
+      "keywords": [
+        "Genomics",
+        "Epigenetics",
+        "Organ Aging",
+        "Heterogeneity Of Aging",
+        "Health Octo Tool"
+      ],
+      "abbr": "Aging Cell"
     },
     {
       "doi": "10.1016/j.cell.2026.04.025",
@@ -74,7 +234,133 @@
         "衰老测量",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jiaming Li",
+        "Beier Jiang",
+        "Wei Zhang",
+        "Junwei Hao",
+        "Zhili Liu",
+        "Qianzhao Ji",
+        "Yandong Zheng",
+        "Xiaoyong Lu",
+        "Zikai Zheng",
+        "Shuai Ma",
+        "Yanlin Fan",
+        "Dan-Dan Gao",
+        "Xiao-Wen Hou",
+        "Jing Li",
+        "Jiazhen Tang",
+        "Yaobin Jing",
+        "Lingling Geng",
+        "Ruochen Wu",
+        "Baohu Zhang",
+        "Shuhui Sun",
+        "Yusheng Cai",
+        "Kaowen Yan",
+        "Muzhao Xiong",
+        "Chen Dong",
+        "Xibo Ma",
+        "Gang Xu",
+        "Zhejun Ji",
+        "Haoteng Yan",
+        "Quan Zheng",
+        "Honghao Huang",
+        "Li Zhang",
+        "Junming Li",
+        "Mengmeng Jiang",
+        "Liu-Jun Xu",
+        "Yifan Chen",
+        "Geyue Qu",
+        "Wan Lei",
+        "Hengchao Wang",
+        "Jun Ping",
+        "Jia Zhou",
+        "Ming Yi",
+        "Mingjin Jiang",
+        "Ying Jing",
+        "Wei-Dong Ye",
+        "Xiao Zhang",
+        "Xi Chu",
+        "Yuting He",
+        "Qian Zhao",
+        "Qi Wu",
+        "Meiling He",
+        "Lina Ma",
+        "Peng Liu",
+        "Liyun Zhao",
+        "Qiao-Cheng Zhai",
+        "Jun Qin",
+        "Jie Lu",
+        "Xianhe Yang",
+        "Shuo Zhang",
+        "Yu Xiong",
+        "Hua Ren",
+        "Wei Yang",
+        "Zhanmei Huang",
+        "Jiachen Zhang",
+        "Min Zhang",
+        "Pei Chen",
+        "Jian Dong",
+        "Yu Zhang",
+        "Tingting Yan",
+        "Jin-Lin Ye",
+        "Ping Huang",
+        "Zhigang Qi",
+        "Yong Liu",
+        "Jichen Shuai",
+        "Cheng-Shui Chen",
+        "Ping Li",
+        "Dawei Li",
+        "Xiuhua Xu",
+        "Xuexian Song",
+        "Jingyi Li",
+        "Jiale Ping",
+        "Jinghao Hu",
+        "Xiaoyan Sun",
+        "Jiaqi Ai",
+        "Zhengqin Wang",
+        "Yuxin Zhang",
+        "Peng Yang",
+        "Taixin Ning",
+        "Yan Yu",
+        "Zan He",
+        "Hui Zhang",
+        "Tianyang Zhang",
+        "Yuanhan Yang",
+        "Qiaoran Wang",
+        "Fangmin Lin",
+        "Xiangmei Jin",
+        "Xuewei Chen",
+        "Jie Ren",
+        "Moshi Song",
+        "Si Wang",
+        "Jiayin Yang",
+        "Jianming Li",
+        "Weihong Song",
+        "Fuchu He",
+        "Yun-Gui Yang",
+        "Gang Pei",
+        "Jing Qu",
+        "Wei Zhang",
+        "Jun Pu",
+        "Feng Zhang",
+        "Guoguang Zhao",
+        "Weiqi Zhang",
+        "Guang-Hui Liu"
+      ],
+      "keywords": [
+        "Aging",
+        "Coagulation factor",
+        "Multimodal",
+        "Biological Age",
+        "Vascular Aging",
+        "Systemic Aging",
+        "Aging Clock",
+        "Aging Driver",
+        "Aging Cohort"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cell.2026.09.061",
@@ -85,7 +371,45 @@
         "因果机制",
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Chenyang Guan",
+        "Seungjin Ryu",
+        "Mingze Dong",
+        "Yitao Zhu",
+        "Rae Maeda",
+        "Yun-Hee Youm",
+        "Subhasis Mohanty",
+        "Hee-Hoon Kim",
+        "Lucie Orliaguet",
+        "Tamara Dlugos",
+        "Steven R Smith",
+        "Eric Ravussin",
+        "Janset Onyuru",
+        "Hal M Hoffman",
+        "Stephan Siebel",
+        "Andrew Wang",
+        "Yaqiu Wang",
+        "Yuval Kluger",
+        "Albert C Shaw",
+        "Thirumala-Devi Kanneganti",
+        "Nathan LeBrasseur",
+        "Yuki Sugiura",
+        "Vishwa Deep Dixit"
+      ],
+      "keywords": [
+        "Aging",
+        "Taurine",
+        "Antiinflammation",
+        "Caloric restriction",
+        "Lifespan",
+        "Inflammasome",
+        "Nlrp3",
+        "Inflammaging",
+        "Immunometabolism",
+        "Taurine Efflux"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cmet.2026.03.014",
@@ -96,7 +420,37 @@
         "衰老测量",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jiawei Chen",
+        "Ya Ren",
+        "Yong Zhou",
+        "Ziyang Wang",
+        "Kehang Mao",
+        "Zhengqing Yu",
+        "Jiyang Li",
+        "Xiaoxiao Guo",
+        "Hao Xu",
+        "Yiyang Wang",
+        "Yi Wang",
+        "Bo Pang",
+        "Hongxiao Liu",
+        "Huiru Tang",
+        "Jing-Dong J Han"
+      ],
+      "keywords": [
+        "Biological Aging",
+        "Personalized Medicine",
+        "Drug Repurposing",
+        "Multi-omics Integration",
+        "Facial Imaging",
+        "Disease Risk Prediction",
+        "Digital Twin",
+        "Aging Clocks",
+        "In Silico Perturbation",
+        "Generative Ai"
+      ],
+      "abbr": "Cell Metab"
     },
     {
       "doi": "10.1038/s43587-026-01067-5",
@@ -107,7 +461,18 @@
         "跨物种研究",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Christian Gallrein",
+        "David H Meyer",
+        "Yvonne Woitzat",
+        "Valeria Ramirez-Ramirez",
+        "Thanh Vuong-Brender",
+        "Janine Kirstein",
+        "Björn Schumacher"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-01038-2",
@@ -118,7 +483,14 @@
         "衰老测量",
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Sheng Fong",
+        "Woon-Puay Koh",
+        "Jan Gruber"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41467-026-72957-w",
@@ -131,7 +503,27 @@
         "蛋白质组学",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Hulda K Ingvarsdottir",
+        "Heida Bjarnadottir",
+        "Thomas R Austin",
+        "Elisabet A Frick",
+        "Eva Jacobsen",
+        "Kari Arnarson",
+        "Nancy Finkel",
+        "Joseph J Loureiro",
+        "Lenore J Launer",
+        "Joshua C Bis",
+        "Thor Aspelund",
+        "Valur Emilsson",
+        "Michelle C Odden",
+        "Arnar Palsson",
+        "Vilmundur Gudnason",
+        "Valborg Gudmundsdottir"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1038/s41586-026-10524-5",
@@ -142,7 +534,38 @@
         "衰老测量",
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "MULTI Consortium",
+        "Cliodhna Kate O'Toole",
+        "Zhiyuan Song",
+        "Filippos Anagnostakis",
+        "Zhijian Yang",
+        "Ye Ella Tian",
+        "Michael R Duggan",
+        "Chunrui Zou",
+        "Yue Leng",
+        "Yi Cai",
+        "Wenjia Bai",
+        "Cynthia H Y Fu",
+        "Michael S Rafii",
+        "Paul Aisen",
+        "Gao Wang",
+        "Philip L De Jager",
+        "Jian Zeng",
+        "Hamilton Se-Hwee Oh",
+        "Xia Zhou",
+        "Keenan A Walker",
+        "Daniel W Belsky",
+        "Andrew Zalesky",
+        "Eleanor M Simonsick",
+        "Susan M Resnick",
+        "Luigi Ferrucci",
+        "Christos Davatzikos",
+        "Junhao Wen"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1016/j.cell.2025.11.007",
@@ -154,7 +577,26 @@
         "干预评价",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Min Xie",
+        "Markus Eyting",
+        "Christian Bommer",
+        "Haroon Ahmed",
+        "Pascal Geldsetzer"
+      ],
+      "keywords": [
+        "Immunization",
+        "Vaccination",
+        "Alzheimer’s disease",
+        "Dementia",
+        "Herpes Zoster",
+        "Varicella Zoster Virus",
+        "Mild Cognitive Impairment",
+        "Quasi-experiment",
+        "Natural Experiment"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/s41586-025-08800-x",
@@ -166,7 +608,17 @@
         "干预评价",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Markus Eyting",
+        "Min Xie",
+        "Felix Michalik",
+        "Simon Heß",
+        "Seunghun Chung",
+        "Pascal Geldsetzer"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1136/bmj-2024-083890",
@@ -177,7 +629,22 @@
         "健康寿命",
         "因果机制"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jiazhen Zheng",
+        "Zhen Zhou",
+        "Jinghan Huang",
+        "Qiang Tu",
+        "Haisheng Wu",
+        "Quan Yang",
+        "Peng Qiu",
+        "Wenbo Huang",
+        "Junchun Shen",
+        "Chuang Yang",
+        "Gregory Y H Lip"
+      ],
+      "keywords": [],
+      "abbr": "BMJ"
     },
     {
       "doi": "10.1016/j.cell.2025.06.047",
@@ -188,7 +655,46 @@
         "器官互作",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yingjie Ding",
+        "Yuesheng Zuo",
+        "Bin Zhang",
+        "Yanling Fan",
+        "Gang Xu",
+        "Zhongyi Cheng",
+        "Shuai Ma",
+        "Shuaiqi Fang",
+        "Ao Tian",
+        "Dandan Gao",
+        "Xi Xu",
+        "Qiaoran Wang",
+        "Yaobin Jing",
+        "Mengmeng Jiang",
+        "Muzhao Xiong",
+        "Jiaming Li",
+        "Zichu Han",
+        "Shuhui Sun",
+        "Si Wang",
+        "Fuchu He",
+        "Jiayin Yang",
+        "Jing Qu",
+        "Weiqi Zhang",
+        "Guang-Hui Liu"
+      ],
+      "keywords": [
+        "Aging",
+        "Amyloid",
+        "Protein",
+        "Proteomics",
+        "Inflammation",
+        "Biomarker",
+        "Vascular Aging",
+        "Aging Clock",
+        "Senoprotein",
+        "Senokine"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cell.2025.03.011",
@@ -199,7 +705,37 @@
         "健康寿命",
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Guido Kroemer",
+        "Andrea B Maier",
+        "Ana Maria Cuervo",
+        "Vadim N Gladyshev",
+        "Luigi Ferrucci",
+        "Vera Gorbunova",
+        "Brian K Kennedy",
+        "Thomas A Rando",
+        "Andrei Seluanov",
+        "Felipe Sierra",
+        "Eric Verdin",
+        "Carlos López-Otín"
+      ],
+      "keywords": [
+        "Aging",
+        "Atherosclerosis",
+        "Cancer",
+        "Cardiovascular diseases",
+        "Oncogene",
+        "Genomics",
+        "Diabetes",
+        "Neurodegeneration",
+        "Primary Prevention",
+        "Anti-aging Drugs",
+        "Oncosuppression",
+        "Epigenetic Clocks",
+        "Aging Clocks"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cell.2025.10.004",
@@ -212,7 +748,40 @@
         "器官互作",
         "跨物种研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Tian Lu",
+        "Yuting Xie",
+        "Yingrui Wang",
+        "Xiling Lin",
+        "Xue Cai",
+        "Yuqi Zhang",
+        "Zongxiang Nie",
+        "Chang Su",
+        "Wanglong Gou",
+        "Hong Zhang",
+        "Jing Wang",
+        "Yan Zhong",
+        "Zeyin Lai",
+        "Jingjing Xiang",
+        "Peng-Fei Shan",
+        "Ju-Sheng Zheng",
+        "Huijun Wang",
+        "Yi Zhu",
+        "Tiannan Guo"
+      ],
+      "keywords": [
+        "Human",
+        "Aging",
+        "Mouse",
+        "Thermogenesis",
+        "Proteomics",
+        "epigenomics",
+        "Multi-organ",
+        "Protein Restriction",
+        "Geroprotective"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cell.2025.03.013",
@@ -223,7 +792,46 @@
         "器官互作",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Erik Malmström",
+        "Lars Malmström",
+        "Simon Hauri",
+        "Tirthankar Mohanty",
+        "Aaron Scott",
+        "Christofer Karlsson",
+        "Carlos Gueto-Tettay",
+        "Emma Åhrman",
+        "Shahab Nozohoor",
+        "Bobby Tingstedt",
+        "Sara Regner",
+        "Peter Elfving",
+        "Leif Bjermer",
+        "Andreas Forsvall",
+        "Alexander Doyle",
+        "Mattias Magnusson",
+        "Ingrid Hedenfalk",
+        "Päivi Kannisto",
+        "Christian Brandt",
+        "Emma Nilsson",
+        "Lars B Dahlin",
+        "Johan Malm",
+        "Adam Linder",
+        "Emma Niméus",
+        "Johan Malmström"
+      ],
+      "keywords": [
+        "Mass spectrometry",
+        "Biomarkers",
+        "Plasma proteome",
+        "Tissue Damage",
+        "Tissue Origin",
+        "Organ Dysfunction",
+        "Tissue Protein",
+        "Human Proteome Atlas",
+        "Plasma Proteome Dynamics"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cell.2024.10.045",
@@ -233,7 +841,44 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yue-Ting Deng",
+        "Jia You",
+        "Yu He",
+        "Yi Zhang",
+        "Hai-Yun Li",
+        "Xin-Rui Wu",
+        "Ji-Yun Cheng",
+        "Yu Guo",
+        "Zi-Wen Long",
+        "Yi-Lin Chen",
+        "Ze-Yu Li",
+        "Liu Yang",
+        "Ya-Ru Zhang",
+        "Shi-Dong Chen",
+        "Yi-Jun Ge",
+        "Yu-Yuan Huang",
+        "Le-Ming Shi",
+        "Qiang Dong",
+        "Ying Mao",
+        "Jian-Feng Feng",
+        "Wei Cheng",
+        "Jin-Tai Yu"
+      ],
+      "keywords": [
+        "Prediction",
+        "Protein",
+        "Disease",
+        "Diagnosis",
+        "Proteomics",
+        "Health",
+        "Atlas",
+        "Therapeutic Targets",
+        "Disease Association",
+        "Pqtl"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1016/j.cmet.2024.10.005",
@@ -244,7 +889,30 @@
         "器官互作",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Ludger J E Goeminne",
+        "Anastasiya Vladimirova",
+        "Alec Eames",
+        "Alexander Tyshkovskiy",
+        "M Austin Argentieri",
+        "Kejun Ying",
+        "Mahdi Moqri",
+        "Vadim N Gladyshev"
+      ],
+      "keywords": [
+        "Diet",
+        "Mortality",
+        "Disease",
+        "Blood plasma",
+        "Lifestyle",
+        "Elastic Net",
+        "Aging Models",
+        "Longevity Interventions",
+        "Proteomic Clocks",
+        "Organ-specific Aging"
+      ],
+      "abbr": "Cell Metab"
     },
     {
       "doi": "10.1038/s43587-024-00753-6",
@@ -256,7 +924,19 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Wei-Shi Liu",
+        "Jia You",
+        "Shi-Dong Chen",
+        "Yi Zhang",
+        "Jian-Feng Feng",
+        "Yu-Ming Xu",
+        "Jin-Tai Yu",
+        "Wei Cheng"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-00866-6",
@@ -267,7 +947,27 @@
         "健康寿命",
         "衰老测量"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Arun Balachandran",
+        "Heming Pei",
+        "Yifan Shi",
+        "John R Beard",
+        "Avshalom Caspi",
+        "Alan A Cohen",
+        "Benjamin W Domingue",
+        "Claire Eckstein Indik",
+        "Luigi Ferrucci",
+        "Alex Furuya",
+        "Meeraj Kothari",
+        "Terrie E Moffitt",
+        "Calen P Ryan",
+        "Vegard Skirbekk",
+        "Yuan S Zhang",
+        "Daniel W Belsky"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-00965-4",
@@ -278,7 +978,30 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Shiva Afshar",
+        "Eric B Dammer",
+        "Shijia Bian",
+        "David A Bennett",
+        "Richard Mohs",
+        "Doug Beauregard",
+        "John Dwyer",
+        "Chadwick M Hales",
+        "Felicia C Goldstein",
+        "Monica W Parker",
+        "Antoine R Trammell",
+        "Caroline M Watson",
+        "Todd E Golde",
+        "Nicholas T Seyfried",
+        "Blaine R Roberts",
+        "Cecelia M Manzanares",
+        "James J Lah",
+        "Allan I Levey",
+        "Erik C B Johnson"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-024-00788-9",
@@ -288,7 +1011,19 @@
       "topics": [
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Alan A Cohen",
+        "John R Beard",
+        "Luigi Ferrucci",
+        "Tamàs Fülöp",
+        "Vadim N Gladyshev",
+        "Mahdi Moqri",
+        "Marcel G M Olde Rikkert",
+        "Martin Picard"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-00928-9",
@@ -299,7 +1034,12 @@
         "衰老测量",
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Junhao Wen"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-00818-0",
@@ -310,7 +1050,24 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yi-Han Gan",
+        "Ling-Zhi Ma",
+        "Yi Zhang",
+        "Jia You",
+        "Yu Guo",
+        "Yu He",
+        "Lin-Bo Wang",
+        "Xiao-Yu He",
+        "Yu-Zhu Li",
+        "Qiang Dong",
+        "Jian-Feng Feng",
+        "Wei Cheng",
+        "Jin-Tai Yu"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-025-00958-3",
@@ -321,7 +1078,27 @@
         "衰老测量",
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Raghav Sehgal",
+        "Yaroslav Markov",
+        "Chenxi Qin",
+        "Margarita Meer",
+        "Courtney Hadley",
+        "Aladdin H Shadyab",
+        "Ramon Casanova",
+        "JoAnn E Manson",
+        "Parveen Bhatti",
+        "Ann Z Moore",
+        "Eileen M Crimmins",
+        "Sara Hagg",
+        "Themistocles L Assimes",
+        "Eric A Whitsel",
+        "Albert T Higgins-Chen",
+        "Morgan Levine"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41587-025-02932-1",
@@ -331,7 +1108,10 @@
       "topics": [
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [],
+      "keywords": [],
+      "abbr": "Nat Biotechnol"
     },
     {
       "doi": "10.1038/s41588-025-02319-7",
@@ -342,7 +1122,36 @@
         "蛋白质组学",
         "方法学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Xue Cai",
+        "Philipp E Geyer",
+        "Yasset Perez-Riverol",
+        "Gilbert S Omenn",
+        "Lianhua Dong",
+        "Robert Winkler",
+        "Sara Ahadi",
+        "Philip Lössl",
+        "Xiaobo Yu",
+        "Cheng Chang",
+        "Markus Ralser",
+        "Connie R Jimenez",
+        "Yang Zhao",
+        "Yu-Ju Chen",
+        "Terence C W Poon",
+        "Nicolai Bache",
+        "Leming Shi",
+        "Xinhua Dai",
+        "Ziyue Wang",
+        "Yi Zhu",
+        "Xiang Fang",
+        "Jochen M Schwenk",
+        "Jennifer E Van Eyk",
+        "Uwe Völker",
+        "Tiannan Guo"
+      ],
+      "keywords": [],
+      "abbr": "Nat Genet"
     },
     {
       "doi": "10.1038/s41591-025-03798-1",
@@ -354,7 +1163,23 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Hamilton Se-Hwee Oh",
+        "Yann Le Guen",
+        "Nimrod Rappoport",
+        "Deniz Yagmur Urey",
+        "Amelia Farinas",
+        "Jarod Rutledge",
+        "Divya Channappa",
+        "Anthony D Wagner",
+        "Elizabeth Mormino",
+        "Anne Brunet",
+        "Michael D Greicius",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-025-03831-3",
@@ -366,7 +1191,32 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Amelia Farinas",
+        "Jarod Rutledge",
+        "Veronica Augustina Bot",
+        "Daniel Western",
+        "Kejun Ying",
+        "Kathryn A Lawrence",
+        "Hamilton Se-Hwee Oh",
+        "Seonghyun Yoon",
+        "Daisy Yi Ding",
+        "Andy P Tsai",
+        "Patricia Moran-Losada",
+        "Jigyasha Timsina",
+        "Yann Le Guen",
+        "Global Neurodegeneration Proteomics Consortium (GNPC)",
+        "Stephen B Montgomery",
+        "David Baker",
+        "Kathleen L Poston",
+        "Anthony D Wagner",
+        "Elizabeth Mormino",
+        "Carlos Cruchaga",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-025-03550-9",
@@ -376,7 +1226,15 @@
       "topics": [
         "衰老测量"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Luigi Ferrucci",
+        "Nir Barzilai",
+        "Daniel W Belsky",
+        "Vadim N Gladyshev"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-025-03856-8",
@@ -387,7 +1245,33 @@
         "衰老测量",
         "方法学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yanjun Li",
+        "Qi Huang",
+        "Jin Jiang",
+        "Xusheng Du",
+        "Wenxin Xiang",
+        "Shiqi Zhang",
+        "Zean Pan",
+        "Liyuan Zhao",
+        "Yuyan Cui",
+        "Limei Ke",
+        "Bo Yin",
+        "Linfeng Liu",
+        "Guoqing Feng",
+        "Shouyi Yan",
+        "Liangcai Gao",
+        "Yang Liu",
+        "Yujuan Yuan",
+        "Yanying Guo",
+        "Yuqing Yang",
+        "Weizhi Ma",
+        "Yining Yang",
+        "Qian Di"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-025-03834-0",
@@ -398,7 +1282,65 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Farhad Imam",
+        "Rowan Saloner",
+        "Jacob W Vogel",
+        "Varsha Krish",
+        "Gamal Abdel-Azim",
+        "Muhammad Ali",
+        "Lijun An",
+        "Federica Anastasi",
+        "David Bennett",
+        "Alexa Pichet Binette",
+        "Adam L Boxer",
+        "Martin Bringmann",
+        "Jeffrey M Burns",
+        "Carlos Cruchaga",
+        "Jeff L Dage",
+        "Amelia Farinas",
+        "Luigi Ferrucci",
+        "Caitlin A Finney",
+        "Mark Frasier",
+        "Oskar Hansson",
+        "Timothy J Hohman",
+        "Erik C B Johnson",
+        "Mika Kivimaki",
+        "Roxanna Korologou-Linden",
+        "Agustin Ruiz Laza",
+        "Allan I Levey",
+        "Inga Liepelt-Scarfone",
+        "Lina Lu",
+        "Niklas Mattsson-Carlgren",
+        "Lefkos T Middleton",
+        "Lefkos T Middleton",
+        "Kwangsik Nho",
+        "Hamilton Se-Hwee Oh",
+        "Ronald C Petersen",
+        "Eric M Reiman",
+        "Oliver Robinson",
+        "Jeffrey D Rothstein",
+        "Andrew J Saykin",
+        "Artur Shvetcov",
+        "Chad Slawson",
+        "Bart Smets",
+        "Marc Suárez-Calvet",
+        "Betty M Tijms",
+        "Maarten Timmers",
+        "Fernando Vieira",
+        "Natalia Vilor-Tejedor",
+        "Pieter Jelle Visser",
+        "Keenan A Walker",
+        "Laura M Winchester",
+        "Tony Wyss-Coray",
+        "Chengran Yang",
+        "Niranjan Bose",
+        "Simon Lovestone",
+        "Global Neurodegeneration Proteomics Consortium (GNPC)"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-025-03563-4",
@@ -409,7 +1351,23 @@
         "健康寿命",
         "个体差异"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mika Kivimäki",
+        "Jaana Pentti",
+        "Philipp Frank",
+        "Fangyu Liu",
+        "Acer Blake",
+        "Solja T Nyberg",
+        "Jussi Vahtera",
+        "Archana Singh-Manoux",
+        "Tony Wyss-Coray",
+        "Keenan A Walker",
+        "Linda Partridge",
+        "Joni V Lindbohm"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s42255-024-01185-7",
@@ -421,7 +1379,31 @@
         "蛋白质组学",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jun Tang",
+        "Liang Yue",
+        "Ying Xu",
+        "Fengzhe Xu",
+        "Xue Cai",
+        "Yuanqing Fu",
+        "Zelei Miao",
+        "Wanglong Gou",
+        "Wei Hu",
+        "Zhangzhi Xue",
+        "Kui Deng",
+        "Luqi Shen",
+        "Zengliang Jiang",
+        "Menglei Shuai",
+        "Xinxiu Liang",
+        "Congmei Xiao",
+        "Yuting Xie",
+        "Tiannan Guo",
+        "Yu-Ming Chen",
+        "Ju-Sheng Zheng"
+      ],
+      "keywords": [],
+      "abbr": "Nat Metab"
     },
     {
       "doi": "10.1038/s41586-024-08264-5",
@@ -432,7 +1414,26 @@
         "个体差异",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Brody H Foy",
+        "Rachel Petherbridge",
+        "Maxwell T Roth",
+        "Cindy Zhang",
+        "Daniel C De Souza",
+        "Christopher Mow",
+        "Hasmukh R Patel",
+        "Chhaya H Patel",
+        "Samantha N Ho",
+        "Evie Lam",
+        "Camille E Powe",
+        "Robert P Hasserjian",
+        "Konrad J Karczewski",
+        "Veronica Tozzo",
+        "John M Higgins"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41586-025-09272-9",
@@ -442,7 +1443,12 @@
       "topics": [
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "UK Biobank Whole-Genome Sequencing Consortium"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41467-025-60185-7",
@@ -453,7 +1459,32 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Peng Ren",
+        "Xiao-He Hou",
+        "Zeyu Li",
+        "Jia You",
+        "Yuzhu Li",
+        "Wei Zhang",
+        "Weikang Gong",
+        "Bei Zhang",
+        "Bangsheng Wu",
+        "Linbo Wang",
+        "Chun Shen",
+        "Yujie Zhao",
+        "Qing Ma",
+        "Jujiao Kang",
+        "Yuchao Jiang",
+        "Neil Roberts",
+        "Fan Xu",
+        "Yong He",
+        "Jin-Tai Yu",
+        "Meiyun Wang",
+        "Wei Cheng"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1038/s41467-025-56935-2",
@@ -465,7 +1496,37 @@
         "蛋白质组学",
         "方法学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Baihan Wang",
+        "Alfred Pozarickij",
+        "Mohsen Mazidi",
+        "Neil Wright",
+        "Pang Yao",
+        "Saredo Said",
+        "Andri Iona",
+        "Christiana Kartsonaki",
+        "Hannah Fry",
+        "Kuang Lin",
+        "Yiping Chen",
+        "Huaidong Du",
+        "Daniel Avery",
+        "Dan Schmidt-Valle",
+        "Canqing Yu",
+        "Dianjianyi Sun",
+        "Jun Lv",
+        "Michael Hill",
+        "Liming Li",
+        "Derrick A Bennett",
+        "Rory Collins",
+        "Robin G Walters",
+        "Robert Clarke",
+        "Iona Y Millwood",
+        "Zhengming Chen",
+        "China Kadoorie Biobank Collaborative Group"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1093/nsr/nwaf278",
@@ -475,7 +1536,40 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Ying Jiang",
+        "Jian Wang",
+        "Aihua Sun",
+        "Hongxing Zhang",
+        "Xiaobo Yu",
+        "Weijie Qin",
+        "Wantao Ying",
+        "Yanchang Li",
+        "Cheng Chang",
+        "Xiaowen Wang",
+        "Linhai Xie",
+        "Wei Liu",
+        "Jialin Liu",
+        "Xiaomei Zhang",
+        "Qunjiao Yan",
+        "Yu Zou",
+        "Chuanping Zhao",
+        "Haofan Sun",
+        "Jian Zhang",
+        "Shicheng Su",
+        "Qiang Gao",
+        "Fuchu He"
+      ],
+      "keywords": [
+        "Post-translational modifications",
+        "Proteomics",
+        "Protein–protein Interactions",
+        "Precision Medicine",
+        "Spatial Proteome",
+        "Phronesis Medicine"
+      ],
+      "abbr": "Natl Sci Rev"
     },
     {
       "doi": "10.1126/science.adx2678",
@@ -485,7 +1579,122 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "María Bueno Álvez",
+        "Sofia Bergström",
+        "Josefin Kenrick",
+        "Emil Johansson",
+        "Mikael Åberg",
+        "Murat Akyildiz",
+        "Ozlem Altay",
+        "Hilda Sköld",
+        "Konstantinos Antonopoulos",
+        "Emmanouil Apostolakis",
+        "Yasin Hasan Balcioglu",
+        "Anna Bergström",
+        "Göran Bergström",
+        "Sophia Björkander",
+        "Suzanne Egyhazi Brage",
+        "Petter Brodin",
+        "Lynn Butler",
+        "Sara Cajander",
+        "Hanna Danielsson",
+        "Murat Dayangac",
+        "Gizem Dinler-Doganay",
+        "Levent Doğanay",
+        "Gunilla Enblad",
+        "Malin Enblad",
+        "Linn Fagerberg",
+        "Sara Falck-Jones",
+        "Anna Färnert",
+        "Mattias Forsberg",
+        "Laura Gonzalez",
+        "Anders Gummesson",
+        "Karin Gunnarsson",
+        "Iva Gunnarsson",
+        "Ulf Gyllensten",
+        "Göran Hesselager",
+        "Andreas Hober",
+        "Martin Höglund",
+        "Marie Holmqvist",
+        "Begum Horuluoglu",
+        "Rebecka Hultgren",
+        "Maria Jesus Iglesias",
+        "Helena Janols",
+        "Fredric Johansson",
+        "Anette Johnsson",
+        "Lars Klareskog",
+        "David Kotol",
+        "Inger Kull",
+        "Marika Kvarnström",
+        "Maximilian Julius Lautenbach",
+        "Ulrika Liljedahl",
+        "Henrik Lindman",
+        "Cecilia Lindskog",
+        "Miklos Lipcsey",
+        "Ingrid E Lundberg",
+        "Adil Mardinoglu",
+        "Erik Melén",
+        "Lingqi Meng",
+        "Anne-Sophie Merritt",
+        "Jan Mulder",
+        "Mai Thi-Huyen Nguyen",
+        "Jessica Nordlund",
+        "Anna Norrby-Teglund",
+        "Antonella Notarnicola",
+        "Piotr Nowak",
+        "Jacob Odeberg",
+        "Per Oksvold",
+        "Tomas Olsson",
+        "Leonid Padyukov",
+        "Karlis Pauksens",
+        "Fredrik Piehl",
+        "Elisa Pin",
+        "Fredrik Pontén",
+        "Natallia Rameika",
+        "Anton Reepalu",
+        "Joy Roy",
+        "Jochen M Schwenk",
+        "Meltem Sen",
+        "Antti Siika",
+        "Oscar E Simonson",
+        "Åsa Sivertsson",
+        "Tobias Sjöblom",
+        "Evelina Sjöstedt",
+        "Lovisa Skoglund",
+        "Anna Smed-Sörensen",
+        "Klara Sondén",
+        "Anders Sönnerborg",
+        "Karin Stålberg",
+        "Kristoffer Strålin",
+        "Jonas Sundén-Cullberg",
+        "Christopher Sundling",
+        "Thanadol Sutantiwanichkul",
+        "Fernanda Costa Svedman",
+        "Mattias Svensson",
+        "Elisabet Svenungsson",
+        "Tadepally Lakshmikanth",
+        "Khue Hua Tran-Minh",
+        "Hasan Türkez",
+        "Christian Unge",
+        "Per Venge",
+        "Marie Wahren-Herlenius",
+        "Jakob Woessmann",
+        "Hong Yang",
+        "Umit Haluk Yeşilkaya",
+        "Meng Yuan",
+        "Mujdat Zeybel",
+        "Cheng Zhang",
+        "Wen Zhong",
+        "Martin Zwahlen",
+        "Kalle von Feilitzen",
+        "Peter Nilsson",
+        "Fredrik Edfors",
+        "Mathias Uhlén"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1126/science.adp3645",
@@ -496,7 +1705,40 @@
         "因果机制",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Kai-Min Wu",
+        "Qian-Hui Xu",
+        "Yi-Qi Liu",
+        "Yi-Wei Feng",
+        "Si-Da Han",
+        "Ya-Ru Zhang",
+        "Shi-Dong Chen",
+        "Yu Guo",
+        "Bang-Sheng Wu",
+        "Ling-Zhi Ma",
+        "Yi Zhang",
+        "Yi-Lin Chen",
+        "Liu Yang",
+        "Zhao-Fei Yang",
+        "Yu-Jie Xiao",
+        "Ting-Ting Wang",
+        "Jue Zhao",
+        "Shu-Fen Chen",
+        "Mei Cui",
+        "Bo-Xun Lu",
+        "Wei-Dong Le",
+        "You-Sheng Shu",
+        "Keqiang Ye",
+        "Jia-Yi Li",
+        "Wen-Sheng Li",
+        "Jian Wang",
+        "Cong Liu",
+        "Peng Yuan",
+        "Jin-Tai Yu"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1126/science.adl2116",
@@ -508,7 +1750,25 @@
         "干预评价",
         "跨物种研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Maria Emilia Fernandez",
+        "Michel Bernier",
+        "Nathan L Price",
+        "Simonetta Camandola",
+        "Miguel A Aon",
+        "Kelli Vaughan",
+        "Julie A Mattison",
+        "Joshua D Preston",
+        "Dean P Jones",
+        "Toshiko Tanaka",
+        "Qu Tian",
+        "Marta González-Freire",
+        "Luigi Ferrucci",
+        "Rafael de Cabo"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1007/978-1-0716-4595-6_9",
@@ -521,7 +1781,21 @@
         "方法学",
         "方法章节"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Julián Candia"
+      ],
+      "keywords": [
+        "Quality control",
+        "Bioinformatics",
+        "PAV",
+        "Normalization",
+        "Pre-analytical Variation",
+        "Qc",
+        "Somascan",
+        "Somasignal test"
+      ],
+      "abbr": "Methods Mol Biol"
     },
     {
       "doi": "10.1038/s43587-023-00536-5",
@@ -532,7 +1806,19 @@
         "健康寿命",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Netta Mendelson Cohen",
+        "Aviezer Lifshitz",
+        "Rami Jaschek",
+        "Ehud Rinott",
+        "Ran Balicer",
+        "Liran I Shlush",
+        "Gabriel I Barbash",
+        "Amos Tanay"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-023-00557-0",
@@ -543,7 +1829,21 @@
         "因果机制",
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Kejun Ying",
+        "Hanna Liu",
+        "Andrei E Tarkhov",
+        "Marie C Sadler",
+        "Ake T Lu",
+        "Mahdi Moqri",
+        "Steve Horvath",
+        "Zoltán Kutalik",
+        "Xia Shen",
+        "Vadim N Gladyshev"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-023-00565-0",
@@ -554,7 +1854,22 @@
         "蛋白质组学",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yu Guo",
+        "Jia You",
+        "Yi Zhang",
+        "Wei-Shi Liu",
+        "Yu-Yuan Huang",
+        "Ya-Ru Zhang",
+        "Wei Zhang",
+        "Qiang Dong",
+        "Jian-Feng Feng",
+        "Wei Cheng",
+        "Jin-Tai Yu"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-024-00692-2",
@@ -566,7 +1881,18 @@
         "遗传与多组学",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Xiaotao Shen",
+        "Chuchu Wang",
+        "Xin Zhou",
+        "Wenyu Zhou",
+        "Daniel Hornburg",
+        "Si Wu",
+        "Michael P Snyder"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-024-00734-9",
@@ -576,7 +1902,20 @@
       "topics": [
         "个体差异"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Lee Reicher",
+        "Noam Bar",
+        "Anastasia Godneva",
+        "Yotam Reisner",
+        "Liron Zahavi",
+        "Nir Shahaf",
+        "Raja Dhir",
+        "Adina Weinberger",
+        "Eran Segal"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41591-024-03209-x",
@@ -587,7 +1926,86 @@
         "个体差异",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Sebastian Moguilner",
+        "Sandra Baez",
+        "Hernan Hernandez",
+        "Joaquín Migeot",
+        "Agustina Legaz",
+        "Raul Gonzalez-Gomez",
+        "Francesca R Farina",
+        "Pavel Prado",
+        "Jhosmary Cuadros",
+        "Enzo Tagliazucchi",
+        "Florencia Altschuler",
+        "Marcelo Adrián Maito",
+        "María E Godoy",
+        "Josephine Cruzat",
+        "Pedro A Valdes-Sosa",
+        "Francisco Lopera",
+        "John Fredy Ochoa-Gómez",
+        "Alfredis Gonzalez Hernandez",
+        "Jasmin Bonilla-Santos",
+        "Rodrigo A Gonzalez-Montealegre",
+        "Renato Anghinah",
+        "Luís E d'Almeida Manfrinati",
+        "Sol Fittipaldi",
+        "Vicente Medel",
+        "Daniela Olivares",
+        "Görsev G Yener",
+        "Javier Escudero",
+        "Claudio Babiloni",
+        "Robert Whelan",
+        "Bahar Güntekin",
+        "Harun Yırıkoğulları",
+        "Hernando Santamaria-Garcia",
+        "Alberto Fernández Lucas",
+        "David Huepe",
+        "Gaetano Di Caterina",
+        "Marcio Soto-Añari",
+        "Agustina Birba",
+        "Agustin Sainz-Ballesteros",
+        "Carlos Coronel-Oliveros",
+        "Amanuel Yigezu",
+        "Eduar Herrera",
+        "Daniel Abasolo",
+        "Kerry Kilborn",
+        "Nicolás Rubido",
+        "Ruaridh A Clark",
+        "Ruben Herzog",
+        "Deniz Yerlikaya",
+        "Kun Hu",
+        "Mario A Parra",
+        "Pablo Reyes",
+        "Adolfo M García",
+        "Diana L Matallana",
+        "José Alberto Avila-Funes",
+        "Andrea Slachevsky",
+        "María I Behrens",
+        "Nilton Custodio",
+        "Juan F Cardona",
+        "Pablo Barttfeld",
+        "Ignacio L Brusco",
+        "Martín A Bruno",
+        "Ana L Sosa Ortiz",
+        "Stefanie D Pina-Escudero",
+        "Leonel T Takada",
+        "Elisa Resende",
+        "Katherine L Possin",
+        "Maira Okada de Oliveira",
+        "Alejandro Lopez-Valdes",
+        "Brian Lawlor",
+        "Ian H Robertson",
+        "Kenneth S Kosik",
+        "Claudia Duran-Aniotz",
+        "Victor Valcour",
+        "Jennifer S Yokoyama",
+        "Bruce Miller",
+        "Agustin Ibanez"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-024-03144-x",
@@ -598,7 +2016,64 @@
         "个体差异",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Zhijian Yang",
+        "Junhao Wen",
+        "Guray Erus",
+        "Sindhuja T Govindarajan",
+        "Randa Melhem",
+        "Elizabeth Mamourian",
+        "Yuhan Cui",
+        "Dhivya Srinivasan",
+        "Ahmed Abdulkadir",
+        "Paraskevi Parmpi",
+        "Katharina Wittfeld",
+        "Hans J Grabe",
+        "Robin Bülow",
+        "Stefan Frenzel",
+        "Duygu Tosun",
+        "Murat Bilgel",
+        "Yang An",
+        "Dahyun Yi",
+        "Daniel S Marcus",
+        "Pamela LaMontagne",
+        "Tammie L S Benzinger",
+        "Susan R Heckbert",
+        "Thomas R Austin",
+        "Shari R Waldstein",
+        "Michele K Evans",
+        "Alan B Zonderman",
+        "Lenore J Launer",
+        "Aristeidis Sotiras",
+        "Mark A Espeland",
+        "Colin L Masters",
+        "Paul Maruff",
+        "Jurgen Fripp",
+        "Arthur W Toga",
+        "Sid O'Bryant",
+        "Mallar M Chakravarty",
+        "Sylvia Villeneuve",
+        "Sterling C Johnson",
+        "John C Morris",
+        "Marilyn S Albert",
+        "Kristine Yaffe",
+        "Henry Völzke",
+        "Luigi Ferrucci",
+        "R Nick Bryan",
+        "Russell T Shinohara",
+        "Yong Fan",
+        "Mohamad Habes",
+        "Paris Alexandros Lalousis",
+        "Nikolaos Koutsouleris",
+        "David A Wolk",
+        "Susan M Resnick",
+        "Haochang Shou",
+        "Ilya M Nasrallah",
+        "Christos Davatzikos"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-024-03039-x",
@@ -609,7 +2084,49 @@
         "健康寿命",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Andrew S Perry",
+        "Eric Farber-Eger",
+        "Tomas Gonzales",
+        "Toshiko Tanaka",
+        "Jeremy M Robbins",
+        "Venkatesh L Murthy",
+        "Lindsey K Stolze",
+        "Shilin Zhao",
+        "Shi Huang",
+        "Laura A Colangelo",
+        "Shuliang Deng",
+        "Lifang Hou",
+        "Donald M Lloyd-Jones",
+        "Keenan A Walker",
+        "Luigi Ferrucci",
+        "Eleanor L Watts",
+        "Jacob L Barber",
+        "Prashant Rao",
+        "Michael Y Mi",
+        "Kelley Pettee Gabriel",
+        "Bjoern Hornikel",
+        "Stephen Sidney",
+        "Nicholas Houstis",
+        "Gregory D Lewis",
+        "Gabrielle Y Liu",
+        "Bharat Thyagarajan",
+        "Sadiya S Khan",
+        "Bina Choi",
+        "George Washko",
+        "Ravi Kalhan",
+        "Nick Wareham",
+        "Claude Bouchard",
+        "Mark A Sarzynski",
+        "Robert E Gerszten",
+        "Soren Brage",
+        "Quinn S Wells",
+        "Matthew Nayor",
+        "Ravi V Shah"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-024-03164-7",
@@ -621,7 +2138,35 @@
         "衰老测量",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "M Austin Argentieri",
+        "Sihao Xiao",
+        "Derrick Bennett",
+        "Laura Winchester",
+        "Alejo J Nevado-Holgado",
+        "Upamanyu Ghose",
+        "Ashwag Albukhari",
+        "Pang Yao",
+        "Mohsen Mazidi",
+        "Jun Lv",
+        "Iona Millwood",
+        "Hannah Fry",
+        "Rodosthenis S Rodosthenous",
+        "Jukka Partanen",
+        "Zhili Zheng",
+        "Mitja Kurki",
+        "Mark J Daly",
+        "Aarno Palotie",
+        "Cassandra J Adams",
+        "Liming Li",
+        "Robert Clarke",
+        "Najaf Amin",
+        "Zhengming Chen",
+        "Cornelia M van Duijn"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1126/science.adn5421",
@@ -632,7 +2177,15 @@
         "健康寿命",
         "因果机制"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Tadeja Gracner",
+        "Claire Boone",
+        "Paul J Gertler",
+        "Paul J Gertler"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1016/j.cmet.2023.07.012",
@@ -643,7 +2196,61 @@
         "蛋白质组学",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mark D Benson",
+        "Aaron S Eisman",
+        "Usman A Tahir",
+        "Daniel H Katz",
+        "Shuliang Deng",
+        "Debby Ngo",
+        "Jeremy M Robbins",
+        "Alissa Hofmann",
+        "Xu Shi",
+        "Shuning Zheng",
+        "Michelle Keyes",
+        "Zhi Yu",
+        "Yan Gao",
+        "Laurie Farrell",
+        "Dongxiao Shen",
+        "Zsu-Zsu Chen",
+        "Daniel E Cruz",
+        "Mario Sims",
+        "Adolfo Correa",
+        "Russell P Tracy",
+        "Peter Durda",
+        "Kent D Taylor",
+        "Yongmei Liu",
+        "W Craig Johnson",
+        "Xiuqing Guo",
+        "Jie Yao",
+        "Yii-Der Ida Chen",
+        "Ani W Manichaikul",
+        "Deepti Jain",
+        "Qiong Yang",
+        "NHLBI Trans-Omics for Precision Medicine (TOPMed) Consortium",
+        "Claude Bouchard",
+        "Mark A Sarzynski",
+        "Stephen S Rich",
+        "Jerome I Rotter",
+        "Thomas J Wang",
+        "James G Wilson",
+        "Clary B Clish",
+        "Indra Neil Sarkar",
+        "Pradeep Natarajan",
+        "Robert E Gerszten"
+      ],
+      "keywords": [
+        "Functional genomics",
+        "Proteomics",
+        "Genomics",
+        "Metabolomics",
+        "Genome-wide Association Study",
+        "Gwas",
+        "Pathway Discovery",
+        "Multi-omics"
+      ],
+      "abbr": "Cell Metab"
     },
     {
       "doi": "10.1016/j.cell.2023.08.003",
@@ -654,7 +2261,39 @@
         "衰老测量",
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mahdi Moqri",
+        "Chiara Herzog",
+        "Jesse R Poganik",
+        "Biomarkers of Aging Consortium",
+        "Jamie Justice",
+        "Daniel W Belsky",
+        "Albert Higgins-Chen",
+        "Alexey Moskalev",
+        "Georg Fuellen",
+        "Alan A Cohen",
+        "Ivan Bautmans",
+        "Martin Widschwendter",
+        "Jingzhong Ding",
+        "Alexander Fleming",
+        "Joan Mannick",
+        "Jing-Dong Jackie Han",
+        "Alex Zhavoronkov",
+        "Nir Barzilai",
+        "Matt Kaeberlein",
+        "Steven Cummings",
+        "Brian K Kennedy",
+        "Luigi Ferrucci",
+        "Steve Horvath",
+        "Eric Verdin",
+        "Andrea B Maier",
+        "Michael P Snyder",
+        "Vittorio Sebastiano",
+        "Vadim N Gladyshev"
+      ],
+      "keywords": [],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/s41591-023-02296-6",
@@ -665,7 +2304,17 @@
         "个体差异",
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Ye Ella Tian",
+        "Vanessa Cropley",
+        "Andrea B Maier",
+        "Nicola T Lautenschlager",
+        "Michael Breakspear",
+        "Andrew Zalesky"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-023-02509-y",
@@ -676,7 +2325,26 @@
         "个体差异",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Aliza P Wingo",
+        "Yue Liu",
+        "Ekaterina S Gerasimov",
+        "Selina M Vattathil",
+        "Jiaqi Liu",
+        "David J Cutler",
+        "Michael P Epstein",
+        "Gabriëlla A M Blokland",
+        "Madhav Thambisetty",
+        "Juan C Troncoso",
+        "Duc M Duong",
+        "David A Bennett",
+        "Allan I Levey",
+        "Nicholas T Seyfried",
+        "Thomas S Wingo"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41586-023-06563-x",
@@ -687,7 +2355,44 @@
         "蛋白质组学",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Grimur Hjorleifsson Eldjarn",
+        "Egil Ferkingstad",
+        "Sigrun H Lund",
+        "Hannes Helgason",
+        "Olafur Th Magnusson",
+        "Kristbjorg Gunnarsdottir",
+        "Thorunn A Olafsdottir",
+        "Bjarni V Halldorsson",
+        "Pall I Olason",
+        "Florian Zink",
+        "Sigurjon A Gudjonsson",
+        "Gardar Sveinbjornsson",
+        "Magnus I Magnusson",
+        "Agnar Helgason",
+        "Asmundur Oddsson",
+        "Gisli H Halldorsson",
+        "Magnus K Magnusson",
+        "Saedis Saevarsdottir",
+        "Thjodbjorg Eiriksdottir",
+        "Gisli Masson",
+        "Hreinn Stefansson",
+        "Ingileif Jonsdottir",
+        "Hilma Holm",
+        "Thorunn Rafnar",
+        "Pall Melsted",
+        "Jona Saemundsdottir",
+        "Gudmundur L Norddahl",
+        "Gudmar Thorleifsson",
+        "Magnus O Ulfarsson",
+        "Daniel F Gudbjartsson",
+        "Unnur Thorsteinsdottir",
+        "Patrick Sulem",
+        "Kari Stefansson"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41586-023-06547-x",
@@ -699,7 +2404,37 @@
         "蛋白质组学",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Ryan S Dhindsa",
+        "Oliver S Burren",
+        "Benjamin B Sun",
+        "Bram P Prins",
+        "Dorota Matelska",
+        "Eleanor Wheeler",
+        "Jonathan Mitchell",
+        "Erin Oerton",
+        "Ventzislava A Hristova",
+        "Katherine R Smith",
+        "Keren Carss",
+        "Sebastian Wasilewski",
+        "Andrew R Harper",
+        "Dirk S Paul",
+        "Margarete A Fabre",
+        "Heiko Runz",
+        "Coralie Viollet",
+        "Benjamin Challis",
+        "Adam Platt",
+        "AstraZeneca Genomics Initiative",
+        "Dimitrios Vitsios",
+        "Euan A Ashley",
+        "Christopher D Whelan",
+        "Menelas N Pangalos",
+        "Quanli Wang",
+        "Slavé Petrovski"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41586-023-06592-6",
@@ -710,7 +2445,75 @@
         "蛋白质组学",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Benjamin B Sun",
+        "Joshua Chiou",
+        "Matthew Traylor",
+        "Christian Benner",
+        "Yi-Hsiang Hsu",
+        "Tom G Richardson",
+        "Praveen Surendran",
+        "Anubha Mahajan",
+        "Chloe Robins",
+        "Steven G Vasquez-Grinnell",
+        "Liping Hou",
+        "Erika M Kvikstad",
+        "Oliver S Burren",
+        "Jonathan Davitte",
+        "Kyle L Ferber",
+        "Christopher E Gillies",
+        "Åsa K Hedman",
+        "Sile Hu",
+        "Tinchi Lin",
+        "Rajesh Mikkilineni",
+        "Rion K Pendergrass",
+        "Corran Pickering",
+        "Bram Prins",
+        "Denis Baird",
+        "Chia-Yen Chen",
+        "Lucas D Ward",
+        "Aimee M Deaton",
+        "Samantha Welsh",
+        "Carissa M Willis",
+        "Nick Lehner",
+        "Matthias Arnold",
+        "Maria A Wörheide",
+        "Karsten Suhre",
+        "Gabi Kastenmüller",
+        "Anurag Sethi",
+        "Madeleine Cule",
+        "Anil Raj",
+        "Alnylam Human Genetics",
+        "AstraZeneca Genomics Initiative",
+        "Biogen Biobank Team",
+        "Bristol Myers Squibb",
+        "Genentech Human Genetics",
+        "GlaxoSmithKline Genomic Sciences",
+        "Pfizer Integrative Biology",
+        "Population Analytics of Janssen Data Sciences",
+        "Regeneron Genetics Center",
+        "Lucy Burkitt-Gray",
+        "Eugene Melamud",
+        "Mary Helen Black",
+        "Eric B Fauman",
+        "Joanna M M Howson",
+        "Hyun Min Kang",
+        "Mark I McCarthy",
+        "Paul Nioi",
+        "Slavé Petrovski",
+        "Robert A Scott",
+        "Erin N Smith",
+        "Sándor Szalma",
+        "Dawn M Waterworth",
+        "Lyndon J Mitnaul",
+        "Joseph D Szustakowski",
+        "Bradford W Gibson",
+        "Melissa R Miller",
+        "Christopher D Whelan"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41467-023-43575-7",
@@ -721,7 +2524,19 @@
         "健康寿命",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jia You",
+        "Yu Guo",
+        "Yi Zhang",
+        "Ju-Jiao Kang",
+        "Lin-Bo Wang",
+        "Jian-Feng Feng",
+        "Wei Cheng",
+        "Jin-Tai Yu"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1126/science.abn9257",
@@ -733,7 +2548,67 @@
         "干预评价",
         "跨物种研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Parminder Singh",
+        "Kishore Gollapalli",
+        "Stefano Mangiola",
+        "Daniela Schranner",
+        "Mohd Aslam Yusuf",
+        "Manish Chamoli",
+        "Sting L Shi",
+        "Bruno Lopes Bastos",
+        "Tripti Nair",
+        "Annett Riermeier",
+        "Elena M Vayndorf",
+        "Judy Z Wu",
+        "Aishwarya Nilakhe",
+        "Christina Q Nguyen",
+        "Michael Muir",
+        "Michael G Kiflezghi",
+        "Anna Foulger",
+        "Alex Junker",
+        "Jack Devine",
+        "Kunal Sharan",
+        "Shankar J Chinta",
+        "Swati Rajput",
+        "Anand Rane",
+        "Philipp Baumert",
+        "Martin Schönfelder",
+        "Francescopaolo Iavarone",
+        "Giorgia di Lorenzo",
+        "Swati Kumari",
+        "Alka Gupta",
+        "Rajesh Sarkar",
+        "Costerwell Khyriem",
+        "Amanpreet S Chawla",
+        "Ankur Sharma",
+        "Nazan Sarper",
+        "Naibedya Chattopadhyay",
+        "Bichitra K Biswal",
+        "Carmine Settembre",
+        "Perumal Nagarajan",
+        "Kimara L Targoff",
+        "Martin Picard",
+        "Sarika Gupta",
+        "Vidya Velagapudi",
+        "Anthony T Papenfuss",
+        "Alaattin Kaya",
+        "Miguel Godinho Ferreira",
+        "Brian K Kennedy",
+        "Julie K Andersen",
+        "Gordon J Lithgow",
+        "Abdullah Mahmood Ali",
+        "Arnab Mukhopadhyay",
+        "Aarno Palotie",
+        "Gabi Kastenmüller",
+        "Matt Kaeberlein",
+        "Henning Wackerhage",
+        "Bhupinder Pal",
+        "Vijay K Yadav"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1161/jaha.122.026762",
@@ -744,7 +2619,23 @@
         "个体差异",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Matthew R Deshotels",
+        "Caroline Sun",
+        "Vijay Nambi",
+        "Salim S Virani",
+        "Kunihiro Matsushita",
+        "Bing Yu",
+        "Christie M Ballantyne",
+        "Ron C Hoogeveen"
+      ],
+      "keywords": [
+        "Lipoprotein(a)",
+        "risk assessment",
+        "risk factors"
+      ],
+      "abbr": "J Am Heart Assoc"
     },
     {
       "doi": "10.1038/s43587-022-00243-7",
@@ -755,7 +2646,28 @@
         "衰老测量",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Pei-Lun Kuo",
+        "Jennifer A Schrack",
+        "Morgan E Levine",
+        "Michelle D Shardell",
+        "Eleanor M Simonsick",
+        "Chee W Chia",
+        "Ann Zenobia Moore",
+        "Toshiko Tanaka",
+        "Yang An",
+        "Ajoy Karikkineth",
+        "Majd AlGhatrif",
+        "Palchamy Elango",
+        "Linda M Zukley",
+        "Josephine M Egan",
+        "Rafael de Cabo",
+        "Susan M Resnick",
+        "Luigi Ferrucci"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41576-022-00511-7",
@@ -766,7 +2678,14 @@
         "衰老测量",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Jarod Rutledge",
+        "Hamilton Oh",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nat Rev Genet"
     },
     {
       "doi": "10.1038/s43587-021-00043-5",
@@ -777,7 +2696,16 @@
         "器官互作",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "William A Banks",
+        "May J Reed",
+        "Aric F Logsdon",
+        "Elizabeth M Rhea",
+        "Michelle A Erickson"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41576-020-0268-2",
@@ -788,7 +2716,14 @@
         "蛋白质组学",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Karsten Suhre",
+        "Mark I McCarthy",
+        "Jochen M Schwenk"
+      ],
+      "keywords": [],
+      "abbr": "Nat Rev Genet"
     },
     {
       "doi": "10.1016/j.cell.2020.08.036",
@@ -798,7 +2733,32 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Lihua Jiang",
+        "Meng Wang",
+        "Shin Lin",
+        "Ruiqi Jian",
+        "Xiao Li",
+        "Joanne Chan",
+        "Guanlan Dong",
+        "Huaying Fang",
+        "Aaron E Robinson",
+        "GTEx Consortium",
+        "Michael P Snyder"
+      ],
+      "keywords": [
+        "Secretion",
+        "Mass spectrometry",
+        "Quantitative Proteomics",
+        "Leigh Syndrome",
+        "Tmt",
+        "Branched-chain Amino Acid Metabolism",
+        "Bbs Syndrome",
+        "Protein And Rna Correlation",
+        "Tissue-enriched Or -Specific Proteins"
+      ],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/s41591-019-0719-5",
@@ -810,7 +2770,20 @@
         "个体差异",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Sara Ahadi",
+        "Wenyu Zhou",
+        "Sophia Miryam Schüssler-Fiorenza Rose",
+        "M Reza Sailani",
+        "Kévin Contrepois",
+        "Monika Avina",
+        "Melanie Ashland",
+        "Anne Brunet",
+        "Michael Snyder"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41586-020-2499-y",
@@ -821,7 +2794,39 @@
         "器官互作",
         "跨物种研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Nicholas Schaum",
+        "Benoit Lehallier",
+        "Oliver Hahn",
+        "Róbert Pálovics",
+        "Shayan Hosseinzadeh",
+        "Song E Lee",
+        "Rene Sit",
+        "Davis P Lee",
+        "Patricia Morán Losada",
+        "Macy E Zardeneta",
+        "Tobias Fehlmann",
+        "James T Webber",
+        "Aaron McGeever",
+        "Kruti Calcuttawala",
+        "Hui Zhang",
+        "Daniela Berdnik",
+        "Vidhu Mathur",
+        "Weilun Tan",
+        "Alexander Zee",
+        "Michelle Tan",
+        "Tabula Muris Consortium",
+        "Angela Oliveira Pisco",
+        "Jim Karkanias",
+        "Norma F Neff",
+        "Andreas Keller",
+        "Spyros Darmanis",
+        "Stephen R Quake",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41591-019-0673-2",
@@ -832,7 +2837,26 @@
         "衰老测量",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Benoit Lehallier",
+        "David Gate",
+        "Nicholas Schaum",
+        "Tibor Nanasi",
+        "Song Eun Lee",
+        "Hanadie Yousef",
+        "Patricia Moran Losada",
+        "Daniela Berdnik",
+        "Andreas Keller",
+        "Joe Verghese",
+        "Sanish Sathyan",
+        "Claudio Franceschi",
+        "Sofiya Milman",
+        "Nir Barzilai",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s41591-019-0675-0",
@@ -843,7 +2867,31 @@
         "因果机制",
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "David Furman",
+        "Judith Campisi",
+        "Eric Verdin",
+        "Pedro Carrera-Bastos",
+        "Sasha Targ",
+        "Claudio Franceschi",
+        "Luigi Ferrucci",
+        "Derek W Gilroy",
+        "Alessio Fasano",
+        "Gary W Miller",
+        "Andrew H Miller",
+        "Alberto Mantovani",
+        "Cornelia M Weyand",
+        "Nir Barzilai",
+        "Jorg J Goronzy",
+        "Thomas A Rando",
+        "Rita B Effros",
+        "Alejandro Lucia",
+        "Nicole Kleinstreuer",
+        "George M Slavich"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1126/science.aax9198",
@@ -853,7 +2901,34 @@
       "topics": [
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mathias Uhlen",
+        "Max J Karlsson",
+        "Wen Zhong",
+        "Abdellah Tebani",
+        "Christian Pou",
+        "Jaromir Mikes",
+        "Tadepally Lakshmikanth",
+        "Björn Forsström",
+        "Fredrik Edfors",
+        "Jacob Odeberg",
+        "Adil Mardinoglu",
+        "Cheng Zhang",
+        "Kalle von Feilitzen",
+        "Jan Mulder",
+        "Evelina Sjöstedt",
+        "Andreas Hober",
+        "Per Oksvold",
+        "Martin Zwahlen",
+        "Fredrik Ponten",
+        "Cecilia Lindskog",
+        "Åsa Sivertsson",
+        "Linn Fagerberg",
+        "Petter Brodin"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.18632/aging.101414",
@@ -863,7 +2938,34 @@
       "topics": [
         "衰老测量"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Morgan E Levine",
+        "Ake T Lu",
+        "Austin Quach",
+        "Brian H Chen",
+        "Themistocles L Assimes",
+        "Stefania Bandinelli",
+        "Lifang Hou",
+        "Andrea A Baccarelli",
+        "James D Stewart",
+        "Yun Li",
+        "Eric A Whitsel",
+        "James G Wilson",
+        "Alex P Reiner",
+        "Abraham Aviv",
+        "Kurt Lohman",
+        "Yongmei Liu",
+        "Luigi Ferrucci",
+        "Steve Horvath"
+      ],
+      "keywords": [
+        "DNA methylation",
+        "Biomarker",
+        "Healthspan",
+        "Epigenetic Clock"
+      ],
+      "abbr": "Aging (Albany NY)"
     },
     {
       "doi": "10.1001/jama.2018.9562",
@@ -873,7 +2975,14 @@
       "topics": [
         "健康寿命"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Nir Barzilai",
+        "Ana Maria Cuervo",
+        "Steve Austad"
+      ],
+      "keywords": [],
+      "abbr": "JAMA"
     },
     {
       "doi": "10.1126/science.aaq1327",
@@ -884,7 +2993,40 @@
         "因果机制",
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Valur Emilsson",
+        "Marjan Ilkov",
+        "John R Lamb",
+        "Nancy Finkel",
+        "Elias F Gudmundsson",
+        "Rebecca Pitts",
+        "Heather Hoover",
+        "Valborg Gudmundsdottir",
+        "Shane R Horman",
+        "Shane R Horman",
+        "Thor Aspelund",
+        "Le Shu",
+        "Vladimir Trifonov",
+        "Sigurdur Sigurdsson",
+        "Andrei Manolescu",
+        "Jun Zhu",
+        "Örn Olafsson",
+        "Johanna Jakobsdottir",
+        "Scott A Lesley",
+        "Jeremy To",
+        "Jia Zhang",
+        "Tamara B Harris",
+        "Lenore J Launer",
+        "Bin Zhang",
+        "Gudny Eiriksdottir",
+        "Xia Yang",
+        "Anthony P Orth",
+        "Lori L Jennings",
+        "Vilmundur Gudnason"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1126/science.aal3321",
@@ -894,7 +3036,54 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Peter J Thul",
+        "Lovisa Åkesson",
+        "Mikaela Wiking",
+        "Diana Mahdessian",
+        "Aikaterini Geladaki",
+        "Hammou Ait Blal",
+        "Tove Alm",
+        "Anna Asplund",
+        "Lars Björk",
+        "Lisa M Breckels",
+        "Anna Bäckström",
+        "Frida Danielsson",
+        "Linn Fagerberg",
+        "Jenny Fall",
+        "Laurent Gatto",
+        "Christian Gnann",
+        "Sophia Hober",
+        "Martin Hjelmare",
+        "Fredric Johansson",
+        "Sunjae Lee",
+        "Cecilia Lindskog",
+        "Jan Mulder",
+        "Claire M Mulvey",
+        "Peter Nilsson",
+        "Per Oksvold",
+        "Johan Rockberg",
+        "Rutger Schutten",
+        "Jochen M Schwenk",
+        "Åsa Sivertsson",
+        "Evelina Sjöstedt",
+        "Marie Skogs",
+        "Charlotte Stadler",
+        "Devin P Sullivan",
+        "Hanna Tegel",
+        "Casper Winsnes",
+        "Cheng Zhang",
+        "Martin Zwahlen",
+        "Adil Mardinoglu",
+        "Fredrik Pontén",
+        "Kalle von Feilitzen",
+        "Kathryn S Lilley",
+        "Mathias Uhlén",
+        "Emma Lundberg"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1126/science.1260419",
@@ -904,7 +3093,47 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mathias Uhlén",
+        "Linn Fagerberg",
+        "Björn M Hallström",
+        "Cecilia Lindskog",
+        "Per Oksvold",
+        "Adil Mardinoglu",
+        "Åsa Sivertsson",
+        "Caroline Kampf",
+        "Evelina Sjöstedt",
+        "Anna Asplund",
+        "IngMarie Olsson",
+        "Karolina Edlund",
+        "Emma Lundberg",
+        "Sanjay Navani",
+        "Cristina Al-Khalili Szigyarto",
+        "Jacob Odeberg",
+        "Dijana Djureinovic",
+        "Jenny Ottosson Takanen",
+        "Sophia Hober",
+        "Tove Alm",
+        "Per-Henrik Edqvist",
+        "Holger Berling",
+        "Hanna Tegel",
+        "Jan Mulder",
+        "Johan Rockberg",
+        "Peter Nilsson",
+        "Jochen M Schwenk",
+        "Marica Hamsten",
+        "Kalle von Feilitzen",
+        "Mattias Forsberg",
+        "Lukas Persson",
+        "Fredric Johansson",
+        "Martin Zwahlen",
+        "Gunnar von Heijne",
+        "Jens Nielsen",
+        "Fredrik Pontén"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1016/j.cell.2014.10.039",
@@ -915,7 +3144,26 @@
         "健康寿命",
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Brian K Kennedy",
+        "Shelley L Berger",
+        "Anne Brunet",
+        "Judith Campisi",
+        "Ana Maria Cuervo",
+        "Elissa S Epel",
+        "Claudio Franceschi",
+        "Gordon J Lithgow",
+        "Richard I Morimoto",
+        "Jeffrey E Pessin",
+        "Thomas A Rando",
+        "Arlan Richardson",
+        "Eric E Schadt",
+        "Tony Wyss-Coray",
+        "Felipe Sierra"
+      ],
+      "keywords": [],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/nm.3569",
@@ -927,7 +3175,29 @@
         "跨物种研究",
         "脑衰老与认知"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Saul A Villeda",
+        "Kristopher E Plambeck",
+        "Jinte Middeldorp",
+        "Joseph M Castellano",
+        "Kira I Mosher",
+        "Jian Luo",
+        "Lucas K Smith",
+        "Gregor Bieri",
+        "Karin Lin",
+        "Daniela Berdnik",
+        "Rafael Wabl",
+        "Joe Udeochu",
+        "Elizabeth G Wheatley",
+        "Bende Zou",
+        "Danielle A Simmons",
+        "Xinmin S Xie",
+        "Frank M Longo",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/nature13319",
@@ -937,7 +3207,33 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mathias Wilhelm",
+        "Judith Schlegl",
+        "Hannes Hahne",
+        "Amin Moghaddas Gholami",
+        "Marcus Lieberenz",
+        "Mikhail M Savitski",
+        "Emanuel Ziegler",
+        "Lars Butzmann",
+        "Siegfried Gessulat",
+        "Harald Marx",
+        "Toby Mathieson",
+        "Simone Lemeer",
+        "Karsten Schnatbaum",
+        "Ulf Reimer",
+        "Holger Wenschuh",
+        "Martin Mollenhauer",
+        "Julia Slotta-Huspenina",
+        "Joos-Hendrik Boese",
+        "Marcus Bantscheff",
+        "Anja Gerstmair",
+        "Franz Faerber",
+        "Bernhard Kuster"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/nature13302",
@@ -947,7 +3243,83 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Min-Sik Kim",
+        "Sneha M Pinto",
+        "Derese Getnet",
+        "Raja Sekhar Nirujogi",
+        "Srikanth S Manda",
+        "Raghothama Chaerkady",
+        "Anil K Madugundu",
+        "Dhanashree S Kelkar",
+        "Ruth Isserlin",
+        "Shobhit Jain",
+        "Joji K Thomas",
+        "Babylakshmi Muthusamy",
+        "Pamela Leal-Rojas",
+        "Praveen Kumar",
+        "Nandini A Sahasrabuddhe",
+        "Lavanya Balakrishnan",
+        "Jayshree Advani",
+        "Bijesh George",
+        "Santosh Renuse",
+        "Lakshmi Dhevi N Selvan",
+        "Arun H Patil",
+        "Vishalakshi Nanjappa",
+        "Aneesha Radhakrishnan",
+        "Samarjeet Prasad",
+        "Tejaswini Subbannayya",
+        "Rajesh Raju",
+        "Manish Kumar",
+        "Sreelakshmi K Sreenivasamurthy",
+        "Arivusudar Marimuthu",
+        "Gajanan J Sathe",
+        "Sandip Chavan",
+        "Keshava K Datta",
+        "Yashwanth Subbannayya",
+        "Apeksha Sahu",
+        "Soujanya D Yelamanchi",
+        "Savita Jayaram",
+        "Pavithra Rajagopalan",
+        "Jyoti Sharma",
+        "Krishna R Murthy",
+        "Nazia Syed",
+        "Renu Goel",
+        "Aafaque A Khan",
+        "Sartaj Ahmad",
+        "Gourav Dey",
+        "Keshav Mudgal",
+        "Aditi Chatterjee",
+        "Tai-Chung Huang",
+        "Jun Zhong",
+        "Xinyan Wu",
+        "Patrick G Shaw",
+        "Donald Freed",
+        "Muhammad S Zahari",
+        "Kanchan K Mukherjee",
+        "Subramanian Shankar",
+        "Anita Mahadevan",
+        "Henry Lam",
+        "Christopher J Mitchell",
+        "Susarla Krishna Shankar",
+        "Parthasarathy Satishchandra",
+        "John T Schroeder",
+        "Ravi Sirdeshmukh",
+        "Anirban Maitra",
+        "Steven D Leach",
+        "Charles G Drake",
+        "Marc K Halushka",
+        "T S Keshava Prasad",
+        "Ralph H Hruban",
+        "Candace L Kerr",
+        "Gary D Bader",
+        "Christine A Iacobuzio-Donahue",
+        "Harsha Gowda",
+        "Akhilesh Pandey"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1016/j.cell.2013.05.039",
@@ -957,7 +3329,16 @@
       "topics": [
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Carlos López-Otín",
+        "Maria A Blasco",
+        "Linda Partridge",
+        "Manuel Serrano",
+        "Guido Kroemer"
+      ],
+      "keywords": [],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/ng.2653",
@@ -967,7 +3348,12 @@
       "topics": [
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "GTEx Consortium"
+      ],
+      "keywords": [],
+      "abbr": "Nat Genet"
     },
     {
       "doi": "10.1177/0164027511399105",
@@ -978,7 +3364,15 @@
         "衰老测量",
         "纵向研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Dana A Glei",
+        "Noreen Goldman",
+        "Yu-Hsuan Lin",
+        "Maxine Weinstein"
+      ],
+      "keywords": [],
+      "abbr": "Res Aging"
     },
     {
       "doi": "10.1126/scitranslmed.3001262",
@@ -990,7 +3384,22 @@
         "个体差异",
         "遗传与多组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Andrew P Feinberg",
+        "Rafael A Irizarry",
+        "Delphine Fradin",
+        "Martin J Aryee",
+        "Peter Murakami",
+        "Thor Aspelund",
+        "Gudny Eiriksdottir",
+        "Tamara B Harris",
+        "Lenore Launer",
+        "Vilmundur Gudnason",
+        "M Daniele Fallin"
+      ],
+      "keywords": [],
+      "abbr": "Sci Transl Med"
     },
     {
       "doi": "10.1126/science.1160489",
@@ -1000,7 +3409,16 @@
       "topics": [
         "蛋白质组学"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Hsueh-Chi Sherry Yen",
+        "Qikai Xu",
+        "Danny M Chou",
+        "Zhenming Zhao",
+        "Stephen J Elledge"
+      ],
+      "keywords": [],
+      "abbr": "Science"
     },
     {
       "doi": "10.1001/jama.2025.11289",
@@ -1010,7 +3428,13 @@
       "topics": [
         "健康寿命"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Stephen B Kritchevsky",
+        "Steven R Cummings"
+      ],
+      "keywords": [],
+      "abbr": "JAMA"
     },
     {
       "doi": "10.1038/s41586-024-08026-3",
@@ -1021,7 +3445,34 @@
         "健康寿命",
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Andrea Di Francesco",
+        "Andrew G Deighan",
+        "Lev Litichevskiy",
+        "Zhenghao Chen",
+        "Alison Luciano",
+        "Laura Robinson",
+        "Gaven Garland",
+        "Hannah Donato",
+        "Matthew Vincent",
+        "Will Schott",
+        "Kevin M Wright",
+        "Anil Raj",
+        "G V Prateek",
+        "Martin Mullis",
+        "Warren G Hill",
+        "Mark L Zeidel",
+        "Luanne L Peters",
+        "Fiona Harding",
+        "David Botstein",
+        "Ron Korstanje",
+        "Christoph A Thaiss",
+        "Adam Freund",
+        "Gary A Churchill"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1016/j.cell.2022.11.001",
@@ -1031,7 +3482,16 @@
       "topics": [
         "因果机制"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Carlos López-Otín",
+        "Maria A Blasco",
+        "Linda Partridge",
+        "Manuel Serrano",
+        "Guido Kroemer"
+      ],
+      "keywords": [],
+      "abbr": "Cell"
     },
     {
       "doi": "10.1038/s41588-023-01627-0",
@@ -1041,7 +3501,12 @@
       "topics": [
         "因果机制"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "João Pedro de Magalhães"
+      ],
+      "keywords": [],
+      "abbr": "Nat Genet"
     },
     {
       "doi": "10.1038/s43587-026-01066-6",
@@ -1051,7 +3516,19 @@
       "topics": [
         "衰老测量"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Pei-Lun Kuo",
+        "Ann Zenobia Moore",
+        "Toshiko Tanaka",
+        "Daniel W Belsky",
+        "Ake Tzu-Hui Lu",
+        "Steve Horvath",
+        "Stefania Bandinelli",
+        "Luigi Ferrucci"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41591-023-02784-9",
@@ -1062,7 +3539,40 @@
         "衰老测量",
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Mahdi Moqri",
+        "Chiara Herzog",
+        "Jesse R Poganik",
+        "Kejun Ying",
+        "Jamie N Justice",
+        "Daniel W Belsky",
+        "Albert T Higgins-Chen",
+        "Brian H Chen",
+        "Alan A Cohen",
+        "Georg Fuellen",
+        "Sara Hägg",
+        "Riccardo E Marioni",
+        "Martin Widschwendter",
+        "Kristen Fortney",
+        "Peter O Fedichev",
+        "Alex Zhavoronkov",
+        "Nir Barzilai",
+        "Jessica Lasky-Su",
+        "Douglas P Kiel",
+        "Brian K Kennedy",
+        "Steven Cummings",
+        "P Eline Slagboom",
+        "Eric Verdin",
+        "Andrea B Maier",
+        "Vittorio Sebastiano",
+        "Michael P Snyder",
+        "Vadim N Gladyshev",
+        "Steve Horvath",
+        "Luigi Ferrucci"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s43587-024-00683-3",
@@ -1072,7 +3582,46 @@
       "topics": [
         "干预评价"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Biomarkers of Aging Consortium",
+        "Chiara M S Herzog",
+        "Ludger J E Goeminne",
+        "Jesse R Poganik",
+        "Nir Barzilai",
+        "Daniel W Belsky",
+        "Joe Betts-LaCroix",
+        "Brian H Chen",
+        "Michelle Chen",
+        "Alan A Cohen",
+        "Steven R Cummings",
+        "Peter O Fedichev",
+        "Luigi Ferrucci",
+        "Alexander Fleming",
+        "Kristen Fortney",
+        "David Furman",
+        "Vera Gorbunova",
+        "Albert Higgins-Chen",
+        "Lee Hood",
+        "Steve Horvath",
+        "Jamie N Justice",
+        "Douglas P Kiel",
+        "George A Kuchel",
+        "Jessica Lasky-Su",
+        "Nathan K LeBrasseur",
+        "Andrea B Maier",
+        "Birgit Schilling",
+        "Vittorio Sebastiano",
+        "P Eline Slagboom",
+        "Michael P Snyder",
+        "Eric Verdin",
+        "Martin Widschwendter",
+        "Alex Zhavoronkov",
+        "Mahdi Moqri",
+        "Vadim N Gladyshev"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41591-024-03483-9",
@@ -1082,7 +3631,24 @@
       "topics": [
         "个体差异"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "M Austin Argentieri",
+        "Najaf Amin",
+        "Alejo J Nevado-Holgado",
+        "William Sproviero",
+        "Jennifer A Collister",
+        "Sarai M Keestra",
+        "Midas M Kuilman",
+        "Bigina N R Ginos",
+        "Mohsen Ghanbari",
+        "Aiden Doherty",
+        "David J Hunter",
+        "Alexandra Alvergne",
+        "Cornelia M van Duijn"
+      ],
+      "keywords": [],
+      "abbr": "Nat Med"
     },
     {
       "doi": "10.1038/s43587-026-01113-2",
@@ -1092,7 +3658,14 @@
       "topics": [
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Andrew Zalesky",
+        "Junhao Wen",
+        "Ye Ella Tian"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s41586-023-06802-1",
@@ -1102,7 +3675,47 @@
       "topics": [
         "器官互作"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Hamilton Se-Hwee Oh",
+        "Jarod Rutledge",
+        "Daniel Nachun",
+        "Róbert Pálovics",
+        "Olamide Abiose",
+        "Patricia Moran-Losada",
+        "Divya Channappa",
+        "Deniz Yagmur Urey",
+        "Kate Kim",
+        "Yun Ju Sung",
+        "Lihua Wang",
+        "Jigyasha Timsina",
+        "Dan Western",
+        "Menghan Liu",
+        "Pat Kohlfeld",
+        "John Budde",
+        "Edward N Wilson",
+        "Yann Guen",
+        "Taylor M Maurer",
+        "Michael Haney",
+        "Andrew C Yang",
+        "Zihuai He",
+        "Michael D Greicius",
+        "Katrin I Andreasson",
+        "Sanish Sathyan",
+        "Erica F Weiss",
+        "Sofiya Milman",
+        "Nir Barzilai",
+        "Carlos Cruchaga",
+        "Anthony D Wagner",
+        "Elizabeth Mormino",
+        "Benoit Lehallier",
+        "Victor W Henderson",
+        "Frank M Longo",
+        "Stephen B Montgomery",
+        "Tony Wyss-Coray"
+      ],
+      "keywords": [],
+      "abbr": "Nature"
     },
     {
       "doi": "10.1038/s41467-021-23014-1",
@@ -1112,7 +3725,17 @@
       "topics": [
         "恢复能力"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Timothy V Pyrkov",
+        "Konstantin Avchaciov",
+        "Andrei E Tarkhov",
+        "Leonid I Menshikov",
+        "Andrei V Gudkov",
+        "Peter O Fedichev"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1038/s43587-024-00600-8",
@@ -1122,7 +3745,18 @@
       "topics": [
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Huige Tong",
+        "Varun B Dwaraka",
+        "Qingwen Chen",
+        "Qi Luo",
+        "Jessica A Lasky-Su",
+        "Ryan Smith",
+        "Andrew E Teschendorff"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-026-01268-y",
@@ -1132,7 +3766,14 @@
       "topics": [
         "衰老理论"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Matteo Ciarchi",
+        "Benjamin D Simons",
+        "Steffen Rulands"
+      ],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1038/s43587-026-01141-y",
@@ -1142,7 +3783,10 @@
       "topics": [
         "跨物种研究"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [],
+      "keywords": [],
+      "abbr": "Nat Aging"
     },
     {
       "doi": "10.1093/ageing/afac020",
@@ -1152,7 +3796,19 @@
       "topics": [
         "历史效应"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Erwin Stolz",
+        "Hannes Mayerl",
+        "Emiel O Hoogendijk"
+      ],
+      "keywords": [
+        "Mortality",
+        "Frailty",
+        "Older People",
+        "Trajectories"
+      ],
+      "abbr": "Age Ageing"
     },
     {
       "doi": "10.1038/s41564-025-01963-3",
@@ -1162,7 +3818,54 @@
       "topics": [
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Lev Litichevskiy",
+        "Maya Considine",
+        "Jasleen Gill",
+        "Vasuprada Shandar",
+        "Timothy O Cox",
+        "Hélène C Descamps",
+        "Kevin M Wright",
+        "Kevin R Amses",
+        "Lenka Dohnalová",
+        "Megan J Liou",
+        "Monika Tetlak",
+        "Mario R Galindo-Fiallos",
+        "Andrea C Wong",
+        "Patrick Lundgren",
+        "Junwon Kim",
+        "Giulia T Uhr",
+        "Ryan J Rahman",
+        "Sydney Mason",
+        "Carter Merenstein",
+        "Frederic D Bushman",
+        "Anil Raj",
+        "Fiona Harding",
+        "Zhenghao Chen",
+        "G V Prateek",
+        "Martin Mullis",
+        "Andrew G Deighan",
+        "Laura Robinson",
+        "Ceylan Tanes",
+        "Kyle Bittinger",
+        "Meenakshi Chakraborty",
+        "Ami S Bhatt",
+        "Hongzhe Li",
+        "Ian Barnett",
+        "Emily R Davenport",
+        "Karl W Broman",
+        "Maayan Levy",
+        "Robert L Cohen",
+        "David Botstein",
+        "Adam Freund",
+        "Andrea Di Francesco",
+        "Gary A Churchill",
+        "Mingyao Li",
+        "Christoph A Thaiss"
+      ],
+      "keywords": [],
+      "abbr": "Nat Microbiol"
     },
     {
       "doi": "10.1007/s11357-024-01226-9",
@@ -1172,7 +3875,21 @@
       "topics": [
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Alison Luciano",
+        "Laura Robinson",
+        "Gaven Garland",
+        "Bonnie Lyons",
+        "Ron Korstanje",
+        "Andrea Di Francesco",
+        "Gary A Churchill"
+      ],
+      "keywords": [
+        "Healthspan",
+        "Frailty Index"
+      ],
+      "abbr": "Geroscience"
     },
     {
       "doi": "10.1038/s41467-025-57807-5",
@@ -1182,7 +3899,18 @@
       "topics": [
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Yifan Yang",
+        "Avi Mayo",
+        "Tomer Levy",
+        "Naveh Raz",
+        "Ben Shenhar",
+        "Daniel F Jarosz",
+        "Uri Alon"
+      ],
+      "keywords": [],
+      "abbr": "Nat Commun"
     },
     {
       "doi": "10.1093/gerona/glaf161",
@@ -1192,7 +3920,18 @@
       "topics": [
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Benjamin Seligman",
+        "Dae Hyun Kim",
+        "Ariela Orkaby"
+      ],
+      "keywords": [
+        "Frailty",
+        "Longitudinal",
+        "Machine Learning"
+      ],
+      "abbr": "J Gerontol A Biol Sci Med Sci"
     },
     {
       "doi": "10.1007/s11357-024-01480-x",
@@ -1202,7 +3941,17 @@
       "topics": [
         "A01 归档"
       ],
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "authors": [
+        "Alison Luciano",
+        "Gary A Churchill"
+      ],
+      "keywords": [
+        "Aging",
+        "Study Design",
+        "Co-housing"
+      ],
+      "abbr": "Geroscience"
     }
   ],
   "datasets": [
