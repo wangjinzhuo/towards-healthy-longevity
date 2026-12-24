@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; connect-src 'self' https://api.github.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; connect-src 'self' https://thl-research-comments.cr7or9.chatgpt.site">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
@@ -425,6 +425,20 @@ body:has(dialog[open]){overflow:hidden}
 @keyframes drift{to{transform:translateX(-100%)}}
 @media(prefers-reduced-motion:reduce){#talk .lane span{padding:0 10px;animation:none;white-space:normal;overflow-wrap:anywhere}}
 @media(max-width:520px){#talk h2{width:100%}}
+#talk form{margin-top:16px;padding:16px;background:#f7f9fe;border-radius:14px}
+#talk label{display:block;font-size:.9rem;color:#263b60;font-weight:600}
+#talk input,#talk textarea{display:block;box-sizing:border-box;width:100%;font-family:inherit;font-size:16px;font-weight:400;line-height:1.55;color:#162747;background:white;border:1px solid #cfdbef;border-radius:9px;padding:11px 13px;margin:6px 0 12px}
+#talk input{max-width:22rem}
+#talk textarea{resize:vertical}
+#talk .sendbar{display:flex;justify-content:space-between;align-items:center}
+#talk [type=submit]{background:#294ec6;color:white;padding:0 20px;border-radius:22px}
+#talk button:disabled{opacity:.6}
+#talk .feedback:empty{display:none}
+#talk article{overflow-wrap:anywhere}
+#talk article p{white-space:pre-wrap}
+#talk article button{margin-right:16px}
+#talk .posts{max-height:32rem;overflow:auto}
+#talk .replyto{overflow-wrap:anywhere}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
@@ -1529,49 +1543,95 @@ function mountTalk(){
  if($('#talk'))$('#talk').remove();
  const box=document.createElement('section');
  box.id='talk';
- const repo='wangjinzhuo/towards-healthy-longevity',url='https://github.com/'+repo+'/issues';
- const topic=home?'综合讨论':run.id;
- box.innerHTML=`<div class="talkbar"><h2>研究留言板</h2><button type="button" aria-pressed="false">开启弹幕</button><a target="_blank" rel="noopener noreferrer">写留言 ↗</a></div>
- <p class="notice">留言会公开显示。请在 GitHub 登录后填写正文并提交，保留标题中的 [THL]。请勿发布个人信息、受限数据或未公开成果。</p>
- <div class="lane" hidden><span></span></div><div class="posts"></div><p class="notice"><span class="state">正在读取留言…</span>　<a target="_blank" rel="noopener noreferrer" href="${url}?q=is%3Aissue+is%3Aopen+%22THL%22">查看全部讨论 ↗</a></p>`;
+ const topic=home?'':run.id;
+ const endpoint='https://thl-research-comments.cr7or9.chatgpt.site/comments?topic=';
+ box.innerHTML=`<div class="talkbar"><h2>研究留言板</h2><button type="button" aria-pressed="false">开启弹幕</button></div>
+ <p class="notice">无需登录 · 昵称未经验证 · 留言公开可见，请勿填写个人信息、受限数据或未公开成果。</p>
+ <div class="lane" hidden><span></span></div>
+ <form><label>昵称<input required name="nick" autocomplete="nickname" placeholder="怎么称呼你？" maxlength="20"></label>
+ <div class="replyto" hidden><span></span> <button type="button">取消回复</button></div>
+ <label>留言<textarea name="message" required maxlength="400" rows="3" placeholder="分享想法、提出问题，或推荐一篇论文…"></textarea></label>
+ <div class="sendbar"><small>0 / 400</small><button type="submit">发表留言</button></div><p class="feedback" role="status"></p></form>
+ <div class="posts"></div><p class="notice"><span class="state">正在读取留言…</span>　<button type="button" class="reload">刷新</button></p>`;
  if(home)home.after(box);else $('main').append(box);
  const select=q=>box.querySelector(q);
- select('.talkbar a').href=url+'/new?title='+encodeURIComponent('[THL] '+topic+' · ');
- const btn=select('button'),lane=select('.lane'),state=select('.state');
+ const btn=select('.talkbar button'),lane=select('.lane'),state=select('.state'),form=select('form'),nick=select('input'),msg=select('textarea'),feedback=select('.feedback'),submit=select('[type=submit]');
+ let parent=null,own=[],key='',cursor=0,messages=[],previous='',busy=false,requestId=null;
+ const read=k=>{try{return localStorage.getItem('thl-'+k)||''}catch{return ''}};
+ const save=(k,v)=>{try{localStorage.setItem('thl-'+k,v)}catch{}};
+ const uid=()=>crypto.randomUUID();
+ nick.value=read('name');
+ try{own=JSON.parse(read('own')||'[]')}catch{}
+ key=read('key');
  btn.onclick=()=>{lane.hidden=!lane.hidden;btn.setAttribute('aria-pressed',String(!lane.hidden));btn.textContent=lane.hidden?'开启弹幕':'关闭弹幕'};
- 
- let busy=false,last=0,previous='',cursor=0,messages=[];
  function next(){select('.lane span').textContent=messages.length?messages[cursor++%messages.length]:'暂无留言，欢迎分享想法'}
  select('.lane span').onanimationiteration=next;
- async function load(){
-  if(document.hidden||busy||!box.isConnected||Date.now()-last<110000)return;
-  busy=true;last=Date.now();
-  const ctl=talkAbort=new AbortController();const limit=setTimeout(()=>ctl.abort(),15000);
-  try{
-   const response=await fetch('https://api.github.com/repos/'+repo+'/issues?state=open&sort=updated&per_page=30',{signal:ctl.signal,credentials:'omit',referrerPolicy:'no-referrer'});
-   if(!response.ok)throw Error();
-   const data=await response.json();
-   const posts=data.filter(x=>!x.pull_request&&/^\[THL\]\s*/i.test(x.title)&&Number.isSafeInteger(x.number)&&(home||x.title.includes(topic))).slice(0,5);
-   const key=JSON.stringify(posts.map(p=>[p.number,p.updated_at,p.comments]));
-   if(previous!==key){
-    previous=key;messages=[];cursor=0;
-    const list=select('.posts');list.replaceChildren();
-    for(const p of posts){
-     const author='@'+(p.user?.login||'访客'),body=(p.body||p.title.replace(/^\[THL\]\s*/i,'')).trim();
-     const card=document.createElement('article');
-     card.innerHTML='<small></small><p></p><a target="_blank" rel="noopener noreferrer"></a>';
-     card.querySelector('small').textContent=author+' · '+p.title.slice(5).trim()+' · '+new Date(p.created_at).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
-     card.querySelector('p').textContent=body.slice(0,320)+(body.length>320?'…':'');
-     const link=card.querySelector('a');link.href=url+'/'+p.number;link.textContent='查看与回复 ('+p.comments+') ↗';
-     list.append(card);messages.push(author+'　'+Array.from(body).slice(0,50).join(''));
-    }
-    next();
-   }
-   state.textContent=(posts.length?'按最近互动排序':'暂无留言，欢迎分享想法')+' · 每 2 分钟检查更新';
-  }catch(e){state.textContent='暂时无法同步，请到 GitHub 查看';}
-  finally{busy=false;clearTimeout(limit)}
+ function reply(x){
+  parent=x;requestId=null;select('.replyto').hidden=!x;
+  select('.replyto span').textContent=x?'回复 '+x.name:'';
+  if(x)msg.focus();
  }
- load();talkTimer=setInterval(load,120000);
+ select('.replyto button').onclick=()=>reply(null);
+ form.oninput=()=>{requestId=null;select('.sendbar small').textContent=msg.value.length+' / 400';feedback.textContent=''};
+ async function change(data,scope){
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);
+  try{
+   const r=await fetch(endpoint+encodeURIComponent(scope),{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...data,key}),signal:c.signal});
+   const result=await r.json();
+   if(!r.ok||!result.ok){feedback.textContent=result.error||'操作未完成，请稍后再试';return false}
+   return true
+  }catch{feedback.textContent='暂时无法确认结果，内容已保留。请先刷新留言列表。';return false}
+  finally{clearTimeout(timer)}
+ }
+ form.onsubmit=async e=>{
+  e.preventDefault();
+  if(submit.disabled)return;
+  if(!nick.value.trim()||!msg.value.trim()){feedback.textContent='请填写昵称和留言';return}
+  if(!key){key=uid();save('key',key)}
+  const id=requestId||(requestId=uid());
+  submit.disabled=nick.disabled=msg.disabled=true;feedback.textContent='发送中…';
+  try{
+   if(await change({name:nick.value,body:msg.value,id,parent:parent?.id},parent?.topic??topic)){
+    own=[id,...own].slice(0,100);save('own',JSON.stringify(own));save('name',nick.value.trim());
+    msg.value='';reply(null);select('.sendbar small').textContent='0 / 400';feedback.textContent='已发表';await load(true)
+   }
+  }finally{submit.disabled=nick.disabled=msg.disabled=false}
+ };
+ async function load(force=false){
+  if(document.hidden||!box.isConnected)return;
+  if(busy&&!force)return;
+  if(busy)talkAbort.abort();
+  busy=true;
+  const ctl=talkAbort=new AbortController(),limit=setTimeout(()=>ctl.abort(),12000);
+  try{
+   const r=await fetch(endpoint+encodeURIComponent(topic),{cache:'no-store',signal:ctl.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+   const data=await r.json();
+   if(!r.ok||!Array.isArray(data.notes))throw Error();
+   if(!box.isConnected||ctl!==talkAbort)return;
+   const notes=data.notes;
+   if(previous!==JSON.stringify(notes)){
+    previous=JSON.stringify(notes);cursor=0;messages=[];
+    const list=select('.posts');list.replaceChildren();
+    for(const x of notes){
+     const card=document.createElement('article'),target=notes.find(y=>y.id===x.parent);
+     card.innerHTML='<strong></strong> <small></small><p></p><button type="button">回复</button>';
+     card.querySelector('strong').textContent=x.name+(x.parent?' 回复 '+(target?.name||'先前留言'):'');
+     card.querySelector('small').textContent=(x.topic?x.topic+' · ':'')+new Date(x.created).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
+     card.querySelector('p').textContent=x.body;card.querySelector('button').onclick=()=>reply(x);
+     if(own.includes(x.id)){
+      const del=document.createElement('button');del.type='button';del.textContent='撤回';
+      del.onclick=async()=>{if(confirm('确认撤回这条公开留言？')&&await change({id:x.id,delete:true},x.topic)){feedback.textContent='已撤回';await load(true)}};
+      card.append(del)
+     }
+     list.append(card);messages.push(x.name+'　'+Array.from(x.body).slice(0,50).join(''));
+    }
+    next()
+   }
+   state.textContent=(notes.length?'显示最近 '+notes.length+' 条':'暂无留言，欢迎分享想法')+' · 每 15 秒刷新';
+  }catch{if(ctl===talkAbort)state.textContent='留言服务暂时无法连接，请稍后重试'}
+  finally{if(ctl===talkAbort)busy=false;clearTimeout(limit)}
+ }
+ select('.reload').onclick=()=>load(true);load();talkTimer=setInterval(()=>load(),15000);
 }
 function startLiveDashboard(){
  updateBeijingClock();
