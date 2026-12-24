@@ -439,6 +439,77 @@ body:has(dialog[open]){overflow:hidden}
 #talk article button{margin-right:16px}
 #talk .posts{max-height:32rem;overflow:auto}
 #talk .replyto{overflow-wrap:anywhere}
+</style><style>body.dashboard{background:#10121e;color:#e9edfc;--ink:#edf2ff;--muted:#adb6d0;--line:#343951;--blue:#66d4ff;--paper:#10121e;--soft:#24293f;color-scheme:dark}
+.dashboard .wrap{max-width:1220px;width:94%}
+.dashboard header,.dashboard footer{background:#1c2032;border-color:#30364b}
+.dashboard :is(.brand,nav a,.edition,footer *,.catalog h2,.topic *,.resource *,.catalog .deck,.metadata,.catalog button){color:#dbe3fa}
+.dashboard nav a[aria-current],.dashboard .priority,.dashboard .catalog .textlink{color:#66d4ff}
+.dashboard main{padding-top:16px}
+#projects{font:14px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#e9edfc;margin:0}
+#projects button{font:inherit;color:inherit;cursor:pointer;border:0;padding:0;background:transparent;min-height:0;border-radius:0}
+#projects button:focus-visible{outline:2px solid cyan}
+.rail,.pt,.legend,.dStats{display:flex;align-items:center;gap:16px}
+.rail,.pt,.legend,.dStats,.dEvent time{color:#abb5d1;font-size:13px}
+.rail b,.pt h2,.pt strong{margin-right:auto!important}
+.rail b,.pt strong,.rail strong,.legend b{color:#ebf1ff;font-size:15px}
+.signal i,.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8992ad;margin-right:6px}
+.online .signal i{background:#2cd9ab;box-shadow:0 0 9px #30dcac;animation:beat 1s infinite alternate}
+@keyframes beat{to{opacity:.45}}
+.chain{display:flex;gap:clamp(22px,3vw,52px);padding:14px 12px 27px 23px;overflow:auto;scrollbar-width:thin;scrollbar-color:#475377 transparent}
+#projects .block{flex:1 0 124px;position:relative;text-align:center;--top:#554ab5;--side:#302972;--end:#2466bb;--start:#493799}
+#projects .block.wait{--top:#26766e;--side:#15463f;--end:#147573;--start:#244a49}
+#projects .block.hold{--top:#b57436;--side:#79451e;--start:#76432c;--end:#b06a24}
+.block span{display:block;color:#87d4ff;font:600 13px/26px monospace;margin-bottom:19px}
+.block div{position:relative;background:linear-gradient(155deg,var(--start),var(--end));padding:15px 1px;color:white;box-shadow:0 8px 15px #06071570;transition:filter .2s}
+.block div:before,.block div:after{content:"";position:absolute}
+.block div:before{inset:-12px 0 auto 0;height:12px;background:var(--top);transform-origin:left bottom;transform:skewX(45deg)}
+.block div:after{inset:0 auto 0 -12px;width:12px;background:var(--side);transform-origin:right top;transform:skewY(45deg)}
+.block b,.block em,.block small{display:block}
+.block b{font-size:clamp(16px,1.45vw,21px);margin:5px 0}
+.block em{font:500 13px/1.6 system-ui;color:#fff2bf}
+.block small{font-size:13px;color:#f0f5ff}
+.block:hover div,.block[aria-pressed=true] div{filter:brightness(1.22)}
+.block[aria-pressed=true]:after{content:"";position:absolute;bottom:-18px;left:calc(50% - 9px);border:9px solid transparent;border-bottom-color:#72ddff}
+.block.ok:has(+.block.hold):before{content:"";position:absolute;right:calc(-1.5vw - 6px);top:30px;bottom:-10px;border-right:2px dashed #727b96}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#projects .panel{display:flex;flex-direction:column;background:#1c2032;padding:20px 24px;border-radius:8px;gap:12px;border:1px solid #2a3046;min-width:0}
+#projects .pt h2,#projects h3{font:650 18px/1.45 system-ui;color:white;margin:0;letter-spacing:0}
+#projects h3{font-size:24px}
+#projects a,#projects .deep,.dEvent strong,.entry span:first-child{color:#66ceff;text-decoration:none}
+#projects a:hover,#projects .deep:hover{text-decoration:underline}
+.dStats{justify-content:space-between}
+.dStats b{display:block;font-size:clamp(21px,2vw,29px);color:white}
+.meter{height:10px;display:flex;gap:3px;border-radius:3px;overflow:hidden}
+.meter i{min-width:3px}
+.legend{flex-wrap:wrap;gap:6px 20px}
+.pt.lower{border-top:1px solid #343950;padding-top:12px;justify-content:space-between;margin-top:auto}
+#projects p{color:#c8d0e7;font:15px/1.65 system-ui;margin:0}
+#projects p strong{color:#82dcff}
+.badge{font-size:13px;font-weight:550;color:#bac6da;width:max-content;background:#30374d;border-radius:4px;padding:3px 9px}
+.ok .badge,.go .badge{background:#143e40;color:#60e3c3}
+.hold .badge{background:#483423;color:#ffc170}
+#projects .ledger{margin-top:18px;gap:0}
+.ledger .pt{padding-bottom:14px}
+#projects .entry,.dEvent{display:grid;grid-template-columns:32px 120px 100px 1fr;align-items:center;gap:10px;text-align:left;padding:13px 8px;border-top:1px solid #32384f;width:100%}
+.dEvent{grid-template-columns:170px 110px 1fr}
+#projects .entry:hover,#projects .entry[aria-pressed=true]{background:#262d46}
+.ledger span:last-child{color:#bdc7df}
+.dashboard :is(#talk,.catalog,.catalog button,#talk input,#talk textarea,#talk article,dialog){background:#1c2032;color:#e5ebff;border-color:#323950}
+.dashboard :is(#talk,.catalog) :is(h2,.notice,.notice *,small,.metadata,.deck,.type,.discipline,.species,.posts *,label){color:#c3cde6}
+.dashboard :is(.catalog button:hover,.catalog button[aria-pressed=true],#talk input,#talk textarea){background:#303855}
+.dashboard #talk button{color:#80d5ff;background:#24304b;border-color:#435675}
+.dashboard #talk button[type=submit]{background:#3066ce;color:white}
+.dashboard dialog{color-scheme:light;background:white;color:#142444;--ink:#142444;--muted:#52617b;--blue:#214aca;--line:#dce3ef;--paper:white;--soft:#f4f7fc}
+.dashboard :is(.catalog,#talk){scroll-margin-top:120px}
+@media(max-width:800px){.pair{grid-template-columns:1fr}.focusbox{grid-row:1}.dashboard .wrap{width:93%}#projects .panel{padding:15px}.rail,.pt{gap:8px}.rail,.pt,.legend{font-size:12px}.rail strong,.rail b{font-size:13px}.chain{padding-top:6px;gap:26px}#projects .entry,.dEvent{grid-template-columns:auto 1fr auto;gap:6px 12px}.ledger span:last-child{grid-column:1/-1}.dEvent{grid-template-columns:1fr auto}.block div{padding:10px 0}.rail{flex-wrap:wrap}.legend{gap:10px}.pt{flex-wrap:wrap}.dashboard .edition{display:none}}
+.dashboard #talk form,.dashboard .resource-note,.dashboard .cohort,.dashboard .cohort *{background:#242b42;border-color:#39435c;color:#dbe5ff}
+.dashboard .cohort .co-count b,.dashboard .cohort .co-name{color:#79d2ff}
+.dashboard .catalog{border-radius:8px;padding:16px}
+.dashboard #talk ::placeholder{color:#b3bfda}
+.dashboard .edition{display:none}
+.dashboard .header-inner nav{flex:1;justify-content:space-between}
+.dashboard #talk .reload{padding:4px 8px}
+@media(max-width:800px){.dashboard .header-inner nav{flex:auto;width:100%}.dashboard .catalog{padding:10px}.dashboard .header-inner nav a{font-size:clamp(12px,3.7vw,15px)}}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
@@ -1510,19 +1581,50 @@ function dataList(filter){
 
 let liveFeed={"updated_at": "2026-12-22T17:07:42+08:00", "refresh_seconds": 60, "carousel_seconds": 8, "projects": [{"id": "A01-R01", "title": "衰老有记忆吗？", "status": "HOLD · 暂缓确证", "phase": "稳健性检验", "summary": "DRiDO 小鼠早期虚弱评分顺序的预测增益对分组方式敏感，尚无稳定的历史顺序增益证据。", "latest": "完成第二套算法复算，并构造无生物学记忆的测量误差模拟反例。", "next": "获取同日重复评分，估计测量误差，再决定是否进入确证分析。", "stage": "假说与查新 ✓　数据审计 ✓　开发分析 ✓　稳健性检验进行中　独立验证待启动", "detail": "#project/A01-R01", "milestones": [{"name": "假说与查新", "state": "done"}, {"name": "数据核对", "state": "done"}, {"name": "开发集分析", "state": "done"}, {"name": "稳健性检验", "state": "active"}, {"name": "独立验证", "state": "pending"}, {"name": "论文决策", "state": "pending"}]}], "activities": [{"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "研究决策", "text": "按繁育世代划分后增益反转，暂缓确证。"}, {"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "追加模拟", "text": "即使没有生物学记忆，测量误差也可能产生正增益。"}, {"date": "2026-12-22T17:07:42+08:00", "project": "A01-R01", "type": "数值复核", "text": "两套实现的最大绝对差为 1.24 × 10⁻⁸。"}, {"date": "2026-12-22T17:02:52+08:00", "project": "A01-R01", "type": "分析代码", "text": "实现分组交叉验证和逐组删除分析。"}, {"date": "2026-12-22T17:01:44+08:00", "project": "A01-R01", "type": "研究设计", "text": "预先记录顺序对照方案，保留 G28 组用于后续验证。"}]};
 let li=0,ai=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,cycle,poll,epoch=0;
-function livePulseMarkup(){return `<div class="live-top"><div><div class="live-kicker">LIVE RESEARCH PULSE</div><h2>在研项目</h2></div><div class="live-indicator"><i class="live-dot"></i><span>北京时间 <time id="bjClock" aria-live="off"></time></span></div></div>
-<div id="feature"></div><div class="live-activity"><div class="live-activity-head"><h3>最近科研动态</h3><div class="live-controls"><button id="prevP" aria-label="上一项">‹</button><button id="pauseP"></button><button id="nextP" aria-label="下一项">›</button></div></div><div id="recent" class="live-activity-list"></div></div><div class="live-foot"><span id="sync">正在连接</span><span>每 60 秒检查更新</span></div>`}
-function paintPulse(){
- const p=liveFeed.projects[li],id=safe(p.id),has=runs.some(r=>r.id===p.id);
- const log=has?path('log',id):'#recent';
- $('#feature').innerHTML=`<article class="live-card"><div><div class="live-meta"><span class="mono">${id}　/　${safe(p.phase)}</span><span class="live-state">${safe(p.status)}</span></div><h3><a href="${log}">${safe(p.title)}</a></h3><p>${safe(p.summary||p.latest)}</p><div class="live-label">最近进展</div><p>${safe(p.latest)}</p><div class="live-label">下一步</div><p>${safe(p.next)}</p><div class="live-actions">${has?'<a href="'+log+'">完整研究日志 →</a><a href="'+path('project',id)+'">课题详情</a><button class="textlink" data-run="'+id+'" data-decision>决策依据</button>':'<button class="textlink" id="moreP">项目活动记录 →</button>'}</div></div><aside class="live-side"><div class="live-label">研究阶段</div><div class="live-stage">${p.milestones.map(m=>'<div class="'+safe(m.state)+'">'+safe(m.name)+(m.state==='done'?' ✓':m.state==='active'?' · 当前':'')+'</div>').join('')}</div></aside></article>`;
- if(!has)$('#moreP').onclick=()=>openRecord(id,p.title,liveFeed.activities.filter(a=>a.project===p.id).map(a=>'<p>'+safe(a.date)+' '+safe(a.text)+'</p>').join('')||'<p>暂无记录</p>');
- $('#recent').innerHTML=liveFeed.activities.slice(0,5).map((a,i)=>`<article class="live-activity-item ${i===ai?'current':''}"><time>${safe(new Date(a.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'}))}</time><b>${safe(a.type)} · ${safe(a.project)}</b><p>${safe(a.text)}</p></article>`).join('');
+let picked=-1;
+function dashboardMarkup(){
+return `<section id="projects"><div class="rail"><b>研究任务链</b><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
+<div id="monitor"></div></section>`
 }
-function stepPulse(n){
- const count=liveFeed.projects.length,len=Math.min(5,liveFeed.activities.length)||1;
- li=(li+n+count)%count;ai=(ai+n+len)%len;
- if(count>1)paintPulse();else document.querySelectorAll('#recent article').forEach((a,i)=>a.classList.toggle('current',i===ai))
+function paintPulse(){
+const p=liveFeed.projects[0],ms=p.milestones,active=ms.findIndex(m=>m.state==='active'),done=ms.filter(m=>m.state==='done').length;
+if(picked<0||picked>=ms.length)picked=Math.max(0,active);
+const held=/HOLD|暂缓/.test(p.status),f=portfolio.files;
+const inventory=groups.slice(1).map(g=>portfolio.datasets.filter(x=>x.species===g).length);
+const records=[
+['早期顺序','固定当前虚弱水平后，检验早期评分顺序能否改善后续预测。','以无顺序信息的模型作为参照。','context'],
+['487 只','937 只雌鼠中，487 只完成四次访视。开发集 404 只，封存 82 只，另排除 1 只。','维持开发集与封存集隔离。','audit'],
+['6 / 10 批','按批次验证时，10 个批次中有 6 个预测误差下降。','比较不同分组方式，评估增益是否稳定。','development'],
+['分组反转','按繁育世代划分后增益反转。模拟显示，测量误差也可能造成表观增益。',p.next,'review'],
+['82 只封存','G28 的 82 只小鼠结局保持封存，尚无独立验证结果。','待稳健性问题解决，经 PI 决策后再启动。','review'],
+['待评估','现有证据不足以支持生物学记忆结论。','根据复核结果决定论文方向或保留探索报告。','review']];
+const rows=ms.map((m,i)=>{
+const k=m.state==='done'?0:m.state==='active'?held?1:2:3;
+return {name:safe(m.name),code:String(i+1).padStart(2,'0'),cls:['ok','hold','go','wait'][k],label:['已完成','暂缓确证','执行中','待启动'][k],r:p.id==='A01-R01'&&p.status.includes('HOLD')&&m.name===['假说与查新','数据核对','开发集分析','稳健性检验','独立验证','论文决策'][i]?records[i]:[m.name,p.summary,p.next,'']}});
+const a=rows[picked],tones=['#3eaeff','#997aff','#36dac1'];
+const meter=(nums,labels)=>`<div class="meter">${nums.map((n,i)=>`<i style="flex:${n};background:${tones[i]}"></i>`).join('')}</div><div class="legend">${labels.map((l,i)=>`<span><i style="background:${tones[i]}"></i>${l} <b>${nums[i]}</b></span>`).join('')}</div>`;
+const jump=(id,name)=>`<button class="deep" data-scroll="${id}">${name} ↘</button>`;
+$('#monitor').innerHTML=`<div class="chain">${rows.map((m,i)=>`<button class="block ${m.cls}" aria-pressed="${i===picked}" data-pick="${i}"><span>THL · ${m.code}</span><div><small>${m.label}</small><b>${m.name}</b><em>${safe(m.r[0])}</em></div></button>`).join('')}</div>
+<div class="pair"><section class="panel"><div class="pt"><h2>数据情况</h2>${jump('datasets','公共数据')} ${jump('cohorts','受限队列')}</div>
+<div class="dStats"><span><b>${portfolio.datasets.length}</b>公共数据集</span><span><b>${f.total}</b>文件与分卷</span><span><b>${disk(f.bytes)}</b>索引总量</span></div>
+${meter(inventory,['人类','小鼠','跨物种'])}
+<div class="pt lower"><strong>DRiDO · 四次访视</strong><span>487 / 937 只</span></div>${meter([404,82,1],['开发','封存','排除'])}
+<div class="pt lower"><span>核对于 ${safe(f.checked)}</span>${jump('questions','十大问题')}</div></section>
+<section class="panel focusbox ${a.cls}"><div class="pt"><h2>关键任务</h2><a href="#project/${p.id}">${p.id} ↗</a></div>
+<h3>${safe(p.title)}</h3><div class="pt"><strong>${a.code}　${a.name}</strong><b class="badge">${a.label}</b></div>
+<p>${safe(a.r[1])}</p><p><strong>下一步　</strong>${safe(a.r[2])}</p>
+<div class="pt lower"><a href="#log/${p.id}${a.r[3]?'?stage='+a.r[3]:''}">查看依据 ↗</a>${jump('talk','写留言')}</div></section></div>
+<section class="panel ledger"><div class="pt"><h2>任务执行情况</h2><span>${done} / ${ms.length} 已完成</span><a href="#analysis/${p.id}">数据分析 ↗</a></div>
+${rows.map((m,i)=>`<button class="entry ${m.cls}" data-pick="${i}" aria-pressed="${picked===i}"><span>${m.code}</span><strong>${m.name}</strong><b class="badge">${m.label}</b><span>${safe(m.r[1])}</span></button>`).join('')}</section>
+<section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
+${liveFeed.activities.slice(0,6).map(v=>`<div class="dEvent"><time>${new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'})}</time><strong>${safe(v.type)}</strong><span>${safe(v.text)}</span></div>`).join('')}</section>`;
+const chain=$('.chain'),sel=$('.block[aria-pressed=true]');
+chain.scrollLeft=sel.getBoundingClientRect().left-chain.getBoundingClientRect().left-(chain.clientWidth-sel.offsetWidth)/2;
+$('#monitor').onclick=e=>{
+const b=e.target.closest('button');if(!b)return;
+if(b.dataset.scroll)document.getElementById(b.dataset.scroll).scrollIntoView({block:'start'});
+if(b.dataset.pick){const entry=b.classList.contains('entry');picked=Number(b.dataset.pick);paintPulse();$(entry?'.entry[aria-pressed=true]':'.block[aria-pressed=true]').focus({preventScroll:true});if(entry||innerWidth<760)$('.focusbox').scrollIntoView({block:'center'})}
+}
 }
 const bjFormat=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
 let bjTimer,talkTimer,talkAbort;
@@ -1638,9 +1740,7 @@ function startLiveDashboard(){
  mountTalk();
  clearInterval(cycle);clearInterval(poll);const token=++epoch;
  const el=$('#projects');if(!el||!$('#sync'))return;
- const pause=$('#pauseP'),label=()=>{pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'播放轮播':'暂停轮播')};
- pause.onclick=()=>{paused=!paused;label()};label();
- $('#prevP').onclick=()=>stepPulse(-1);$('#nextP').onclick=()=>stepPulse(1);paintPulse();
+ paintPulse();
  async function syncPulse(){
  try{
  const res=await fetch('./research-live.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
@@ -1654,15 +1754,13 @@ function startLiveDashboard(){
  }catch(e){if(token===epoch){el.classList.remove('online');$('#sync').textContent='连接不可用 · 最近快照'}}
  }
  syncPulse();poll=setInterval(syncPulse,60000);
- cycle=setInterval(()=>{if(!paused&&!document.hidden&&!$('#feature').contains(document.activeElement)&&!$('#details').open)stepPulse(1)},8000)
+
 }
 function portfolioHome(){
  species='全部';
  const {datasets,projects,questions,files}=portfolio;
  const jumps=[['questions',questions.length,'关键问题'],['datasets',datasets.length,'公共数据'],['cohorts',4,'受限队列'],['projects',projects.length,'在研项目']];
- return '<section class="overview-hero"><div><h1>健康长寿研究总览</h1><p class="aim">如何延缓功能衰退，让人们更长久地保持独立生活的能力？</p><div class="jumps">'+jumps.map(([id,n,label])=>'<button data-jump="'+id+'"><b>'+n+'</b>'+label+'</button>').join('')+'</div></div><div id="art" aria-hidden="true"></div></section>'+
- '<section id="projects" tabindex="-1" class="live-pulse">'+livePulseMarkup()+'</section>'+
- '<section id="cohorts" class="catalog" tabindex="-1"><div class="topic-head"><h2>受限访问队列</h2><span class="metadata">4 个队列 · 6 个分析人群</span></div><p class="deck">仅展示研究概况，不提供个体数据下载。人数按本研究纳入范围统计，UKB 三个人群有重叠，不能直接相加。</p><div class="co-grid"><details class="cohort"><summary><span class="co-name">UK Biobank</span><span class="co-site">英国 · 人群随访</span><span class="co-count"><b>35,836</b> 人　Olink 主分析</span><span class="co-text">14,766 人具备蛋白、功能和代谢三维数据。另有 1,006 人接受三次蛋白组测量。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>多维衰老与疾病风险</strong><p>主分析涵盖 11 个器官，使用 2,922 种血浆蛋白。三维交集还包括 21 项功能指标和 107 项核磁共振代谢指标。</p><p>三访共同测量 1,463 种蛋白，首末访间隔中位数为 12 年。998 人至少两次可计算器官衰老异步性（OA²），894 人三次齐全。三访与主分析有 87 人重叠。</p><p><b>访问条件　</b>通过 UK Biobank 申请，在获批项目范围内使用。</p></div></details><details class="cohort"><summary><span class="co-name">湖北 HMACS</span><span class="co-site">武汉及大悟 · 社区老年人</span><span class="co-count"><b>911</b> 人　血浆质谱蛋白组</span><span class="co-text">结合握力、步速、虚弱评分和认知评估，研究身体功能与认知衰退的关系。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>高龄人群的功能与认知</strong><p>覆盖武汉 31 个城市社区和大悟县 60 个村。血浆采用数据非依赖采集质谱（DIA-MS）测量。</p><p>905 人有认知诊断，411 人有虚弱评分。部分参与者另有 APOE 基因型及血清淀粉样蛋白、磷酸化 tau 等标志物，各项可用人数不同。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">复旦华山 HNBC</span><span class="co-site">上海 · 神经专科门诊</span><span class="co-count"><b>57</b> 人　不重复参与者</span><span class="co-text">32 人提供脑脊液，54 人提供血浆，其中 29 人同时提供两种样本。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>中枢与外周衰老</strong><p>华山医院队列包括阿尔茨海默病、帕金森病患者及神经科对照。两种体液均有蛋白组和代谢组测量。</p><p>质控后脑脊液保留 1,011 种蛋白，血浆保留 1,931 种。比较同一个人的中枢与外周信号时，应以配对样本为准。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">北京社区 CMCS</span><span class="co-site">北京 · 18 年纵向随访</span><span class="co-count"><b>2,621</b> 人　蛋白组子队列</span><span class="co-text">四轮共 5,458 份血浆样本，527 人四次测量齐全。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>个体衰老轨迹与长期结局</strong><p>中国多省市队列研究的北京社区蛋白组子队列。采用 SomaScan 11K 平台，共 10,776 个适配体。</p><p>按本研究分析范围，2002、2007、2012 和 2020 年分别有 2,621、1,056、1,048 和 733 人。可结合死亡、心力衰竭和心血管事件研究长期轨迹。</p><p><b>访问条件　</b>须向 CMCS 数据访问委员会申请。</p></div></details></div></section>'+
+ return dashboardMarkup()+'<section id="cohorts" class="catalog" tabindex="-1"><div class="topic-head"><h2>受限访问队列</h2><span class="metadata">4 个队列 · 6 个分析人群</span></div><p class="deck">仅展示研究概况，不提供个体数据下载。人数按本研究纳入范围统计，UKB 三个人群有重叠，不能直接相加。</p><div class="co-grid"><details class="cohort"><summary><span class="co-name">UK Biobank</span><span class="co-site">英国 · 人群随访</span><span class="co-count"><b>35,836</b> 人　Olink 主分析</span><span class="co-text">14,766 人具备蛋白、功能和代谢三维数据。另有 1,006 人接受三次蛋白组测量。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>多维衰老与疾病风险</strong><p>主分析涵盖 11 个器官，使用 2,922 种血浆蛋白。三维交集还包括 21 项功能指标和 107 项核磁共振代谢指标。</p><p>三访共同测量 1,463 种蛋白，首末访间隔中位数为 12 年。998 人至少两次可计算器官衰老异步性（OA²），894 人三次齐全。三访与主分析有 87 人重叠。</p><p><b>访问条件　</b>通过 UK Biobank 申请，在获批项目范围内使用。</p></div></details><details class="cohort"><summary><span class="co-name">湖北 HMACS</span><span class="co-site">武汉及大悟 · 社区老年人</span><span class="co-count"><b>911</b> 人　血浆质谱蛋白组</span><span class="co-text">结合握力、步速、虚弱评分和认知评估，研究身体功能与认知衰退的关系。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>高龄人群的功能与认知</strong><p>覆盖武汉 31 个城市社区和大悟县 60 个村。血浆采用数据非依赖采集质谱（DIA-MS）测量。</p><p>905 人有认知诊断，411 人有虚弱评分。部分参与者另有 APOE 基因型及血清淀粉样蛋白、磷酸化 tau 等标志物，各项可用人数不同。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">复旦华山 HNBC</span><span class="co-site">上海 · 神经专科门诊</span><span class="co-count"><b>57</b> 人　不重复参与者</span><span class="co-text">32 人提供脑脊液，54 人提供血浆，其中 29 人同时提供两种样本。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>中枢与外周衰老</strong><p>华山医院队列包括阿尔茨海默病、帕金森病患者及神经科对照。两种体液均有蛋白组和代谢组测量。</p><p>质控后脑脊液保留 1,011 种蛋白，血浆保留 1,931 种。比较同一个人的中枢与外周信号时，应以配对样本为准。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">北京社区 CMCS</span><span class="co-site">北京 · 18 年纵向随访</span><span class="co-count"><b>2,621</b> 人　蛋白组子队列</span><span class="co-text">四轮共 5,458 份血浆样本，527 人四次测量齐全。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>个体衰老轨迹与长期结局</strong><p>中国多省市队列研究的北京社区蛋白组子队列。采用 SomaScan 11K 平台，共 10,776 个适配体。</p><p>按本研究分析范围，2002、2007、2012 和 2020 年分别有 2,621、1,056、1,048 和 733 人。可结合死亡、心力衰竭和心血管事件研究长期轨迹。</p><p><b>访问条件　</b>须向 CMCS 数据访问委员会申请。</p></div></details></div></section>'+
  '<div class="home-columns"><section id="questions" class="catalog" tabindex="-1"><div class="topic-head"><h2>健康长寿研究的关键未解问题</h2></div><p class="deck">研究优先级依据：对健康寿命的影响、机制解释力和对其他研究的帮助。点击查看研究思路与文献。</p><div class="topics">'+
  questions.map((q,i)=>'<button class="topic" data-question="'+q.id+'"><span class="discipline"><span class="priority">'+String(i+1).padStart(2,"0")+'</span>'+q.area+'</span><span class="question-label"><b>'+safe(q.title)+'</b><span>'+safe(q.summary)+'</span></span><span class="plus" aria-hidden="true">+</span></button>').join('')+
  '</div></section><section id="datasets" class="catalog" tabindex="-1"><div class="topic-head"><h2>已获取的公共数据</h2><button class="textlink" data-inventory>数据说明</button></div>'+
@@ -1891,7 +1989,7 @@ function drawLoop(){
 function render(){
  const [route,args]=location.hash.slice(1).split('?'),[name,id]=route.split('/');
  if(name==='content'&&$('main h1')&&!$('.fallback')){$('main').focus();return}
- section=Object.hasOwn(pages,name)?name:'home';
+ section=Object.hasOwn(pages,name)?name:'home';document.body.classList.toggle('dashboard',section==='home');
  run=runs.find(x=>x.id===id)||runs[0];
  filter='全部';query='';gainMode='批次';sortKey='default';
  if($('#details').open)$('#details').close();
