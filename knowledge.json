@@ -1,6 +1,1008 @@
 {
   "references": [
     {
+      "doi": "10.1126/sciadv.aec7614",
+      "title": "Plasma GDF15 affects long-term dementia risk and alters neuroimmune signaling",
+      "author": "Blew et al.",
+      "journal": "Science Advances 2026",
+      "topics": [
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s42255-026-01660-3",
+      "title": "Whole-blood NAD levels track cardiovascular disease but not chronological age",
+      "author": "Romenskaja-Avgul et al.",
+      "journal": "Nature Metabolism 2026",
+      "topics": [
+        "衰老测量"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s42255-026-01537-5",
+      "title": "Human whole-blood NAD+ levels do not vary with age or lifestyle interventions",
+      "author": "Trętowicz et al.",
+      "journal": "Nature Metabolism 2026",
+      "topics": [
+        "衰老测量",
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1111/acel.70397",
+      "title": "Associations Between 40-Year Trajectories of BMI and Proteomic and Epigenetic Aging Clocks: Deciphering Nonlinearity and Interactions",
+      "author": "Drouard et al.",
+      "journal": "Aging Cell 2026",
+      "topics": [
+        "健康寿命",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1111/acel.70362",
+      "title": "Longitudinal Profiling of DNA Methylation Reveals Age-Varying CpG Sites and Novel Insights Into Aging Heterogeneity",
+      "author": "Jia et al.",
+      "journal": "Aging Cell 2026",
+      "topics": [
+        "衰老测量",
+        "遗传与多组学",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1111/acel.70353",
+      "title": "Genomic Perspective on Heterogeneity of Organs and Body Aging",
+      "author": "Salimi et al.",
+      "journal": "Aging Cell 2026",
+      "topics": [
+        "个体差异",
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.04.025",
+      "title": "Multimodal clocks of human aging",
+      "author": "Li et al.",
+      "journal": "Cell 2026",
+      "topics": [
+        "衰老测量",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.061",
+      "title": "Taurine lowers inflammaging by regulating the NLRP3 inflammasome in macrophages",
+      "author": "Guan et al.",
+      "journal": "Cell 2026",
+      "topics": [
+        "因果机制",
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cmet.2026.03.014",
+      "title": "A generative AI framework unifies human multi-omics to model aging, metabolic health, and intervention response",
+      "author": "Chen et al.",
+      "journal": "Cell Metabolism 2026",
+      "topics": [
+        "衰老测量",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-026-01067-5",
+      "title": "Aging clocks delineate neuron types vulnerable or resilient to neurodegeneration and identify neuroprotective interventions",
+      "author": "Gallrein et al.",
+      "journal": "Nature Aging 2026",
+      "topics": [
+        "跨物种研究",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-01038-2",
+      "title": "Reframing biological age as risk-equivalent age",
+      "author": "Fong et al.",
+      "journal": "Nature Aging 2026",
+      "topics": [
+        "衰老测量",
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-026-72957-w",
+      "title": "Long-term temporal stability of circulating proteins in older adults",
+      "author": "Ingvarsdottir et al.",
+      "journal": "Nature Communications 2026",
+      "topics": [
+        "衰老测量",
+        "个体差异",
+        "蛋白质组学",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-026-10524-5",
+      "title": "Sleep chart of biological ageing clocks in middle and late life",
+      "author": "MULTI Consortium et al.",
+      "journal": "Nature 2026",
+      "topics": [
+        "衰老测量",
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2025.11.007",
+      "title": "The effect of shingles vaccination at different stages of the dementia disease course",
+      "author": "Xie et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "因果机制",
+        "干预评价",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-025-08800-x",
+      "title": "A natural experiment on the effect of herpes zoster vaccination on dementia",
+      "author": "Eyting et al.",
+      "journal": "Nature 2025",
+      "topics": [
+        "因果机制",
+        "干预评价",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1136/bmj-2024-083890",
+      "title": "Exposure to sugar rationing in first 1000 days after conception and long term cardiovascular outcomes: natural experiment study",
+      "author": "Zheng et al.",
+      "journal": "BMJ 2025",
+      "topics": [
+        "健康寿命",
+        "因果机制"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2025.06.047",
+      "title": "Comprehensive human proteome profiles across a 50-year lifespan reveal aging trajectories and signatures",
+      "author": "Ding et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "器官互作",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2025.03.011",
+      "title": "From geroscience to precision geromedicine: Understanding and managing aging",
+      "author": "Kroemer et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "健康寿命",
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2025.10.004",
+      "title": "Protein restriction reprograms the multi-organ proteomic landscape of mouse aging",
+      "author": "Lu et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "因果机制",
+        "干预评价",
+        "器官互作",
+        "跨物种研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2025.03.013",
+      "title": "Human proteome distribution atlas for tissue-specific plasma proteome dynamics",
+      "author": "Malmström et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "器官互作",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2024.10.045",
+      "title": "Atlas of the plasma proteome in health and disease in 53,026 adults",
+      "author": "Deng et al.",
+      "journal": "Cell 2025",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cmet.2024.10.005",
+      "title": "Plasma protein-based organ-specific aging and mortality models unveil diseases as accelerated aging of organismal systems",
+      "author": "Goeminne et al.",
+      "journal": "Cell Metabolism 2025",
+      "topics": [
+        "器官互作",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00753-6",
+      "title": "Plasma proteomics identify biomarkers and undulating changes of brain aging",
+      "author": "Liu et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "衰老测量",
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-00866-6",
+      "title": "Pace of Aging analysis of healthspan and lifespan in older adults in the US and UK",
+      "author": "Balachandran et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "健康寿命",
+        "衰老测量"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-00965-4",
+      "title": "Plasma proteomic associations with Alzheimer's disease endophenotypes",
+      "author": "Afshar et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00788-9",
+      "title": "Balancing the promise and risks of geroscience interventions",
+      "author": "Cohen et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-00928-9",
+      "title": "Refining the generation, interpretation and application of multi-organ, multi-omics biological aging clocks",
+      "author": "Wen",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "衰老测量",
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-00818-0",
+      "title": "Large-scale proteomic analyses of incident Parkinson's disease reveal new pathophysiological insights and potential biomarkers",
+      "author": "Gan et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-025-00958-3",
+      "title": "Systems Age: a single blood methylation test to quantify aging heterogeneity across 11 physiological systems",
+      "author": "Sehgal et al.",
+      "journal": "Nature Aging 2025",
+      "topics": [
+        "衰老测量",
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41587-025-02932-1",
+      "title": "Are GLP-1s the first longevity drugs?",
+      "author": "",
+      "journal": "Nature Biotechnology 2025",
+      "topics": [
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41588-025-02319-7",
+      "title": "A standardized framework for circulating blood proteomics",
+      "author": "Cai et al.",
+      "journal": "Nature Genetics 2025",
+      "topics": [
+        "蛋白质组学",
+        "方法学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03798-1",
+      "title": "Plasma proteomics links brain and immune system aging with healthspan and longevity",
+      "author": "Oh et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "器官互作",
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03831-3",
+      "title": "Disruption of the cerebrospinal fluid-plasma protein balance in cognitive impairment and aging",
+      "author": "Farinas et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "器官互作",
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03550-9",
+      "title": "How to measure biological aging in humans",
+      "author": "Ferrucci et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "衰老测量"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03856-8",
+      "title": "Large language model-based biological age prediction in large-scale populations",
+      "author": "Li et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "衰老测量",
+        "方法学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03834-0",
+      "title": "The Global Neurodegeneration Proteomics Consortium: biomarker and drug target discovery for common neurodegenerative diseases and aging",
+      "author": "Imam et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-025-03563-4",
+      "title": "Social disadvantage accelerates aging",
+      "author": "Kivimäki et al.",
+      "journal": "Nature Medicine 2025",
+      "topics": [
+        "健康寿命",
+        "个体差异"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s42255-024-01185-7",
+      "title": "Longitudinal serum proteome mapping reveals biomarkers for healthy ageing and related cardiometabolic diseases",
+      "author": "Tang et al.",
+      "journal": "Nature Metabolism 2025",
+      "topics": [
+        "衰老测量",
+        "蛋白质组学",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-024-08264-5",
+      "title": "Haematological setpoints are a stable and patient-specific deep phenotype",
+      "author": "Foy et al.",
+      "journal": "Nature 2025",
+      "topics": [
+        "个体差异",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-025-09272-9",
+      "title": "Whole-genome sequencing of 490,640 UK Biobank participants",
+      "author": "UK Biobank Whole-Genome Sequencing",
+      "journal": "Nature 2025",
+      "topics": [
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-025-60185-7",
+      "title": "Atlas of Proteomic signatures of brain structure and its links to brain disorders",
+      "author": "Ren et al.",
+      "journal": "Nature Communications 2025",
+      "topics": [
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-025-56935-2",
+      "title": "Comparative studies of 2168 plasma proteins measured by two affinity-based platforms in 4000 Chinese adults",
+      "author": "Wang et al.",
+      "journal": "Nature Communications 2025",
+      "topics": [
+        "衰老测量",
+        "蛋白质组学",
+        "方法学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1093/nsr/nwaf278",
+      "title": "The coming era of proteomics-driven precision medicine",
+      "author": "Jiang et al.",
+      "journal": "National Science Review 2025",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.adx2678",
+      "title": "A human pan-disease blood atlas of the circulating proteome",
+      "author": "Álvez et al.",
+      "journal": "Science 2025",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.adp3645",
+      "title": "Neuronal FAM171A2 mediates α-synuclein fibril uptake and drives Parkinson's disease",
+      "author": "Wu et al.",
+      "journal": "Science 2025",
+      "topics": [
+        "因果机制",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.adl2116",
+      "title": "Is taurine an aging biomarker?",
+      "author": "Fernandez et al.",
+      "journal": "Science 2025",
+      "topics": [
+        "衰老测量",
+        "干预评价",
+        "跨物种研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1007/978-1-0716-4595-6_9",
+      "title": "SomaScan Bioinformatics: Normalization, Quality Control, and Assessment of Pre-Analytical Variation",
+      "author": "Candia",
+      "journal": "Methods in Molecular Biology 2025",
+      "topics": [
+        "衰老测量",
+        "蛋白质组学",
+        "方法学",
+        "方法章节"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-023-00536-5",
+      "title": "Longitudinal machine learning uncouples healthy aging factors from chronic disease risks",
+      "author": "Cohen et al.",
+      "journal": "Nature Aging 2024",
+      "topics": [
+        "健康寿命",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-023-00557-0",
+      "title": "Causality-enriched epigenetic age uncouples damage and adaptation",
+      "author": "Ying et al.",
+      "journal": "Nature Aging 2024",
+      "topics": [
+        "因果机制",
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-023-00565-0",
+      "title": "Plasma proteomic profiles predict future dementia in healthy adults",
+      "author": "Guo et al.",
+      "journal": "Nature Aging 2024",
+      "topics": [
+        "蛋白质组学",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00692-2",
+      "title": "Nonlinear dynamics of multi-omics profiles during human aging",
+      "author": "Shen et al.",
+      "journal": "Nature Aging 2024",
+      "topics": [
+        "衰老测量",
+        "遗传与多组学",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00734-9",
+      "title": "Phenome-wide associations of human aging uncover sex-specific dynamics",
+      "author": "Reicher et al.",
+      "journal": "Nature Aging 2024",
+      "topics": [
+        "个体差异"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-024-03209-x",
+      "title": "Brain clocks capture diversity and disparities in aging and dementia across geographically diverse populations",
+      "author": "Moguilner et al.",
+      "journal": "Nature Medicine 2024",
+      "topics": [
+        "个体差异",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-024-03144-x",
+      "title": "Brain aging patterns in a large and diverse cohort of 49,482 individuals",
+      "author": "Yang et al.",
+      "journal": "Nature Medicine 2024",
+      "topics": [
+        "个体差异",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-024-03039-x",
+      "title": "Proteomic analysis of cardiorespiratory fitness for prediction of mortality and multisystem disease risks",
+      "author": "Perry et al.",
+      "journal": "Nature Medicine 2024",
+      "topics": [
+        "健康寿命",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-024-03164-7",
+      "title": "Proteomic aging clock predicts mortality and risk of common age-related diseases in diverse populations",
+      "author": "Argentieri et al.",
+      "journal": "Nature Medicine 2024",
+      "topics": [
+        "健康寿命",
+        "衰老测量",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.adn5421",
+      "title": "Exposure to sugar rationing in the first 1000 days of life protected against chronic disease",
+      "author": "Gracner et al.",
+      "journal": "Science 2024",
+      "topics": [
+        "健康寿命",
+        "因果机制"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cmet.2023.07.012",
+      "title": "Protein-metabolite association studies identify novel proteomic determinants of metabolite levels in human plasma",
+      "author": "Benson et al.",
+      "journal": "Cell Metabolism 2023",
+      "topics": [
+        "蛋白质组学",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2023.08.003",
+      "title": "Biomarkers of aging for the identification and evaluation of longevity interventions",
+      "author": "Moqri et al.",
+      "journal": "Cell 2023",
+      "topics": [
+        "衰老测量",
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-023-02296-6",
+      "title": "Heterogeneous aging across multiple organ systems and prediction of chronic disease and mortality",
+      "author": "Tian et al.",
+      "journal": "Nature Medicine 2023",
+      "topics": [
+        "个体差异",
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-023-02509-y",
+      "title": "Sex differences in brain protein expression and disease",
+      "author": "Wingo et al.",
+      "journal": "Nature Medicine 2023",
+      "topics": [
+        "个体差异",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-023-06563-x",
+      "title": "Large-scale plasma proteomics comparisons through genetics and disease associations",
+      "author": "Eldjarn et al.",
+      "journal": "Nature 2023",
+      "topics": [
+        "蛋白质组学",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-023-06547-x",
+      "title": "Rare variant associations with plasma protein levels in the UK Biobank",
+      "author": "Dhindsa et al.",
+      "journal": "Nature 2023",
+      "topics": [
+        "因果机制",
+        "蛋白质组学",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-023-06592-6",
+      "title": "Plasma proteomic associations with genetics and health in the UK Biobank",
+      "author": "Sun et al.",
+      "journal": "Nature 2023",
+      "topics": [
+        "蛋白质组学",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-023-43575-7",
+      "title": "Plasma proteomic profiles predict individual future health risk",
+      "author": "You et al.",
+      "journal": "Nature Communications 2023",
+      "topics": [
+        "健康寿命",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.abn9257",
+      "title": "Taurine deficiency as a driver of aging",
+      "author": "Singh et al.",
+      "journal": "Science 2023",
+      "topics": [
+        "因果机制",
+        "干预评价",
+        "跨物种研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1161/jaha.122.026762",
+      "title": "Temporal Trends in Lipoprotein(a) Concentrations: The Atherosclerosis Risk in Communities Study",
+      "author": "Deshotels et al.",
+      "journal": "Journal of the American Heart Association 2022",
+      "topics": [
+        "个体差异",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-022-00243-7",
+      "title": "Longitudinal phenotypic aging metrics in the Baltimore Longitudinal Study of Aging",
+      "author": "Kuo et al.",
+      "journal": "Nature Aging 2022",
+      "topics": [
+        "衰老测量",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41576-022-00511-7",
+      "title": "Measuring biological age using omics data",
+      "author": "Rutledge et al.",
+      "journal": "Nature Reviews Genetics 2022",
+      "topics": [
+        "衰老测量",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-021-00043-5",
+      "title": "Healthy aging and the blood-brain barrier",
+      "author": "Banks et al.",
+      "journal": "Nature Aging 2021",
+      "topics": [
+        "器官互作",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41576-020-0268-2",
+      "title": "Genetics meets proteomics: perspectives for large population-based studies",
+      "author": "Suhre et al.",
+      "journal": "Nature Reviews Genetics 2021",
+      "topics": [
+        "蛋白质组学",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2020.08.036",
+      "title": "A Quantitative Proteome Map of the Human Body",
+      "author": "Jiang et al.",
+      "journal": "Cell 2020",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-019-0719-5",
+      "title": "Personal aging markers and ageotypes revealed by deep longitudinal profiling",
+      "author": "Ahadi et al.",
+      "journal": "Nature Medicine 2020",
+      "topics": [
+        "衰老测量",
+        "个体差异",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-020-2499-y",
+      "title": "Ageing hallmarks exhibit organ-specific temporal signatures",
+      "author": "Schaum et al.",
+      "journal": "Nature 2020",
+      "topics": [
+        "器官互作",
+        "跨物种研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-019-0673-2",
+      "title": "Undulating changes in human plasma proteome profiles across the lifespan",
+      "author": "Lehallier et al.",
+      "journal": "Nature Medicine 2019",
+      "topics": [
+        "衰老测量",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-019-0675-0",
+      "title": "Chronic inflammation in the etiology of disease across the life span",
+      "author": "Furman et al.",
+      "journal": "Nature Medicine 2019",
+      "topics": [
+        "因果机制",
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.aax9198",
+      "title": "A genome-wide transcriptomic analysis of protein-coding genes in human blood cells",
+      "author": "Uhlen et al.",
+      "journal": "Science 2019",
+      "topics": [
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.18632/aging.101414",
+      "title": "An epigenetic biomarker of aging for lifespan and healthspan",
+      "author": "Levine et al.",
+      "journal": "Aging 2018",
+      "topics": [
+        "衰老测量"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1001/jama.2018.9562",
+      "title": "Aging as a Biological Target for Prevention and Therapy",
+      "author": "Barzilai et al.",
+      "journal": "JAMA 2018",
+      "topics": [
+        "健康寿命"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.aaq1327",
+      "title": "Co-regulatory networks of human serum proteins link genetics to disease",
+      "author": "Emilsson et al.",
+      "journal": "Science 2018",
+      "topics": [
+        "因果机制",
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.aal3321",
+      "title": "A subcellular map of the human proteome",
+      "author": "Thul et al.",
+      "journal": "Science 2017",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.1260419",
+      "title": "Proteomics. Tissue-based map of the human proteome",
+      "author": "Uhlén et al.",
+      "journal": "Science 2015",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2014.10.039",
+      "title": "Geroscience: linking aging to chronic disease",
+      "author": "Kennedy et al.",
+      "journal": "Cell 2014",
+      "topics": [
+        "健康寿命",
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/nm.3569",
+      "title": "Young blood reverses age-related impairments in cognitive function and synaptic plasticity in mice",
+      "author": "Villeda et al.",
+      "journal": "Nature Medicine 2014",
+      "topics": [
+        "因果机制",
+        "跨物种研究",
+        "脑衰老与认知"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/nature13319",
+      "title": "Mass-spectrometry-based draft of the human proteome",
+      "author": "Wilhelm et al.",
+      "journal": "Nature 2014",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/nature13302",
+      "title": "A draft map of the human proteome",
+      "author": "Kim et al.",
+      "journal": "Nature 2014",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2013.05.039",
+      "title": "The hallmarks of aging",
+      "author": "López-Otín et al.",
+      "journal": "Cell 2013",
+      "topics": [
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/ng.2653",
+      "title": "The Genotype-Tissue Expression (GTEx) project",
+      "author": "GTEx Consortium",
+      "journal": "Nature Genetics 2013",
+      "topics": [
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1177/0164027511399105",
+      "title": "Age-Related Changes in Biomarkers: Longitudinal Data from a Population-Based Sample",
+      "author": "Glei et al.",
+      "journal": "Research on Aging 2011",
+      "topics": [
+        "衰老测量",
+        "纵向研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/scitranslmed.3001262",
+      "title": "Personalized epigenomic signatures that are stable over time and covary with body mass index",
+      "author": "Feinberg et al.",
+      "journal": "Science Translational Medicine 2010",
+      "topics": [
+        "衰老测量",
+        "个体差异",
+        "遗传与多组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1126/science.1160489",
+      "title": "Global protein stability profiling in mammalian cells",
+      "author": "Yen et al.",
+      "journal": "Science 2008",
+      "topics": [
+        "蛋白质组学"
+      ],
+      "added": "2026-12-24"
+    },
+    {
       "doi": "10.1001/jama.2025.11289",
       "journal": "JAMA 2025",
       "title": "Geroscience",
