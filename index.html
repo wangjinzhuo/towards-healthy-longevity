@@ -500,6 +500,42 @@ body:has(dialog[open]){overflow:hidden}
 .dashboard #talk{border-color:#eee}
 .dashboard #talk form{background:#f7f7f8}
 @media(max-width:760px){.duo{grid-template-columns:1fr;gap:32px}.inquiry{padding:40px 0}.inquiry>p{font-size:15px}.tools{gap:7px}.dEvent{grid-template-columns:1fr auto}.dEvent span{grid-column:1/-1}.dashboard .header-inner nav{width:100%;justify-content:space-between;gap:4px}.dashboard nav a{font-size:13px}.taskinfo{margin-left:12px}.rail{justify-content:center}.legend{gap:12px}#projects .tools>*{padding:7px 12px}}
+#projects small,#news{font-size:13px;color:#666}
+#projects .inquiry{padding:36px 0 22px}
+#projects .eyeline{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.eyeline span{color:#995807;background:#fff6e9;padding:2px 10px;border-radius:20px}
+#projects .qfind{margin-top:21px}
+#news,#story,#flowBtns,#flowInfo,#growthBtns,.totals{display:flex;align-items:center;gap:12px}
+#news{background:#f7f8fa;border-radius:14px;min-height:58px;padding:12px 18px;margin:0 auto 32px}
+#news>span{color:#2b649c;font-weight:600}
+#story{flex:1}
+#news a{color:#252627;font-size:14px}
+#story time{white-space:nowrap}
+#news button,#flowBtns button,#growthBtns button,#netPick{border-radius:20px;padding:5px 12px;color:#555;background:white;border:1px solid #e6e6e6}
+#flowBtns{margin:10px 0 12px;gap:8px}
+#flowBtns button{flex:1;background:#f7f7f8;border:0;border-radius:12px;padding:12px 0}
+#flowBtns b{margin-left:5px}
+#projects #flowBtns [aria-pressed=true],#projects #growthBtns [aria-pressed=true]{background:#242527;color:white}
+#flowInfo{flex-wrap:wrap;gap:8px 20px;color:#666;margin-bottom:34px}
+#flowInfo button,#net button,#growthList button{color:#375a80;text-align:left}
+#discover{margin-top:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:42px 7%}
+#discover section{min-width:0}
+#discover section:last-child{grid-column:1/-1}
+#net{text-align:center;margin:22px 0 0}
+#net svg{width:100%;height:36px;display:block;fill:none;stroke:#95b9d6;stroke-width:1.4}
+#net .rootQ button{background:#f1f6fc;padding:10px 18px;border-radius:16px;text-align:center;font-weight:600}
+.edges,.totals{display:grid;grid-template-columns:repeat(3,1fr);font-size:13px}
+.edges>div{display:flex;flex-direction:column;gap:8px;padding:6px;overflow-wrap:anywhere}
+#net .edges button{text-align:center}
+.edges span{color:#777}
+#growthBtns{gap:4px}
+#projects #growthBtns button{font-size:13px;padding:4px 10px}
+#growthList{display:flex;align-content:start;gap:8px;flex-wrap:wrap;margin-top:18px;max-height:245px;overflow:auto}
+#growthList>*{padding:8px 12px;background:#f7f8fa;border-radius:12px}
+.totals{grid-template-columns:repeat(4,1fr);margin:16px 0;color:#666}
+.totals strong{display:block;font-size:26px;color:#222}
+@media(prefers-reduced-motion:no-preference){#story a,#flowInfo>*,#growthList>*{animation:arrive .45s ease-out}#net path{stroke-dasharray:180;animation:trace .8s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(6px)}}@keyframes trace{from{stroke-dashoffset:180}}}
+@media(max-width:760px){#discover{grid-template-columns:1fr;gap:36px}#news{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px 14px;margin-bottom:20px}#story{grid-row:2;grid-column:1/-1;display:grid;gap:3px;min-height:73px;align-content:start}#news button{grid-column:2;grid-row:1}#flowBtns{gap:4px}#projects #flowBtns button{font-size:13px}#flowBtns b{display:block;margin:1px 0 0}#projects #growthBtns button{padding:4px 7px}.edges>div{padding:4px}.totals{gap:4px;font-size:12px}#projects .inquiry{padding-top:26px}.eyeline{font-size:12px}#projects .qfind{margin-top:16px}}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
@@ -1576,6 +1612,62 @@ function dashboardMarkup(){
 return `<section id="projects"><div id="monitor"></div><div class="rail"><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
 </section>`
 }
+let chosenQ='memory',flowIndex=4,growthTab=0,stopNews=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stamp=v=>new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'}).slice(0,16);
+function observatory(){
+ const qs=portfolio.questions,ps=liveFeed.projects,events=liveFeed.activities;
+ const refMap=new Map(qs.flatMap(q=>q.refs.map(([j,d])=>[d,j])));
+ const reports=new Set(runs.flatMap(r=>r.files.filter(f=>f[3]==='报告'&&/简报|报告/.test(f[1])).map(f=>f[0])));
+ const tested=new Set(portfolio.projects.filter(t=>runs.some(r=>r.id===t.run&&r.timeline.some(i=>i[0]==='development'))).map(t=>t.question));
+ const waiting=qs.filter(q=>!portfolio.projects.some(t=>t.question===q.id));
+ const flows=[waiting,[],[],[],[]];
+ for(const p of ps)flows[/HOLD|暂缓/.test(p.status)?4:/模拟审稿/.test(p.status)?2:/已完成|^DONE/.test(p.status)?3:1].push(p);
+ const names=['待研究','研究中','模拟审稿','已完成','暂缓'];
+ const linkQ=q=>`<button data-question="${safe(q.id)}">${safe(q.title)} ↗</button>`;
+ const article=([d,j])=>`<a href="https://doi.org/${safe(d)}" target="_blank" rel="noopener noreferrer">${safe(j)} ↗</a>`;
+ function pipeline(){
+ $('#flowBtns').innerHTML=names.map((name,i)=>`<button data-flow="${i}" aria-pressed="${i===flowIndex}">${name} <b>${flows[i].length}</b></button>`).join('');
+ $('#flowInfo').innerHTML=flows[flowIndex].map(v=>flowIndex===0?linkQ(v):`<a href="#project/${v.id}">${safe(v.title)} · ${safe(v.status)} ↗</a>`).join('')||'目前没有该阶段的公开课题';
+ }
+ function network(){
+ const q=qs.find(q=>q.id===chosenQ)||qs[0];
+ const ref=q.refs.map(([j,d])=>article([d,j]));
+ const data=q.datasets.map(id=>`<button data-dataset="${safe(id)}">${safe(byId(portfolio.datasets,id).name)} ↗</button>`);
+ const tests=portfolio.projects.filter(t=>q.id===t.question).map(t=>`<a href="#analysis/${t.run}">${t.run} · 分析结果 ↗</a>`);
+ const nodes=[['代表文献',ref],['候选数据',data],['直接检验',tests]];
+ $('#net').innerHTML=`<div class="rootQ">${linkQ(q)}</div><svg viewBox="0 0 300 35" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0 C150 24 50 9 50 35 M150 0 V35 M150 0 C150 24 250 9 250 35"/></svg><div class="edges">${nodes.map(([s,v])=>`<div><b>${s}</b>${v.join('')||'<span>暂无公开结果</span>'}</div>`).join('')}</div>`;
+ }
+ function growth(){
+ $('#growthBtns').innerHTML=['文献','证据','知识节点'].map((s,i)=>`<button data-grow="${i}" aria-pressed="${growthTab===i}">${s}</button>`).join('');
+ $('#growthList').innerHTML=growthTab===0?[...refMap].sort((a,b)=>Number(b[1].slice(-4))-Number(a[1].slice(-4))).map(([d,j])=>article([d,qs.filter(q=>q.refs.some(r=>r[1]===d)).map(q=>q.area).join('、')+' · '+j])).join(''):growthTab===1?events.filter(v=>/复核|模拟|决策|结果|分析结果|验证/.test(v.type)).map(v=>`<a href="#log/${safe(v.project)}">${stamp(v)} · ${safe(v.text)} ↗</a>`).join('')||'暂无新增证据':qs.map(q=>`<button data-node="${safe(q.id)}">${safe(q.area)} · ${q.refs.length+q.datasets.length} 条文献与数据关联 ↗</button>`).join('');
+ }
+ $('#obs').innerHTML=`<section class="flow"><div class="pt"><h2>研究流程</h2><small>待研究指尚无公开课题的问题</small></div><div id="flowBtns"></div><div id="flowInfo"></div></section>`;
+ $('#discover').innerHTML=`<section><div class="pt"><h2>证据网络</h2><select id="netPick" aria-label="选择研究方向">${qs.map(q=>`<option value="${safe(q.id)}" ${chosenQ===q.id?'selected':''}>${safe(q.area)}</option>`).join('')}</select></div><div id="net"></div></section>
+ <section><div class="pt"><h2>知识增长</h2><div id="growthBtns"></div></div><div id="growthList"></div></section>
+ <section><div class="pt"><h2>研究统计</h2><a href="#files/${ps[0].id}">文件归档 ↗</a></div>
+ <div class="totals">${[['引用文献',refMap.size],['已检验假说',tested.size],['研究简报',reports.size],['研究事件',events.length]].map(([n,v])=>`<span><strong>${v}</strong>${n}</span>`).join('')}</div>
+ <small>文献按十大问题关联的 DOI 去重，未统计全文阅读量。检验包含探索性分析，暂缓课题单列。</small></section>`;
+ const bar=$('#news');
+ bar.innerHTML=events.length?'<span>事件回放</span><div id="story"></div><button id="toggleNews"></button>':'暂无公开事件';
+ function showNews(){
+ if(!events.length)return;
+ ai=ai%events.length;
+ const v=events[ai];
+ $('#story').innerHTML=`<time>${stamp(v)} 北京时间</time><a href="#log/${safe(v.project)}">${safe(v.type)} · ${safe(v.text)}</a>`;
+ $('#toggleNews').textContent=stopNews?'播放':'暂停';
+ }
+ clearInterval(cycle);showNews();
+ if(events.length){
+ $('#toggleNews').onclick=()=>{stopNews=!stopNews;showNews()};
+ cycle=setInterval(()=>{if(!document.hidden&&!stopNews&&!bar.matches(':hover')&&!$('#story').contains(document.activeElement)){ai++;showNews()}},8000)
+ }
+ $('#netPick').onchange=e=>{chosenQ=e.target.value;network()};
+ $('#flowBtns').onclick=e=>{const b=e.target.closest('[data-flow]');if(b){flowIndex=+b.dataset.flow;pipeline();$('#flowBtns').children[flowIndex].focus({preventScroll:true})}};
+ $('#growthBtns').onclick=e=>{const b=e.target.closest('[data-grow]');if(b){growthTab=+b.dataset.grow;growth();$('#growthBtns').children[growthTab].focus({preventScroll:true})}};
+ $('#growthList').onclick=e=>{const b=e.target.closest('[data-node]');if(b){chosenQ=b.dataset.node;$('#netPick').value=chosenQ;network();$('#net').scrollIntoView({block:'center'})}};
+ pipeline();network();growth();
+}
+
 function paintPulse(){
 const p=liveFeed.projects[0],ms=p.milestones,active=ms.findIndex(m=>m.state==='active'),done=ms.filter(m=>m.state==='done').length;
 if(picked<0||picked>ms.length)picked=Math.max(0,active);
@@ -1595,7 +1687,7 @@ const tones=['#3e70b8','#94afd1','#ccd8e5'];
 const meter=(nums,labels)=>`<div class="meter">${nums.map((n,i)=>`<i style="flex:${n};background:${tones[i]}"></i>`).join('')}</div><div class="legend">${labels.map((l,i)=>`<span><i style="background:${tones[i]}"></i>${l} <b>${nums[i]}</b></span>`).join('')}</div>`;
 const jump=(id,name)=>`<button class="deep" data-scroll="${id}">${name} ↘</button>`;
 $('#monitor').innerHTML=`<div class="inquiry">
-<div class="eyeline"><a href="#project/${p.id}">当前研究 · ${p.id} ↗</a></div>
+<div class="eyeline"><a href="#project/${p.id}">当前研究 · ${p.id} ↗</a><span>${safe(p.status)}</span></div>
 <h1>${safe(p.title)}</h1>
 <p>${p.id==="A01-R01"&&p.summary.includes("尚无稳定")?"在这组小鼠中，早期虚弱评分的先后顺序能否改善预测，取决于如何分组。目前还不能确定衰老有记忆。":safe(p.summary)}</p>
 <div class="qfind">
@@ -1604,16 +1696,16 @@ $('#monitor').innerHTML=`<div class="inquiry">
 </div>
 <div class="tools"><button data-allq>全部问题</button><a href="#project/${p.id}">课题详情</a><button data-scroll="talk">写留言</button></div>
 </div>
-<div class="duo"><section class="work"><div class="linehead"><h2>任务进度</h2><span>${done} / ${ms.length} 已完成</span></div>
+<div id="news"></div><div id="obs"></div><div class="duo"><section class="work"><div class="linehead"><h2>任务进度</h2><span>${done} / ${ms.length} 已完成</span></div>
 ${rows.map((m,i)=>`<button class="taskrow ${m.cls}" data-pick="${i}" aria-expanded="${picked===i}"><i>${m.cls==='ok'?'✓':m.code}</i><strong>${m.name}</strong><span>${m.label}</span><b>${picked===i?'−':'+'}</b></button>${picked===i?`<div class="taskinfo"><p>${safe(m.r[1])}</p><p>下一步　${safe(m.r[2])}</p><a href="#log/${p.id}${m.r[3]?'?stage='+m.r[3]:''}">查看依据 ↗</a></div>`:''}`).join('')}</section>
 <section class="panel"><div class="pt"><h2>数据情况</h2>${jump('datasets','公共数据')} ${jump('cohorts','受限队列')}</div>
 <div class="dStats"><span><b>${portfolio.datasets.length}</b>公共数据集</span><span><b>${f.total}</b>文件与分卷</span><span><b>${disk(f.bytes)}</b>索引总量</span></div>
 ${meter(inventory,['人类','小鼠','跨物种'])}
 <div class="pt lower"><strong>DRiDO · 四次访视</strong><span>487 / 937 只</span></div>${meter([404,82,1],['开发','封存','排除'])}
 <div class="pt lower"><span>核对于 ${safe(f.checked)}</span><a href="#analysis/${p.id}">数据分析 ↗</a></div></section>
-</div><section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
+</div><div id="discover"></div><section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
 ${liveFeed.activities.slice(0,6).map(v=>`<div class="dEvent"><time>${new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'})}</time><strong>${safe(v.type)}</strong><span>${safe(v.text)}</span></div>`).join('')}</section>`;
-const input=$('#findQ'),hits=$('#hits');
+observatory();const input=$('#findQ'),hits=$('#hits');
 function filterQ(){
  const query=input.value.trim().toLowerCase();
  hits.innerHTML=portfolio.questions.map((q,i)=>[q.title,q.area,q.summary].join(' ').toLowerCase().includes(query)?`<button data-question="${safe(q.id)}">${String(i+1).padStart(2,'0')}　${safe(q.title)}</button>`:'').join('')||'<p>未找到相关问题，请换个关键词</p>';
