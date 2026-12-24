@@ -439,77 +439,67 @@ body:has(dialog[open]){overflow:hidden}
 #talk article button{margin-right:16px}
 #talk .posts{max-height:32rem;overflow:auto}
 #talk .replyto{overflow-wrap:anywhere}
-</style><style>body.dashboard{background:#10121e;color:#e9edfc;--ink:#edf2ff;--muted:#adb6d0;--line:#343951;--blue:#66d4ff;--paper:#10121e;--soft:#24293f;color-scheme:dark}
-.dashboard .wrap{max-width:1220px;width:94%}
-.dashboard header,.dashboard footer{background:#1c2032;border-color:#30364b}
-.dashboard :is(.brand,nav a,.edition,footer *,.catalog h2,.topic *,.resource *,.catalog .deck,.metadata,.catalog button){color:#dbe3fa}
-.dashboard nav a[aria-current],.dashboard .priority,.dashboard .catalog .textlink{color:#66d4ff}
-.dashboard main{padding-top:16px}
-#projects{font:14px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#e9edfc;margin:0}
-#projects button{font:inherit;color:inherit;cursor:pointer;border:0;padding:0;background:transparent;min-height:0;border-radius:0}
-#projects button:focus-visible{outline:2px solid cyan}
-.rail,.pt,.legend,.dStats{display:flex;align-items:center;gap:16px}
-.rail,.pt,.legend,.dStats,.dEvent time{color:#abb5d1;font-size:13px}
-.rail b,.pt h2,.pt strong{margin-right:auto!important}
-.rail b,.pt strong,.rail strong,.legend b{color:#ebf1ff;font-size:15px}
-.signal i,.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8992ad;margin-right:6px}
-.online .signal i{background:#2cd9ab;box-shadow:0 0 9px #30dcac;animation:beat 1s infinite alternate}
-@keyframes beat{to{opacity:.45}}
-.chain{display:flex;gap:clamp(22px,3vw,52px);padding:14px 12px 27px 23px;overflow:auto;scrollbar-width:thin;scrollbar-color:#475377 transparent}
-#projects .block{flex:1 0 124px;position:relative;text-align:center;--top:#554ab5;--side:#302972;--end:#2466bb;--start:#493799}
-#projects .block.wait{--top:#26766e;--side:#15463f;--end:#147573;--start:#244a49}
-#projects .block.hold{--top:#b57436;--side:#79451e;--start:#76432c;--end:#b06a24}
-.block span{display:block;color:#87d4ff;font:600 13px/26px monospace;margin-bottom:19px}
-.block div{position:relative;background:linear-gradient(155deg,var(--start),var(--end));padding:15px 1px;color:white;box-shadow:0 8px 15px #06071570;transition:filter .2s}
-.block div:before,.block div:after{content:"";position:absolute}
-.block div:before{inset:-12px 0 auto 0;height:12px;background:var(--top);transform-origin:left bottom;transform:skewX(45deg)}
-.block div:after{inset:0 auto 0 -12px;width:12px;background:var(--side);transform-origin:right top;transform:skewY(45deg)}
-.block b,.block em,.block small{display:block}
-.block b{font-size:clamp(16px,1.45vw,21px);margin:5px 0}
-.block em{font:500 13px/1.6 system-ui;color:#fff2bf}
-.block small{font-size:13px;color:#f0f5ff}
-.block:hover div,.block[aria-pressed=true] div{filter:brightness(1.22)}
-.block[aria-pressed=true]:after{content:"";position:absolute;bottom:-18px;left:calc(50% - 9px);border:9px solid transparent;border-bottom-color:#72ddff}
-.block.ok:has(+.block.hold):before{content:"";position:absolute;right:calc(-1.5vw - 6px);top:30px;bottom:-10px;border-right:2px dashed #727b96}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-#projects .panel{display:flex;flex-direction:column;background:#1c2032;padding:20px 24px;border-radius:8px;gap:12px;border:1px solid #2a3046;min-width:0}
-#projects .pt h2,#projects h3{font:650 18px/1.45 system-ui;color:white;margin:0;letter-spacing:0}
-#projects h3{font-size:24px}
-#projects a,#projects .deep,.dEvent strong,.entry span:first-child{color:#66ceff;text-decoration:none}
-#projects a:hover,#projects .deep:hover{text-decoration:underline}
-.dStats{justify-content:space-between}
-.dStats b{display:block;font-size:clamp(21px,2vw,29px);color:white}
-.meter{height:10px;display:flex;gap:3px;border-radius:3px;overflow:hidden}
-.meter i{min-width:3px}
-.legend{flex-wrap:wrap;gap:6px 20px}
-.pt.lower{border-top:1px solid #343950;padding-top:12px;justify-content:space-between;margin-top:auto}
-#projects p{color:#c8d0e7;font:15px/1.65 system-ui;margin:0}
-#projects p strong{color:#82dcff}
-.badge{font-size:13px;font-weight:550;color:#bac6da;width:max-content;background:#30374d;border-radius:4px;padding:3px 9px}
-.ok .badge,.go .badge{background:#143e40;color:#60e3c3}
-.hold .badge{background:#483423;color:#ffc170}
-#projects .ledger{margin-top:18px;gap:0}
-.ledger .pt{padding-bottom:14px}
-#projects .entry,.dEvent{display:grid;grid-template-columns:32px 120px 100px 1fr;align-items:center;gap:10px;text-align:left;padding:13px 8px;border-top:1px solid #32384f;width:100%}
-.dEvent{grid-template-columns:170px 110px 1fr}
-#projects .entry:hover,#projects .entry[aria-pressed=true]{background:#262d46}
-.ledger span:last-child{color:#bdc7df}
-.dashboard :is(#talk,.catalog,.catalog button,#talk input,#talk textarea,#talk article,dialog){background:#1c2032;color:#e5ebff;border-color:#323950}
-.dashboard :is(#talk,.catalog) :is(h2,.notice,.notice *,small,.metadata,.deck,.type,.discipline,.species,.posts *,label){color:#c3cde6}
-.dashboard :is(.catalog button:hover,.catalog button[aria-pressed=true],#talk input,#talk textarea){background:#303855}
-.dashboard #talk button{color:#80d5ff;background:#24304b;border-color:#435675}
-.dashboard #talk button[type=submit]{background:#3066ce;color:white}
-.dashboard dialog{color-scheme:light;background:white;color:#142444;--ink:#142444;--muted:#52617b;--blue:#214aca;--line:#dce3ef;--paper:white;--soft:#f4f7fc}
-.dashboard :is(.catalog,#talk){scroll-margin-top:120px}
-@media(max-width:800px){.pair{grid-template-columns:1fr}.focusbox{grid-row:1}.dashboard .wrap{width:93%}#projects .panel{padding:15px}.rail,.pt{gap:8px}.rail,.pt,.legend{font-size:12px}.rail strong,.rail b{font-size:13px}.chain{padding-top:6px;gap:26px}#projects .entry,.dEvent{grid-template-columns:auto 1fr auto;gap:6px 12px}.ledger span:last-child{grid-column:1/-1}.dEvent{grid-template-columns:1fr auto}.block div{padding:10px 0}.rail{flex-wrap:wrap}.legend{gap:10px}.pt{flex-wrap:wrap}.dashboard .edition{display:none}}
-.dashboard #talk form,.dashboard .resource-note,.dashboard .cohort,.dashboard .cohort *{background:#242b42;border-color:#39435c;color:#dbe5ff}
-.dashboard .cohort .co-count b,.dashboard .cohort .co-name{color:#79d2ff}
-.dashboard .catalog{border-radius:8px;padding:16px}
-.dashboard #talk ::placeholder{color:#b3bfda}
+</style><style>body.dashboard{background:white;color:#202123;--ink:#202123;--blue:#235b98}
 .dashboard .edition{display:none}
-.dashboard .header-inner nav{flex:1;justify-content:space-between}
-.dashboard #talk .reload{padding:4px 8px}
-@media(max-width:800px){.dashboard .header-inner nav{flex:auto;width:100%}.dashboard .catalog{padding:10px}.dashboard .header-inner nav a{font-size:clamp(12px,3.7vw,15px)}}
+.dashboard header{border-color:#f0f0f0}
+.dashboard .brand{font-size:clamp(18px,4.6vw,22px);letter-spacing:-.025em}
+.dashboard nav a{font-size:14px;color:#666}
+.dashboard nav a[aria-current]{color:#111}
+.dashboard nav a[aria-current]:after{background:#222;height:2px}
+.dashboard .wrap{width:min(92%,1040px)}
+.dashboard .header-inner{width:min(94%,1300px)}
+.dashboard main{padding-top:0}
+#projects{font:14px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#projects a,#projects .deep{color:#475b72;text-decoration:none}
+#projects a:hover,#projects .deep:hover{text-decoration:underline}
+#projects button{min-height:0;font:inherit}
+.inquiry{text-align:center;padding:clamp(44px,7vh,84px) 0 54px}
+.eyeline{font-size:13px;letter-spacing:.04em}
+#projects h1{font:600 clamp(32px,4vw,46px)/1.4 system-ui;margin:12px 0;letter-spacing:-.035em}
+.inquiry>p{color:#646464;font-size:16px;max-width:610px;margin:auto;text-wrap:balance}
+.qfind{max-width:640px;margin:28px auto 16px;position:relative;text-align:left}
+.qfind form,.tools,.linehead,.pt,.rail,.dStats,.legend,.taskrow{display:flex;align-items:center;gap:12px}
+.qfind form{padding:10px 12px 10px 21px;border-radius:32px;border:1px solid #dedede;box-shadow:0 3px 12px #0000000d;color:#757575}
+.qfind form:focus-within{border-color:#999}
+#findQ{border:none;outline:none;flex:1;min-width:0;font:16px system-ui;color:#222;background:transparent}
+#projects .qfind form button{border-radius:50%;width:36px;height:36px;background:#202123;color:white;font-size:22px}
+#hits{position:absolute;z-index:5;top:calc(100% + 6px);background:white;border:1px solid #eee;border-radius:18px;box-shadow:0 8px 30px #0001;width:100%;padding:8px;max-height:40vh;overflow:auto}
+#hits button,#hits p{display:block;text-align:left;width:100%;padding:11px;border-radius:10px}
+.tools,.rail{justify-content:center;color:#707070;flex-wrap:wrap}
+#projects .tools>*{padding:7px 16px;border-radius:22px;border:1px solid #e4e4e4;color:#484848;font-size:13px;text-decoration:none}
+#hits button:hover,.tools>*:hover,.taskrow:hover{background:#f6f6f6}
+.duo{display:grid;grid-template-columns:1.2fr 1fr;gap:7%}
+#projects .panel{padding:0;background:none;box-shadow:none;border:0;display:flex;flex-direction:column;gap:16px}
+.linehead,.pt,.rail,.legend,.dStats{font-size:13px;color:#737373}
+.linehead,.pt{min-height:34px}
+#projects h2{font:600 18px/1.45 system-ui;color:#222;margin:0 auto 0 0}
+.taskrow{width:100%;padding:13px 4px;text-align:left;border-radius:8px}
+.taskrow strong{margin-right:auto;font-weight:500;font-size:15px}
+.taskrow i{font:12px system-ui;color:#707070;text-align:center;width:23px}
+.taskrow span{font-size:13px;color:#717171}
+.taskrow b{font:17px system-ui;color:#777}
+.taskrow.ok i{color:#16836b;font-weight:bold}
+.taskrow.hold span,.taskrow.hold i{color:#a15c09}
+.taskrow[aria-expanded=true] strong{font-weight:650}
+.taskinfo{margin:0 0 5px 39px;color:#555;background:#f7f7f8;padding:14px 18px;border-radius:14px}
+.taskinfo p{margin:0 0 7px}
+#projects .taskinfo a{font-size:13px;color:#255b96}
+.dStats,.lower{justify-content:space-between}
+.dStats b{display:block;font:550 clamp(20px,2vw,27px) system-ui;color:#232323}
+.meter{height:6px;display:flex;gap:2px;border-radius:4px;overflow:hidden}
+.meter i{min-width:3px}
+.legend{gap:18px;flex-wrap:wrap}
+.legend i,.signal i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+.legend b,.lower strong{color:#333}
+.lower{border-top:1px solid #eee;padding-top:14px;margin-top:5px}
+#projects .ledger{margin:42px 0 12px;gap:0}
+.dEvent{display:grid;grid-template-columns:170px 100px 1fr;gap:10px;border-bottom:1px solid #eee;padding:13px 0}
+.dEvent time,.rail{color:#737373;font-size:13px}
+.rail{justify-content:end;padding:10px 0}
+.online .signal i{background:#189878}
+.dashboard #talk{border-color:#eee}
+.dashboard #talk form{background:#f7f7f8}
+@media(max-width:760px){.duo{grid-template-columns:1fr;gap:32px}.inquiry{padding:40px 0}.inquiry>p{font-size:15px}.tools{gap:7px}.dEvent{grid-template-columns:1fr auto}.dEvent span{grid-column:1/-1}.dashboard .header-inner nav{width:100%;justify-content:space-between;gap:4px}.dashboard nav a{font-size:13px}.taskinfo{margin-left:12px}.rail{justify-content:center}.legend{gap:12px}#projects .tools>*{padding:7px 12px}}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
@@ -1583,12 +1573,12 @@ let liveFeed={"updated_at": "2026-12-22T17:07:42+08:00", "refresh_seconds": 60, 
 let li=0,ai=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,cycle,poll,epoch=0;
 let picked=-1;
 function dashboardMarkup(){
-return `<section id="projects"><div class="rail"><b>研究任务链</b><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
-<div id="monitor"></div></section>`
+return `<section id="projects"><div id="monitor"></div><div class="rail"><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
+</section>`
 }
 function paintPulse(){
 const p=liveFeed.projects[0],ms=p.milestones,active=ms.findIndex(m=>m.state==='active'),done=ms.filter(m=>m.state==='done').length;
-if(picked<0||picked>=ms.length)picked=Math.max(0,active);
+if(picked<0||picked>ms.length)picked=Math.max(0,active);
 const held=/HOLD|暂缓/.test(p.status),f=portfolio.files;
 const inventory=groups.slice(1).map(g=>portfolio.datasets.filter(x=>x.species===g).length);
 const records=[
@@ -1601,31 +1591,45 @@ const records=[
 const rows=ms.map((m,i)=>{
 const k=m.state==='done'?0:m.state==='active'?held?1:2:3;
 return {name:safe(m.name),code:String(i+1).padStart(2,'0'),cls:['ok','hold','go','wait'][k],label:['已完成','暂缓确证','执行中','待启动'][k],r:p.id==='A01-R01'&&p.status.includes('HOLD')&&m.name===['假说与查新','数据核对','开发集分析','稳健性检验','独立验证','论文决策'][i]?records[i]:[m.name,p.summary,p.next,'']}});
-const a=rows[picked],tones=['#3eaeff','#997aff','#36dac1'];
+const tones=['#3e70b8','#94afd1','#ccd8e5'];
 const meter=(nums,labels)=>`<div class="meter">${nums.map((n,i)=>`<i style="flex:${n};background:${tones[i]}"></i>`).join('')}</div><div class="legend">${labels.map((l,i)=>`<span><i style="background:${tones[i]}"></i>${l} <b>${nums[i]}</b></span>`).join('')}</div>`;
 const jump=(id,name)=>`<button class="deep" data-scroll="${id}">${name} ↘</button>`;
-$('#monitor').innerHTML=`<div class="chain">${rows.map((m,i)=>`<button class="block ${m.cls}" aria-pressed="${i===picked}" data-pick="${i}"><span>THL · ${m.code}</span><div><small>${m.label}</small><b>${m.name}</b><em>${safe(m.r[0])}</em></div></button>`).join('')}</div>
-<div class="pair"><section class="panel"><div class="pt"><h2>数据情况</h2>${jump('datasets','公共数据')} ${jump('cohorts','受限队列')}</div>
+$('#monitor').innerHTML=`<div class="inquiry">
+<div class="eyeline"><a href="#project/${p.id}">当前研究 · ${p.id} ↗</a></div>
+<h1>${safe(p.title)}</h1>
+<p>${p.id==="A01-R01"&&p.summary.includes("尚无稳定")?"在这组小鼠中，早期虚弱评分的先后顺序能否改善预测，取决于如何分组。目前还不能确定衰老有记忆。":safe(p.summary)}</p>
+<div class="qfind">
+<form role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" autocomplete="off" aria-label="搜索十大研究问题" placeholder="搜索十大研究问题" id="findQ"><button type="submit" aria-label="展开匹配的问题">↓</button></form>
+<div id="hits" hidden></div>
+</div>
+<div class="tools"><button data-allq>全部问题</button><a href="#project/${p.id}">课题详情</a><button data-scroll="talk">写留言</button></div>
+</div>
+<div class="duo"><section class="work"><div class="linehead"><h2>任务进度</h2><span>${done} / ${ms.length} 已完成</span></div>
+${rows.map((m,i)=>`<button class="taskrow ${m.cls}" data-pick="${i}" aria-expanded="${picked===i}"><i>${m.cls==='ok'?'✓':m.code}</i><strong>${m.name}</strong><span>${m.label}</span><b>${picked===i?'−':'+'}</b></button>${picked===i?`<div class="taskinfo"><p>${safe(m.r[1])}</p><p>下一步　${safe(m.r[2])}</p><a href="#log/${p.id}${m.r[3]?'?stage='+m.r[3]:''}">查看依据 ↗</a></div>`:''}`).join('')}</section>
+<section class="panel"><div class="pt"><h2>数据情况</h2>${jump('datasets','公共数据')} ${jump('cohorts','受限队列')}</div>
 <div class="dStats"><span><b>${portfolio.datasets.length}</b>公共数据集</span><span><b>${f.total}</b>文件与分卷</span><span><b>${disk(f.bytes)}</b>索引总量</span></div>
 ${meter(inventory,['人类','小鼠','跨物种'])}
 <div class="pt lower"><strong>DRiDO · 四次访视</strong><span>487 / 937 只</span></div>${meter([404,82,1],['开发','封存','排除'])}
-<div class="pt lower"><span>核对于 ${safe(f.checked)}</span>${jump('questions','十大问题')}</div></section>
-<section class="panel focusbox ${a.cls}"><div class="pt"><h2>关键任务</h2><a href="#project/${p.id}">${p.id} ↗</a></div>
-<h3>${safe(p.title)}</h3><div class="pt"><strong>${a.code}　${a.name}</strong><b class="badge">${a.label}</b></div>
-<p>${safe(a.r[1])}</p><p><strong>下一步　</strong>${safe(a.r[2])}</p>
-<div class="pt lower"><a href="#log/${p.id}${a.r[3]?'?stage='+a.r[3]:''}">查看依据 ↗</a>${jump('talk','写留言')}</div></section></div>
-<section class="panel ledger"><div class="pt"><h2>任务执行情况</h2><span>${done} / ${ms.length} 已完成</span><a href="#analysis/${p.id}">数据分析 ↗</a></div>
-${rows.map((m,i)=>`<button class="entry ${m.cls}" data-pick="${i}" aria-pressed="${picked===i}"><span>${m.code}</span><strong>${m.name}</strong><b class="badge">${m.label}</b><span>${safe(m.r[1])}</span></button>`).join('')}</section>
-<section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
+<div class="pt lower"><span>核对于 ${safe(f.checked)}</span><a href="#analysis/${p.id}">数据分析 ↗</a></div></section>
+</div><section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
 ${liveFeed.activities.slice(0,6).map(v=>`<div class="dEvent"><time>${new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'})}</time><strong>${safe(v.type)}</strong><span>${safe(v.text)}</span></div>`).join('')}</section>`;
-const chain=$('.chain'),sel=$('.block[aria-pressed=true]');
-chain.scrollLeft=sel.getBoundingClientRect().left-chain.getBoundingClientRect().left-(chain.clientWidth-sel.offsetWidth)/2;
+const input=$('#findQ'),hits=$('#hits');
+function filterQ(){
+ const query=input.value.trim().toLowerCase();
+ hits.innerHTML=portfolio.questions.map((q,i)=>[q.title,q.area,q.summary].join(' ').toLowerCase().includes(query)?`<button data-question="${safe(q.id)}">${String(i+1).padStart(2,'0')}　${safe(q.title)}</button>`:'').join('')||'<p>未找到相关问题，请换个关键词</p>';
+ hits.hidden=false;
+}
+input.onfocus=input.oninput=filterQ;
+input.form.onsubmit=e=>{e.preventDefault();filterQ();hits.querySelector('button')?.focus()};
+$('#monitor').onkeydown=e=>{if(e.key==='Escape'){input.focus();hits.hidden=true}};
 $('#monitor').onclick=e=>{
 const b=e.target.closest('button');if(!b)return;
+if(b.hasAttribute('data-allq')){input.value='';input.focus();filterQ()}
 if(b.dataset.scroll)document.getElementById(b.dataset.scroll).scrollIntoView({block:'start'});
-if(b.dataset.pick){const entry=b.classList.contains('entry');picked=Number(b.dataset.pick);paintPulse();$(entry?'.entry[aria-pressed=true]':'.block[aria-pressed=true]').focus({preventScroll:true});if(entry||innerWidth<760)$('.focusbox').scrollIntoView({block:'center'})}
+if(b.dataset.pick){const y=b.getBoundingClientRect().top;picked=picked===Number(b.dataset.pick)?rows.length:Number(b.dataset.pick);paintPulse();const r=$('[data-pick="'+b.dataset.pick+'"]');r.focus({preventScroll:true});window.scrollBy(0,r.getBoundingClientRect().top-y)}
 }
 }
+document.addEventListener('click',e=>{if($('#hits')&&!e.target.closest('.qfind,[data-allq]'))$('#hits').hidden=true});
 const bjFormat=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
 let bjTimer,talkTimer,talkAbort;
 function updateBeijingClock(){
