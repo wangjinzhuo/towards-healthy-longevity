@@ -536,13 +536,33 @@ body:has(dialog[open]){overflow:hidden}
 .totals strong{display:block;font-size:26px;color:#222}
 @media(prefers-reduced-motion:no-preference){#story a,#flowInfo>*,#growthList>*{animation:arrive .45s ease-out}#net path{stroke-dasharray:180;animation:trace .8s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(6px)}}@keyframes trace{from{stroke-dashoffset:180}}}
 @media(max-width:760px){#discover{grid-template-columns:1fr;gap:36px}#news{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px 14px;margin-bottom:20px}#story{grid-row:2;grid-column:1/-1;display:grid;gap:3px;min-height:73px;align-content:start}#news button{grid-column:2;grid-row:1}#flowBtns{gap:4px}#projects #flowBtns button{font-size:13px}#flowBtns b{display:block;margin:1px 0 0}#projects #growthBtns button{padding:4px 7px}.edges>div{padding:4px}.totals{gap:4px;font-size:12px}#projects .inquiry{padding-top:26px}.eyeline{font-size:12px}#projects .qfind{margin-top:16px}}
+#projects .totals{grid-template-columns:repeat(5,1fr)}
+#projects .totals a{padding:12px;border-radius:14px;background:#f7f8fa;color:#475b72}
+#projects .totals a:hover{background:#edf3fa}
+#projects .kbMore{display:block;margin-top:12px;font-size:13px}
+#kb{max-width:900px;margin:auto;min-height:70vh;overflow-wrap:anywhere;padding-bottom:30px}
+#kb h1{font:600 34px system-ui}
+.kbMeta,#kbNav,.kbFilters{display:flex;gap:10px;flex-wrap:wrap}
+.kbMeta,#kbNote,#kb small{font:13px/1.65 system-ui;color:#626975}
+#kbNav{margin:24px 0 16px;gap:7px}
+#kbNav a,.kbFilters select{padding:8px 13px;border-radius:24px;background:#f4f5f6;color:#333;font:14px system-ui}
+#kbNav a[aria-current],#kbNav a:hover{background:#222;color:white}
+.kbFilters input{border:1px solid #dedede;border-radius:24px;padding:12px 18px;min-width:0;flex:1;font:16px system-ui}
+#kbNote{margin:14px 0 26px}
+#kbList h2{font:600 15px system-ui;margin:24px 0 4px;color:#526781}
+#kbList article{padding:18px 0;border-bottom:1px solid #eceef0}
+#kbList h3,#kbList h3 button{font:600 18px/1.5 system-ui;letter-spacing:0;margin:4px 0;text-align:left}
+#kbList p{font:14px/1.7 system-ui;color:#596475}
+#kbList a:hover,#kbList button:hover{text-decoration:underline;color:#245295}
+@media(max-width:930px){.header-inner nav{gap:2px!important;justify-content:space-between}.header-inner nav a,.dashboard .header-inner nav a{font-size:clamp(11px,3.3vw,14px)!important}.header-inner .edition{display:none}}
+@media(max-width:680px){#projects .totals{grid-template-columns:repeat(3,1fr);gap:7px}#projects .totals a{padding:9px 6px}#kbNav a{padding:7px 10px;font-size:13px}.kbFilters select{font-size:12px;padding:6px 8px}#kbList h3,#kbList h3 button{font-size:16px}}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
 <header><div class="wrap header-inner">
 <a href="#home" class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NCAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjk1MmRjIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPHBhdGggZD0iTTI2IDE4QzIwIDEwIDE3IDYgMTIuNSA2IDYgNiAyIDExIDIgMThTNiAzMCAxMi41IDMwQzIzIDMwIDMxIDYgNDEuNSA2IDQ4IDYgNTIgMTEgNTIgMThTNDggMzAgNDEuNSAzMEMzNyAzMCAzNCAyNiAzMSAyMiIvPgo8L3N2Zz4K" width="41" height="28" alt=""><span lang="en">Towards Healthy Longevity</span></a>
 <nav aria-label="项目导航">
-<a href="#home">首页</a><a href="#project">课题详情</a><a href="#log">迭代日志</a><a href="#analysis">数据分析</a><a href="#files">文件归档</a>
+<a href="#home">首页</a><a href="#library">知识库</a><a href="#project">课题详情</a><a href="#log">迭代日志</a><a href="#analysis">数据分析</a><a href="#files">文件归档</a>
 </nav>
 <div class="edition"><svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>只读</div>
 </div></header>
@@ -1609,16 +1629,75 @@ let liveFeed={"updated_at": "2026-12-22T17:07:42+08:00", "refresh_seconds": 60, 
 let li=0,ai=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,cycle,poll,epoch=0;
 let picked=-1;
 function dashboardMarkup(){
-return `<section id="projects"><div id="monitor"></div><div class="rail"><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
+return `<section id="projects"><div id="monitor"></div><div class="rail"><span id="kbState"></span><span class="signal"><i></i> <span id="sync">读取中</span></span><span>北京时间 <strong id="bjClock"></strong></span></div>
 </section>`
 }
 let chosenQ='memory',flowIndex=4,growthTab=0,stopNews=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const stamp=v=>new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'}).slice(0,16);
+let kb={"references": [{"doi": "10.1001/jama.2025.11289", "journal": "JAMA 2025", "title": "Geroscience", "author": "Kritchevsky et al.", "topics": ["健康寿命"], "added": "2026-12-24"}, {"doi": "10.1038/s41586-024-08026-3", "journal": "Nature 2024", "title": "Dietary restriction impacts health and lifespan of genetically diverse mice", "author": "Di Francesco et al.", "topics": ["健康寿命", "A01 归档"], "added": "2026-12-24"}, {"doi": "10.1016/j.cell.2022.11.001", "journal": "Cell 2023", "title": "Hallmarks of aging: An expanding universe", "author": "López-Otín et al.", "topics": ["因果机制"], "added": "2026-12-24"}, {"doi": "10.1038/s41588-023-01627-0", "journal": "Nature Genetics 2024", "title": "Distinguishing between driver and passenger mechanisms of aging", "author": "de Magalhães", "topics": ["因果机制"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-026-01066-6", "journal": "Nature Aging 2026", "title": "Longitudinal changes in epigenetic clocks predict survival in the InCHIANTI cohort", "author": "Kuo et al.", "topics": ["衰老测量"], "added": "2026-12-24"}, {"doi": "10.1038/s41591-023-02784-9", "journal": "Nature Medicine 2024", "title": "Validation of biomarkers of aging", "author": "Moqri et al.", "topics": ["衰老测量", "干预评价"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-024-00683-3", "journal": "Nature Aging 2024", "title": "Challenges and recommendations for the translation of biomarkers of aging", "author": " et al.", "topics": ["干预评价"], "added": "2026-12-24"}, {"doi": "10.1038/s41591-024-03483-9", "journal": "Nature Medicine 2025", "title": "Integrating the environmental and genetic architectures of aging and mortality", "author": "Argentieri et al.", "topics": ["个体差异"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-026-01113-2", "journal": "Nature Aging 2026", "title": "From whole-body to organ-specific biological age clocks", "author": "Zalesky et al.", "topics": ["器官互作"], "added": "2026-12-24"}, {"doi": "10.1038/s41586-023-06802-1", "journal": "Nature 2023", "title": "Organ aging signatures in the plasma proteome track health and disease", "author": "Oh et al.", "topics": ["器官互作"], "added": "2026-12-24"}, {"doi": "10.1038/s41467-021-23014-1", "journal": "Nature Communications 2021", "title": "Longitudinal analysis of blood markers reveals progressive loss of resilience and predicts human lifespan limit", "author": "Pyrkov et al.", "topics": ["恢复能力"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-024-00600-8", "journal": "Nature Aging 2024", "title": "Quantifying the stochastic component of epigenetic aging", "author": "Tong et al.", "topics": ["衰老理论"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-026-01268-y", "journal": "Nature Aging 2026", "title": "A temporal hierarchy determines epigenetic aging", "author": "Ciarchi et al.", "topics": ["衰老理论"], "added": "2026-12-24"}, {"doi": "10.1038/s43587-026-01141-y", "journal": "Nature Aging 2026", "title": "Two modes of aging to explain why lifespans differ across species", "author": "", "topics": ["跨物种研究"], "added": "2026-12-24"}, {"doi": "10.1093/ageing/afac020", "journal": "Age and Ageing 2022", "title": "Frailty in the oldest old: is the current level or the rate of change more predictive of mortality?", "author": "Stolz et al.", "topics": ["历史效应"], "added": "2026-12-24"}, {"doi": "10.1038/s41564-025-01963-3", "journal": "Nature Microbiology 2025", "title": "Gut metagenomes reveal interactions between dietary restriction, ageing and the microbiome in genetically diverse mice", "author": "Litichevskiy et al.", "topics": ["A01 归档"], "added": "2026-12-24"}, {"doi": "10.1007/s11357-024-01226-9", "journal": "GeroScience 2024", "title": "Longitudinal fragility phenotyping contributes to the prediction of lifespan and age-associated morbidity in C57BL/6 and Diversity Outbred mice", "author": "Luciano et al.", "topics": ["A01 归档"], "added": "2026-12-24"}, {"doi": "10.1038/s41467-025-57807-5", "journal": "Nature Communications 2025", "title": "Compression of morbidity by interventions that steepen the survival curve", "author": "Yang et al.", "topics": ["A01 归档"], "added": "2026-12-24"}, {"doi": "10.1093/gerona/glaf161", "journal": "J Gerontol A 2026", "title": "Associations of summary measures of longitudinal frailty assessments with health outcomes", "author": "Seligman et al.", "topics": ["A01 归档"], "added": "2026-12-24"}, {"doi": "10.1007/s11357-024-01480-x", "journal": "GeroScience 2025", "title": "The impact of co-housing on murine aging studies", "author": "Luciano et al.", "topics": ["A01 归档"], "added": "2026-12-24"}], "datasets": [{"id": "drido", "name": "DRiDO", "species": "小鼠", "type": "饮食、虚弱与寿命", "use": "A01 主分析", "scope": "已存档处理数据、分析脚本、研究方案和附表。A01 从同一研究的公开仓库另取纵向表型与动物信息两张表，核对了四次访视的人数。", "limit": "937 只雌性小鼠中，487 只完成四次访视。开发集 404 只，保留 82 只的结局，排除 1 只零随访小鼠。两个来源属于同一研究。", "sources": [["原研究数据", "https://doi.org/10.6084/m9.figshare.24600255"], ["A01 表型来源", "https://github.com/levlitichev/DRiDO_microbiome/tree/83bf32ec064c3347e9e28c440ed61af99f6c1d1c/data"]], "added": "2026-12-24"}, {"id": "luciano", "name": "Luciano 晚年随访", "species": "小鼠", "type": "高频虚弱评分", "use": "仅核对重叠", "scope": "已获取逐项虚弱评分表、变量字典和读取说明。晚年高频测量可以用于考察评分波动。", "limit": "246 个遗传多样性小鼠编号均在 DRiDO 中出现。初次测量年龄也与 A01 不同，不能计为独立验证。", "sources": [["数据与字典", "https://github.com/y1fanyang/compressMorbidity/tree/2f86c523836ad481ed89839a494e9b4364302006/mice%20Luciano%20et%20al%202024/data"], ["原文", "https://doi.org/10.1007/s11357-024-01226-9"]], "added": "2026-12-24"}, {"id": "nhanes", "name": "NHANES", "species": "人类", "type": "体检与死亡随访", "scope": "1999–2018 年十个调查周期的核心临床、问卷、实验室信息，以及截至 2019 年的公开死亡随访。", "limit": "不同周期要分别核对变量、单位和抽样权重。死亡随访不提供同一个人的连续体检轨迹。", "sources": [["死亡随访说明", "https://www.cdc.gov/nchs/linked-data/mortality-files/"]], "added": "2026-12-24"}, {"id": "lehallier", "name": "Lehallier 血浆蛋白组", "species": "人和小鼠", "type": "1,305 种蛋白", "scope": "论文附表 ST16 和 ST17 分别提供人和小鼠的血浆蛋白数据。两表各包含 1,305 个蛋白测量项。", "limit": "比较物种前需核实同源基因、探针特异性和年龄范围。不同年龄组间的差异不能直接解释为个体变化。", "sources": [["论文与附表", "https://doi.org/10.1038/s41591-019-0673-2"]], "added": "2026-12-24"}, {"id": "blood", "name": "全血纵向转录组", "species": "人类", "type": "2013–2015 三批", "scope": "GSE123696、GSE123697 和 GSE123698 的三份全血表达矩阵，分别对应 2013、2014 和 2015 年。", "limit": "建模前需核对跨批次样本配对、采样时间和批次效应。", "sources": [["GSE123696", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123696"], ["GSE123697", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123697"], ["GSE123698", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123698"]], "added": "2026-12-24"}, {"id": "gtex", "name": "GTEx v10", "species": "人类", "type": "多组织基因表达", "scope": "基因计数矩阵、组织中位表达、供体年龄分组和样本注释。", "limit": "适合比较组织间表达差异，不能直接估计同一个体的器官衰老速率。", "sources": [["GTEx v10 组织中位表达", "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz"], ["供体注释", "https://storage.googleapis.com/adult-gtex/annotations/v10/metadata-files/GTEx_Analysis_v10_Annotations_SubjectPhenotypesDS.txt"], ["基因计数矩阵", "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_reads.gct.gz"]], "added": "2026-12-24"}, {"id": "skm", "name": "人骨骼肌衰老图谱", "species": "人类", "type": "细胞与细胞核", "scope": "已保存合并细胞和细胞核信息的处理后表达矩阵，原文件名为 SKM_human_pp_cells2nuclei_2023-06-22.h5ad。", "limit": "分析时需区分细胞组成差异与同类细胞内的变化。", "sources": [["骨骼肌衰老图谱原文", "https://www.nature.com/articles/s43587-024-00613-3"]], "added": "2026-12-24"}, {"id": "ipop", "name": "Stanford iPOP", "species": "人类", "type": "仅论文附表", "scope": "已获取参与者信息、糖化血红蛋白、分子聚类和通路富集等五张工作表。", "limit": "没有完整的个体多组学矩阵，不能据此复现全部纵向轨迹。", "sources": [["论文与附表", "https://doi.org/10.1038/s43587-024-00692-2"]], "added": "2026-12-24"}, {"id": "bulk", "name": "小鼠多器官转录组", "species": "小鼠", "type": "组织表达计数", "scope": "Tabula Muris Senis 的 GSE132040 组织转录组计数矩阵、样本元数据和系列说明。", "limit": "组织表达会受到细胞比例变化的影响。与相关单细胞资源联合分析前需核对样本来源。", "sources": [["GSE132040", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"]], "added": "2026-12-24"}, {"id": "tms", "name": "Tabula Muris Senis", "species": "小鼠", "type": "单细胞图谱", "scope": "共 38 份单细胞 H5AD 矩阵，覆盖多种组织及 FACS、液滴两种技术。另有 GSE132042 元数据。", "limit": "部分大文件需要合并。38 指矩阵文件数量，同一组织可能有多种测量技术。", "sources": [["GSE132042", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132042"]], "added": "2026-12-24"}, {"id": "brain", "name": "运动与脑衰老", "species": "小鼠", "type": "脑单核转录组", "scope": "GSE271564 已保存脑单核表达矩阵、条形码、基因特征和系列元数据。", "limit": "当前包未包含空间坐标，不能进行基于位置的空间邻域分析。", "sources": [["GSE271564", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271564"]], "added": "2026-12-24"}]};
+const kbLabels={recent:'最近收录',papers:'参考文献',data:'公共数据集',tests:'已检验假说',reports:'研究简报',events:'研究事件'};
+function validateKB(db){
+ const dateOK=s=>/^\d{4}-\d\d-\d\d$/.test(s)&&Number.isFinite(Date.parse(s));
+ const unique=(list,k)=>[...new Map(list.map(x=>[x[k].trim().toLowerCase(),x])).values()];
+ if(!db.references.length||!db.datasets.length||!db.references.every(r=>dateOK(r.added)&&r.title&&r.journal&&/^10\.\d{4,9}\/\S+$/i.test(r.doi)&&Array.isArray(r.topics))||!db.datasets.every(d=>dateOK(d.added)&&d.name&&/^[\w-]+$/.test(d.id)&&d.sources.every(([n,u])=>n&&/^https:\/\//.test(u))))throw Error();
+ return {references:unique(db.references,'doi'),datasets:unique(db.datasets,'id')}
+}
+function kbItems(){
+ const papers=kb.references.map(r=>({...r,kind:'papers'})),data=kb.datasets.map(d=>({...d,kind:'data'}));
+ return {recent:[...papers,...data].sort((a,b)=>b.added.localeCompare(a.added)),papers,data,
+ tests:portfolio.projects.filter(t=>runs.some(r=>r.id===t.run&&r.timeline.some(i=>i[0]==='development'))).map(t=>({...t,title:byId(portfolio.questions,t.question).title,kind:'tests'})),
+ reports:runs.flatMap(r=>r.files.filter(f=>f[3]==='报告'&&/简报|报告/.test(f[1])).map(f=>({kind:'reports',title:r.title,file:f[0],desc:f[2],run:r.id}))),
+ events:liveFeed.activities.map(v=>({...v,kind:'events'}))};
+}
+function recentLinks(){
+ const list=kbItems().recent;
+ return ['papers','data'].flatMap(k=>list.filter(r=>r.kind===k).slice(0,3)).sort((a,b)=>b.added.localeCompare(a.added)).map(r=>`<a href="#library/${r.kind}?q=${encodeURIComponent(r.doi||r.name)}">${r.added.slice(5)} · ${r.doi?'文献':'数据'} · ${safe(r.title||r.name)}</a>`).join('')
+}
+function kbStatus(msg){if($('#kbState'))$('#kbState').textContent=msg}
+function refreshKB(){
+ if($('#kb'))return drawKB();
+ const all=kbItems();
+ if(!$('#kbTotals'))return;
+ $('#kbTotals').innerHTML=Object.keys(kbLabels).slice(1).map(k=>`<a href="#library/${k}"><strong>${all[k].length}</strong>${kbLabels[k]} ↗</a>`).join('');
+ if(growthTab===0)$('#growthList').innerHTML=recentLinks();
+ $('#kbMore').textContent='最近收录 · '+all.recent[0].added+'　查看全部 ↗'
+}
+function libraryPage(){
+ const initial=new URLSearchParams(location.hash.split('?')[1]).get('q')||'';
+ return `<section id="kb"><h1>知识库</h1><div class="kbMeta"><span id="kbState">读取收录记录…</span><span id="sync">读取研究记录…</span></div>
+ <div id="kbNav"></div><div class="kbFilters"><input type="search" id="kbSearch" aria-label="搜索当前分类" placeholder="搜索标题、作者、DOI 等" value="${safe(initial)}"><select id="kbOrder" aria-label="排序"><option value="new">最新在前</option><option value="old">最早在前</option></select></div>
+ <p id="kbNote"></p><div id="kbList"></div></section>`
+}
+function drawKB(){
+ const key=location.hash.split('?')[0].split('/')[1],k=Object.hasOwn(kbLabels,key)?key:'recent',all=kbItems(),query=$('#kbSearch').value.trim().toLowerCase();
+ const order=$('#kbOrder').value==='new'?-1:1;
+ const visible=all[k].filter(r=>JSON.stringify(Object.values(r)).toLowerCase().includes(query)).sort((a,b)=>order*String(a.added||a.date||'').localeCompare(b.added||b.date||''));
+ $('#kbNav').innerHTML=Object.entries(kbLabels).map(([id,label])=>`<a href="#library/${id}" ${id===k?'aria-current="page"':''}>${label} ${all[id].length}</a>`).join('');
+ $('#kbNote').textContent=visible.length+' 条 · '+({recent:'按入库日期排列，2026-12-24 为首次建库',papers:'按入库日期排序，点击标题查看 DOI 原文',data:'只列公开数据，点击名称查看来源与使用限制',tests:'检验包含探索性分析，不代表假说已被证实',reports:'仅列研究简报，方案与札记见文件归档',events:'按研究记录时间排列，使用北京时间'})[k];
+ $('#kbOrder').hidden=['tests','reports'].includes(k);
+ let last='';
+ $('#kbList').innerHTML=visible.map(r=>{
+ const day=r.added||(r.date?stamp(r).slice(0,10):'');
+ const head=day&&day!==last?`<h2>${safe(day)}${day==='2026-12-24'&&r.added?' · 首次收录':''}</h2>`:'';
+ last=day;
+ let body='';
+ if(r.kind==='papers')body=`<small>文献　${safe(r.journal)}　${safe(r.author||'')}</small><h3><a href="https://doi.org/${safe(r.doi)}" target="_blank" rel="noopener noreferrer">${safe(r.title)} ↗</a></h3><p>${safe(r.doi)}　${r.topics.map(x=>safe(x)).join(' · ')}</p>`;
+ if(r.kind==='data')body=`<small>数据集　${safe(r.species||'')} · ${safe(r.type||'')}</small><h3><button data-kd="${safe(r.id)}">${safe(r.name)} ↗</button></h3><p>${safe(r.scope||r.use||'')}</p>`;
+ if(r.kind==='tests')body=`<h3><a href="#analysis/${r.run}">${safe(r.title)} ↗</a></h3><p>${safe(r.result)}</p>`;
+ if(r.kind==='reports')body=`<h3>${safe(r.title)}</h3><p>${safe(r.desc)}　${dl(r.file,'下载 PDF','textlink')}　<a href="#files/${r.run}">相关文件 ↗</a></p>`;
+ if(r.kind==='events')body=`<small>${stamp(r).slice(11)} · ${safe(r.project)} · ${safe(r.type)}</small><h3><a href="#log/${encodeURIComponent(r.project)}">${safe(r.text)} ↗</a></h3>`;
+ return head+'<article>'+body+'</article>'
+ }).join('')||'<p>未找到匹配记录，请更换关键词或分类</p>';
+ $('#kbList').onclick=e=>{const b=e.target.closest('[data-kd]');if(!b)return;
+ const d=byId(kb.datasets,b.dataset.kd);
+ previousView=null;
+ if(portfolio.datasets.some(v=>v.id===d.id&&v.name===d.name&&v.scope===d.scope&&v.limit===d.limit&&JSON.stringify(v.sources)===JSON.stringify(d.sources)))return showData(d.id);
+ openRecord('公共数据集',d.name,'<p>'+safe(d.scope||'')+'</p>'+chapter('使用限制',safe(d.limit||'请核对来源说明'))+chapter('公开来源',d.sources.map(([n,u])=>paperLink(n,u)).join('　')))}
+}
+
 function observatory(){
  const qs=portfolio.questions,ps=liveFeed.projects,events=liveFeed.activities;
- const refMap=new Map(qs.flatMap(q=>q.refs.map(([j,d])=>[d,j])));
- const reports=new Set(runs.flatMap(r=>r.files.filter(f=>f[3]==='报告'&&/简报|报告/.test(f[1])).map(f=>f[0])));
- const tested=new Set(portfolio.projects.filter(t=>runs.some(r=>r.id===t.run&&r.timeline.some(i=>i[0]==='development'))).map(t=>t.question));
+ 
  const waiting=qs.filter(q=>!portfolio.projects.some(t=>t.question===q.id));
  const flows=[waiting,[],[],[],[]];
  for(const p of ps)flows[/HOLD|暂缓/.test(p.status)?4:/模拟审稿/.test(p.status)?2:/已完成|^DONE/.test(p.status)?3:1].push(p);
@@ -1638,15 +1717,16 @@ function observatory(){
  $('#net').innerHTML=`<div class="rootQ">${linkQ(q)}</div><svg viewBox="0 0 300 35" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0 C150 24 50 9 50 35 M150 0 V35 M150 0 C150 24 250 9 250 35"/></svg><div class="edges">${nodes.map(([s,v])=>`<div><b>${s}</b>${v.join('')||'<span>暂无公开结果</span>'}</div>`).join('')}</div>`;
  }
  function growth(){
- $('#growthBtns').innerHTML=['文献','证据','知识节点'].map((s,i)=>`<button data-grow="${i}" aria-pressed="${growthTab===i}">${s}</button>`).join('');
- $('#growthList').innerHTML=growthTab===0?[...refMap].sort((a,b)=>Number(b[1].slice(-4))-Number(a[1].slice(-4))).map(([d,j])=>article([d,qs.filter(q=>q.refs.some(r=>r[1]===d)).map(q=>q.area).join('、')+' · '+j])).join(''):growthTab===1?events.filter(v=>/复核|模拟|决策|结果|分析结果|验证/.test(v.type)).map(v=>`<a href="#log/${safe(v.project)}">${stamp(v)} · ${safe(v.text)} ↗</a>`).join('')||'暂无新增证据':qs.map(q=>`<button data-node="${safe(q.id)}">${safe(q.area)} · ${q.refs.length+q.datasets.length} 条文献与数据关联 ↗</button>`).join('');
+ $('#growthBtns').innerHTML=['收录','证据','知识节点'].map((s,i)=>`<button data-grow="${i}" aria-pressed="${growthTab===i}">${s}</button>`).join('');
+ $('#growthList').innerHTML=growthTab===0?recentLinks():growthTab===1?events.filter(v=>/复核|模拟|决策|结果|分析结果|验证/.test(v.type)).map(v=>`<a href="#log/${safe(v.project)}">${stamp(v)} · ${safe(v.text)} ↗</a>`).join('')||'暂无新增证据':qs.map(q=>`<button data-node="${safe(q.id)}">${safe(q.area)} · ${q.refs.length+q.datasets.length} 条文献与数据关联 ↗</button>`).join('');
  }
  $('#obs').innerHTML=`<section class="flow"><div class="pt"><h2>研究流程</h2><small>待研究指尚无公开课题的问题</small></div><div id="flowBtns"></div><div id="flowInfo"></div></section>`;
  $('#discover').innerHTML=`<section><div class="pt"><h2>证据网络</h2><select id="netPick" aria-label="选择研究方向">${qs.map(q=>`<option value="${safe(q.id)}" ${chosenQ===q.id?'selected':''}>${safe(q.area)}</option>`).join('')}</select></div><div id="net"></div></section>
- <section><div class="pt"><h2>知识增长</h2><div id="growthBtns"></div></div><div id="growthList"></div></section>
- <section><div class="pt"><h2>研究统计</h2><a href="#files/${ps[0].id}">文件归档 ↗</a></div>
- <div class="totals">${[['引用文献',refMap.size],['已检验假说',tested.size],['研究简报',reports.size],['研究事件',events.length]].map(([n,v])=>`<span><strong>${v}</strong>${n}</span>`).join('')}</div>
- <small>文献按十大问题关联的 DOI 去重，未统计全文阅读量。检验包含探索性分析，暂缓课题单列。</small></section>`;
+ <section><div class="pt"><h2>知识增长</h2><div id="growthBtns"></div></div><div id="growthList"></div><a class="kbMore" href="#library/recent" id="kbMore"></a></section>
+ <section><div class="pt"><h2>研究统计</h2><a href="#library/recent">知识库 ↗</a></div>
+ <div class="totals" id="kbTotals"></div>
+ <small>文献按 DOI 去重，涵盖十大问题与研究归档。数据集只统计公开资源，假说检验包含探索性分析。</small></section>`;
+ refreshKB();
  const bar=$('#news');
  bar.innerHTML=events.length?'<span>事件回放</span><div id="story"></div><button id="toggleNews"></button>':'暂无公开事件';
  function showNews(){
@@ -1699,7 +1779,7 @@ $('#monitor').innerHTML=`<div class="inquiry">
 <div id="news"></div><div id="obs"></div><div class="duo"><section class="work"><div class="linehead"><h2>任务进度</h2><span>${done} / ${ms.length} 已完成</span></div>
 ${rows.map((m,i)=>`<button class="taskrow ${m.cls}" data-pick="${i}" aria-expanded="${picked===i}"><i>${m.cls==='ok'?'✓':m.code}</i><strong>${m.name}</strong><span>${m.label}</span><b>${picked===i?'−':'+'}</b></button>${picked===i?`<div class="taskinfo"><p>${safe(m.r[1])}</p><p>下一步　${safe(m.r[2])}</p><a href="#log/${p.id}${m.r[3]?'?stage='+m.r[3]:''}">查看依据 ↗</a></div>`:''}`).join('')}</section>
 <section class="panel"><div class="pt"><h2>数据情况</h2>${jump('datasets','公共数据')} ${jump('cohorts','受限队列')}</div>
-<div class="dStats"><span><b>${portfolio.datasets.length}</b>公共数据集</span><span><b>${f.total}</b>文件与分卷</span><span><b>${disk(f.bytes)}</b>索引总量</span></div>
+<div class="dStats"><span><b>${portfolio.datasets.length}</b>已获取数据集</span><span><b>${f.total}</b>文件与分卷</span><span><b>${disk(f.bytes)}</b>索引总量</span></div>
 ${meter(inventory,['人类','小鼠','跨物种'])}
 <div class="pt lower"><strong>DRiDO · 四次访视</strong><span>487 / 937 只</span></div>${meter([404,82,1],['开发','封存','排除'])}
 <div class="pt lower"><span>核对于 ${safe(f.checked)}</span><a href="#analysis/${p.id}">数据分析 ↗</a></div></section>
@@ -1835,8 +1915,8 @@ function startLiveDashboard(){
  updateBeijingClock();
  mountTalk();
  clearInterval(cycle);clearInterval(poll);const token=++epoch;
- const el=$('#projects');if(!el||!$('#sync'))return;
- paintPulse();
+ const el=$('#projects')||$('#kb');if(!el||!$('#sync'))return;
+ if(section==='home')paintPulse();
  async function syncPulse(){
  try{
  const res=await fetch('./research-live.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
@@ -1845,11 +1925,21 @@ function startLiveDashboard(){
  if(token!==epoch)return;
  if(!Array.isArray(d.projects)||!d.projects.length||!d.projects.every(p=>/^[\w-]+$/.test(p.id)&&p.title&&p.next&&p.milestones.every(m=>m.name))||!d.activities.every(a=>a.text&&Number.isFinite(Date.parse(a.date))))throw Error();
  d.activities.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
- if(JSON.stringify(d)!==JSON.stringify(liveFeed)){liveFeed=d;li=ai=0;paintPulse()}
- el.classList.add('online');$('#sync').textContent='上次同步 '+bjFormat.format(new Date())
+ if(JSON.stringify(d)!==JSON.stringify(liveFeed)){liveFeed=d;li=ai=0;if(section==='home')paintPulse();else drawKB()}
+ el.classList.add('online');$('#sync').textContent='研究同步于 '+bjFormat.format(new Date())
  }catch(e){if(token===epoch){el.classList.remove('online');$('#sync').textContent='连接不可用 · 最近快照'}}
  }
- syncPulse();poll=setInterval(syncPulse,60000);
+ async function syncKB(){
+ try{
+ const r=await fetch('./knowledge.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+ if(!r.ok)throw Error();
+ const data=validateKB(await r.json());
+ if(token!==epoch)return;
+ if(JSON.stringify(data)!==JSON.stringify(kb)){kb=data;refreshKB()}
+ kbStatus('知识库同步于 '+bjFormat.format(new Date()))
+ }catch(e){if(token===epoch)kbStatus('知识库连接失败，显示最近快照')}
+ }
+ syncPulse();syncKB();poll=setInterval(()=>{syncPulse();syncKB()},60000);
 
 }
 function portfolioHome(){
@@ -1970,8 +2060,8 @@ const file=n=>{
 const saveAs=n=>n===run.id+'-log.md'?run.id+'-迭代日志.md':n;
 const dl=(n,label,cls='textlink')=>'<a class="'+cls+'" href="'+file(n)+'" download="'+saveAs(n)+'">'+label+'</a>';
 let run=runs[0], section='home', filter='全部', query='', gainMode='批次', sortKey='default';
-const pages={home:'健康长寿研究总览',project:'课题详情',log:'迭代日志',analysis:'数据分析',files:'文件归档'};
-const path=(section,id=run.id)=>section==='home'?'#home':'#'+section+'/'+id;
+const pages={library:'知识库',home:'健康长寿研究总览',project:'课题详情',log:'迭代日志',analysis:'数据分析',files:'文件归档'};
+const path=(section,id=run.id)=>section==='library'?'#library/recent':section==='home'?'#home':'#'+section+'/'+id;
 function badge(){
  return '<span class="status '+run.route+'">'+(run.route==='HOLD'?icon('pause',14):'')+run.status+'</span>'
 }
@@ -2095,8 +2185,9 @@ function render(){
    a.href=path(page);
  });
  document.title=section==='home'?'Towards Healthy Longevity':pages[section]+' · '+run.id+' | Towards Healthy Longevity';
- $('main').innerHTML=({home:portfolioHome,project,log:logs,analysis:results,files:archive})[section]();
- $('#update').textContent='记录更新于 '+date(section==='home'?portfolio.files.checked:run.updated);
+ $('main').innerHTML=({library:libraryPage,home:portfolioHome,project,log:logs,analysis:results,files:archive})[section]();
+ if(section==='library'){document.title='知识库 · Towards Healthy Longevity';drawKB();$('#kbSearch').oninput=drawKB;$('#kbOrder').onchange=drawKB;}
+ $('#update').textContent=section==='library'?'Towards Healthy Longevity · 公开知识库':'记录更新于 '+date(section==='home'?portfolio.files.checked:run.updated);
  drawLoop();gain();models();files();
  if($('#query'))$('#query').oninput=e=>{query=e.target.value;files()};
  if($('#round'))$('#round').onchange=e=>{location.hash=path(section,e.target.value)};

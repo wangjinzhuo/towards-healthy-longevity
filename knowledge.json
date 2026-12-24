@@ -1,0 +1,399 @@
+{
+  "references": [
+    {
+      "doi": "10.1001/jama.2025.11289",
+      "journal": "JAMA 2025",
+      "title": "Geroscience",
+      "author": "Kritchevsky et al.",
+      "topics": [
+        "健康寿命"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-024-08026-3",
+      "journal": "Nature 2024",
+      "title": "Dietary restriction impacts health and lifespan of genetically diverse mice",
+      "author": "Di Francesco et al.",
+      "topics": [
+        "健康寿命",
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1016/j.cell.2022.11.001",
+      "journal": "Cell 2023",
+      "title": "Hallmarks of aging: An expanding universe",
+      "author": "López-Otín et al.",
+      "topics": [
+        "因果机制"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41588-023-01627-0",
+      "journal": "Nature Genetics 2024",
+      "title": "Distinguishing between driver and passenger mechanisms of aging",
+      "author": "de Magalhães",
+      "topics": [
+        "因果机制"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-026-01066-6",
+      "journal": "Nature Aging 2026",
+      "title": "Longitudinal changes in epigenetic clocks predict survival in the InCHIANTI cohort",
+      "author": "Kuo et al.",
+      "topics": [
+        "衰老测量"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-023-02784-9",
+      "journal": "Nature Medicine 2024",
+      "title": "Validation of biomarkers of aging",
+      "author": "Moqri et al.",
+      "topics": [
+        "衰老测量",
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00683-3",
+      "journal": "Nature Aging 2024",
+      "title": "Challenges and recommendations for the translation of biomarkers of aging",
+      "author": " et al.",
+      "topics": [
+        "干预评价"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41591-024-03483-9",
+      "journal": "Nature Medicine 2025",
+      "title": "Integrating the environmental and genetic architectures of aging and mortality",
+      "author": "Argentieri et al.",
+      "topics": [
+        "个体差异"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-026-01113-2",
+      "journal": "Nature Aging 2026",
+      "title": "From whole-body to organ-specific biological age clocks",
+      "author": "Zalesky et al.",
+      "topics": [
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41586-023-06802-1",
+      "journal": "Nature 2023",
+      "title": "Organ aging signatures in the plasma proteome track health and disease",
+      "author": "Oh et al.",
+      "topics": [
+        "器官互作"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-021-23014-1",
+      "journal": "Nature Communications 2021",
+      "title": "Longitudinal analysis of blood markers reveals progressive loss of resilience and predicts human lifespan limit",
+      "author": "Pyrkov et al.",
+      "topics": [
+        "恢复能力"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-024-00600-8",
+      "journal": "Nature Aging 2024",
+      "title": "Quantifying the stochastic component of epigenetic aging",
+      "author": "Tong et al.",
+      "topics": [
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-026-01268-y",
+      "journal": "Nature Aging 2026",
+      "title": "A temporal hierarchy determines epigenetic aging",
+      "author": "Ciarchi et al.",
+      "topics": [
+        "衰老理论"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s43587-026-01141-y",
+      "journal": "Nature Aging 2026",
+      "title": "Two modes of aging to explain why lifespans differ across species",
+      "author": "",
+      "topics": [
+        "跨物种研究"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1093/ageing/afac020",
+      "journal": "Age and Ageing 2022",
+      "title": "Frailty in the oldest old: is the current level or the rate of change more predictive of mortality?",
+      "author": "Stolz et al.",
+      "topics": [
+        "历史效应"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41564-025-01963-3",
+      "journal": "Nature Microbiology 2025",
+      "title": "Gut metagenomes reveal interactions between dietary restriction, ageing and the microbiome in genetically diverse mice",
+      "author": "Litichevskiy et al.",
+      "topics": [
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1007/s11357-024-01226-9",
+      "journal": "GeroScience 2024",
+      "title": "Longitudinal fragility phenotyping contributes to the prediction of lifespan and age-associated morbidity in C57BL/6 and Diversity Outbred mice",
+      "author": "Luciano et al.",
+      "topics": [
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-025-57807-5",
+      "journal": "Nature Communications 2025",
+      "title": "Compression of morbidity by interventions that steepen the survival curve",
+      "author": "Yang et al.",
+      "topics": [
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1093/gerona/glaf161",
+      "journal": "J Gerontol A 2026",
+      "title": "Associations of summary measures of longitudinal frailty assessments with health outcomes",
+      "author": "Seligman et al.",
+      "topics": [
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "doi": "10.1007/s11357-024-01480-x",
+      "journal": "GeroScience 2025",
+      "title": "The impact of co-housing on murine aging studies",
+      "author": "Luciano et al.",
+      "topics": [
+        "A01 归档"
+      ],
+      "added": "2026-12-24"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "drido",
+      "name": "DRiDO",
+      "species": "小鼠",
+      "type": "饮食、虚弱与寿命",
+      "use": "A01 主分析",
+      "scope": "已存档处理数据、分析脚本、研究方案和附表。A01 从同一研究的公开仓库另取纵向表型与动物信息两张表，核对了四次访视的人数。",
+      "limit": "937 只雌性小鼠中，487 只完成四次访视。开发集 404 只，保留 82 只的结局，排除 1 只零随访小鼠。两个来源属于同一研究。",
+      "sources": [
+        [
+          "原研究数据",
+          "https://doi.org/10.6084/m9.figshare.24600255"
+        ],
+        [
+          "A01 表型来源",
+          "https://github.com/levlitichev/DRiDO_microbiome/tree/83bf32ec064c3347e9e28c440ed61af99f6c1d1c/data"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "luciano",
+      "name": "Luciano 晚年随访",
+      "species": "小鼠",
+      "type": "高频虚弱评分",
+      "use": "仅核对重叠",
+      "scope": "已获取逐项虚弱评分表、变量字典和读取说明。晚年高频测量可以用于考察评分波动。",
+      "limit": "246 个遗传多样性小鼠编号均在 DRiDO 中出现。初次测量年龄也与 A01 不同，不能计为独立验证。",
+      "sources": [
+        [
+          "数据与字典",
+          "https://github.com/y1fanyang/compressMorbidity/tree/2f86c523836ad481ed89839a494e9b4364302006/mice%20Luciano%20et%20al%202024/data"
+        ],
+        [
+          "原文",
+          "https://doi.org/10.1007/s11357-024-01226-9"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "nhanes",
+      "name": "NHANES",
+      "species": "人类",
+      "type": "体检与死亡随访",
+      "scope": "1999–2018 年十个调查周期的核心临床、问卷、实验室信息，以及截至 2019 年的公开死亡随访。",
+      "limit": "不同周期要分别核对变量、单位和抽样权重。死亡随访不提供同一个人的连续体检轨迹。",
+      "sources": [
+        [
+          "死亡随访说明",
+          "https://www.cdc.gov/nchs/linked-data/mortality-files/"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "lehallier",
+      "name": "Lehallier 血浆蛋白组",
+      "species": "人和小鼠",
+      "type": "1,305 种蛋白",
+      "scope": "论文附表 ST16 和 ST17 分别提供人和小鼠的血浆蛋白数据。两表各包含 1,305 个蛋白测量项。",
+      "limit": "比较物种前需核实同源基因、探针特异性和年龄范围。不同年龄组间的差异不能直接解释为个体变化。",
+      "sources": [
+        [
+          "论文与附表",
+          "https://doi.org/10.1038/s41591-019-0673-2"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "blood",
+      "name": "全血纵向转录组",
+      "species": "人类",
+      "type": "2013–2015 三批",
+      "scope": "GSE123696、GSE123697 和 GSE123698 的三份全血表达矩阵，分别对应 2013、2014 和 2015 年。",
+      "limit": "建模前需核对跨批次样本配对、采样时间和批次效应。",
+      "sources": [
+        [
+          "GSE123696",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123696"
+        ],
+        [
+          "GSE123697",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123697"
+        ],
+        [
+          "GSE123698",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123698"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "gtex",
+      "name": "GTEx v10",
+      "species": "人类",
+      "type": "多组织基因表达",
+      "scope": "基因计数矩阵、组织中位表达、供体年龄分组和样本注释。",
+      "limit": "适合比较组织间表达差异，不能直接估计同一个体的器官衰老速率。",
+      "sources": [
+        [
+          "GTEx v10 组织中位表达",
+          "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz"
+        ],
+        [
+          "供体注释",
+          "https://storage.googleapis.com/adult-gtex/annotations/v10/metadata-files/GTEx_Analysis_v10_Annotations_SubjectPhenotypesDS.txt"
+        ],
+        [
+          "基因计数矩阵",
+          "https://storage.googleapis.com/adult-gtex/bulk-gex/v10/rna-seq/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_reads.gct.gz"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "skm",
+      "name": "人骨骼肌衰老图谱",
+      "species": "人类",
+      "type": "细胞与细胞核",
+      "scope": "已保存合并细胞和细胞核信息的处理后表达矩阵，原文件名为 SKM_human_pp_cells2nuclei_2023-06-22.h5ad。",
+      "limit": "分析时需区分细胞组成差异与同类细胞内的变化。",
+      "sources": [
+        [
+          "骨骼肌衰老图谱原文",
+          "https://www.nature.com/articles/s43587-024-00613-3"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "ipop",
+      "name": "Stanford iPOP",
+      "species": "人类",
+      "type": "仅论文附表",
+      "scope": "已获取参与者信息、糖化血红蛋白、分子聚类和通路富集等五张工作表。",
+      "limit": "没有完整的个体多组学矩阵，不能据此复现全部纵向轨迹。",
+      "sources": [
+        [
+          "论文与附表",
+          "https://doi.org/10.1038/s43587-024-00692-2"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "bulk",
+      "name": "小鼠多器官转录组",
+      "species": "小鼠",
+      "type": "组织表达计数",
+      "scope": "Tabula Muris Senis 的 GSE132040 组织转录组计数矩阵、样本元数据和系列说明。",
+      "limit": "组织表达会受到细胞比例变化的影响。与相关单细胞资源联合分析前需核对样本来源。",
+      "sources": [
+        [
+          "GSE132040",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "tms",
+      "name": "Tabula Muris Senis",
+      "species": "小鼠",
+      "type": "单细胞图谱",
+      "scope": "共 38 份单细胞 H5AD 矩阵，覆盖多种组织及 FACS、液滴两种技术。另有 GSE132042 元数据。",
+      "limit": "部分大文件需要合并。38 指矩阵文件数量，同一组织可能有多种测量技术。",
+      "sources": [
+        [
+          "GSE132042",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132042"
+        ]
+      ],
+      "added": "2026-12-24"
+    },
+    {
+      "id": "brain",
+      "name": "运动与脑衰老",
+      "species": "小鼠",
+      "type": "脑单核转录组",
+      "scope": "GSE271564 已保存脑单核表达矩阵、条形码、基因特征和系列元数据。",
+      "limit": "当前包未包含空间坐标，不能进行基于位置的空间邻域分析。",
+      "sources": [
+        [
+          "GSE271564",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271564"
+        ]
+      ],
+      "added": "2026-12-24"
+    }
+  ]
+}
