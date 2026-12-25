@@ -615,7 +615,7 @@ body.dashboard header a.brand img{width:38px}
  body.dashboard header a.brand img{width:32px}
 }
 @media(max-width:300px){body.dashboard header a.brand:after{content:none}}
-</style></head>
+#hits .qtitle small{display:block;font:400 14px/1.45 system-ui;color:#58636b;margin-top:4px}</style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
 <header><div class="wrap header-inner">
@@ -2612,7 +2612,7 @@ const tones=['#3e70b8','#94afd1','#ccd8e5'];
 const meter=(nums,labels)=>`<div class="meter">${nums.map((n,i)=>`<i style="flex:${n};background:${tones[i]}"></i>`).join('')}</div><div class="legend">${labels.map((l,i)=>`<span><i style="background:${tones[i]}"></i>${l} <b>${nums[i]}</b></span>`).join('')}</div>`;
 const jump=(id,name)=>`<button class="deep" data-scroll="${id}">${name} ↘</button>`;
 $('#monitor').innerHTML=`<div class="search-landing"><div class="qfind">
-<form role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" autocomplete="off" aria-label="搜索衰老长寿重要问题" placeholder="搜索衰老长寿重要问题" id="findQ"><button type="submit" aria-label="展开或收起问题列表" aria-expanded="false" aria-controls="hits">↓</button></form>
+<form role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" autocomplete="off" aria-label="搜索衰老长寿重要问题" placeholder="搜索衰老长寿重要问题 · EN" id="findQ"><button type="submit" aria-label="展开或收起问题列表" aria-expanded="false" aria-controls="hits">↓</button></form>
 <div id="hits" role="region" aria-label="研究问题检索结果" hidden></div>
 </div>
 </div><div id="ongoing" class="inquiry" tabindex="-1">
@@ -2631,33 +2631,62 @@ ${meter(inventory,['人类','小鼠','跨物种'])}
 </div><div id="discover"></div><section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
 ${liveFeed.activities.slice(0,6).map(v=>`<div class="dEvent"><time>${new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'})}</time><strong>${safe(v.type)}</strong><span>${safe(v.text)}</span></div>`).join('')}</section>`;
 fitSearch();observatory();const input=$('#findQ'),hits=$('#hits');
-function qrank(q,query){
- const norm=normKB(query).replace(/老化/g,'衰老').replace(/衰弱/g,'虚弱'),flat=dense(norm);
- if(!flat)return 1;
- const title=normKB(q.title),area=normKB(q.area),keys=normKB((q.keywords||[]).join(' ')),summary=normKB(q.summary),context=normKB(q.why+' '+q.test);
- const fields=[title,area,keys,summary,context], joined=fields.join(' '), packed=fields.map(dense);
- if(packed[0]===flat||packed[1]===flat)return 1200;
- let best=0;
- for(let i=0;i<packed.length;i++)if(packed[i].includes(flat))best=Math.max(best,[1050,1000,940,800,600][i]);
- const rawTokens=norm.split(' ').filter(Boolean),generic=new Set(['衰老','长寿','健康','研究','问题','aging','longevity','healthy']);
- const specific=rawTokens.filter(t=>!generic.has(t));
- const tokens=rawTokens.length>1&&specific.length?specific:rawTokens;
- const wordList=[...new Set(joined.match(/[a-z0-9]+/g)||[])];
- const scores=tokens.map(t=>{
-   if(t.length===1&&!/[\u3400-\u9fff]/u.test(t))return 0;
-   const j=fields.findIndex(f=>f.includes(t));if(j>=0)return [240,230,210,180,140][j];
-   if(/[a-z]/.test(t)&&wordList.some(w=>nearKB(t,w)))return 110;
-   // For a Chinese phrase with a small typo or extra characters, score overlapping
-   // two-character groups. Do not match solely on generic words.
-   if(/^[\u3400-\u9fff]{3,}$/u.test(t)){
-     const grams=[...new Set([...t].slice(0,-1).map((c,i)=>c+[...t][i+1]))].filter(g=>!['衰老','长寿','健康','研究','问题','如何','能否','是否','哪些','什么','变化','影响','一个','可以','我们','之间'].includes(g));
-     const count=grams.filter(g=>joined.includes(g)).length;
-     if(count>=Math.max(t.length>=4?2:1,Math.ceil(grams.length*.6)))return 65+25*count;
-   }
-   return 0;
+const english={"healthspan": ["Can we delay multiple chronic diseases and disability together to extend healthspan?", "health span life span healthy aging longevity mortality comorbidity geroscience disease free survival centenarians"], "causes": ["Which changes drive aging and which are protective responses?", "cause effect mechanisms reverse causation causal inference hallmarks of aging"], "speed": ["How can we tell if a person's pace of aging has changed?", "slow down faster accelerated deceleration speed biological aging rate longitudinal trajectories DunedinPACE aging clock"], "trials": ["Do improvements in aging biomarkers predict health benefits from interventions?", "clinical outcomes surrogate markers randomized controlled trials RCT validation proteomic biomarkers"], "variation": ["Why do health trajectories diverge among people of the same age?", "variability population cohort divergence longitudinal aging heterogeneity"], "organs": ["Can aging in one organ accelerate aging in others?", "organ clocks multi-organ aging organ age gap cross talk asynchrony systemic coupling organ specific proteomics"], "resilience": ["Can we detect loss of resilience before functional decline?", "stress response robustness homeostasis physical function recovery capacity"], "random": ["How does random damage produce predictable aging trajectories?", "stochasticity accumulation information loss noise"], "species": ["Which findings about aging in mice apply to humans?", "animal models rodents murine comparative biology DRiDO primates worms drosophila"], "memory": ["Does aging have a memory?", "biological memory past exposure early life history frailty index DRiDO mice"], "cell_senescence": ["Which senescent cells should be removed and which are needed for tissue repair?", "cellular senescence cell clearance removal senolytic therapy senomorphic p16 p21 SASP"], "immune": ["Does immune aging drive systemic aging?", "immune system immunology T cells immune dysfunction adaptive innate immunity inflammation infection"], "inflammation": ["How does chronic low-grade inflammation lead to organ dysfunction?", "immune inflammatory markers IL6 TNF inflammaging senescence SASP"], "mitochondria": ["Why does mitochondrial dysfunction follow different aging trajectories across tissues?", "mitochondrion oxidative stress reactive oxygen species energy metabolism mtDNA mitophagy"], "proteostasis": ["How does loss of protein homeostasis progress from molecular damage to organ dysfunction?", "proteomic proteomics plasma blood proteins misfolding proteasome protein turnover 蛋白组 蛋白质组"], "autophagy": ["Can restoring autophagy improve tissue function in old age without increasing other risks?", "lysosomal degradation cellular clearance recycling mTOR protein turnover"], "epigenetics": ["Is epigenetic age change a cause, consequence or marker of aging?", "DNA methylation clocks DNAm epigenome chromatin Horvath GrimAge PhenoAge age acceleration"], "reprogramming": ["Can partial reprogramming restore tissue function while preserving cell identity?", "age reversal epigenetic reset cellular rejuvenation reverse aging"], "dna_damage": ["Which limits healthspan more, accumulating DNA damage or declining repair capacity?", "genomic instability somatic mutations genotoxic stress"], "telomere": ["When and in which cells does telomere shortening limit regeneration?", "telomeres attrition replicative senescence length"], "stemcell": ["How do stem cell exhaustion and an aging niche jointly limit regeneration?", "stem cells tissue renewal regenerative medicine depletion"], "ecm": ["How does extracellular matrix stiffening affect tissue aging and repair?", "collagen elasticity crosslinking senescence"], "metabolism": ["Does loss of metabolic flexibility precede functional decline in older adults?", "metabolomic biomarkers metabolites diabetes insulin resistance glucose obesity lipid metabolism"], "nutrient": ["Why do nutrient sensing pathways have different effects across tissues and ages?", "IGF-1 signaling rapamycin diet calorie restriction fasting growth hormone"], "microbiome": ["Do changes in the gut microbiome contribute to functional decline in later life?", "gut bacteria gut brain axis microbial metabolites diet intestinal microbiota"], "intercellular": ["How does cell communication spread local damage and impair tissue function?", "cell signaling secretome exosomes circulating factors plasma proteins"], "brain_aging": ["When does normal brain aging become pathological cognitive decline?", "memory loss neurodegeneration cognitive impairment AD PD MCI Alzheimer Parkinson dementia cognition"], "muscle": ["Why might muscle strength decline before muscle mass?", "physical performance weakness mobility exercise function sarcopenia"], "vascular": ["Where does vascular decline fit into multi-organ aging?", "arterial stiffness blood vessels cardiovascular hypertension heart"], "kidney": ["How can we distinguish normal kidney aging from early chronic kidney disease?", "renal function filtration creatinine nephrology"], "liver": ["How do changes in liver metabolism and secretion affect systemic aging?", "fatty liver metabolic dysfunction hepatocytes"], "cardiac": ["Can we detect a loss of cardiac reserve before resting measures become abnormal?", "heart failure CVD cardiovascular function"], "sex": ["How do sex and menopause shape aging trajectories and differences between organs?", "gender female male women men hormonal reproductive aging ovarian"], "genetics": ["Which genetic variants influence healthspan and through which pathways?", "heritability polygenic risk centenarian lifespan longevity genes genomics exceptional longevity"], "environment": ["How do long-term environmental and social factors shape individual aging trajectories?", "lifestyle exposure inequality education socioeconomic stress air pollution"], "circadian": ["Is circadian disruption an early sign or a driver of aging?", "sleep wake insomnia melatonin rhythm"], "exercise": ["Does exercise benefit different organs and aging phenotypes equally?", "fitness lifestyle aerobic resistance training muscle physical activity intervention"], "diet": ["When does diet extend healthspan and when does it reduce physiological reserve?", "intermittent fasting dietary restriction time restricted eating nutrition diet lifespan calorie restriction DRiDO mice"], "drugs": ["How can we assess benefits and side effects of candidate anti-aging drugs across organs?", "pharmacology antiaging therapeutics medicine treatment therapy GLP-1 semaglutide mTOR NAD supplements"], "combinations": ["Do combined aging interventions act synergistically or antagonistically?", "drug combinations exercise nutrition interactions multidomain trials"], "personal": ["Can we predict which older adults will benefit most from a specific intervention?", "personalised therapy precision medicine response treatment heterogeneity"], "multimodal": ["Can combining biological ages from different modalities capture overall health better?", "multiomics multi omics proteomics metabolomics imaging MRI AI machine learning composite clocks biological aging 蛋白组 多组学"], "clock_target": ["What do chronological age clocks and mortality risk clocks measure?", "biological age prediction survival aging clocks epigenetic clock protein aging clock proteomic age risk death lifespan 蛋白时钟"], "setpoint": ["How can we separate a stable personal baseline from long-term aging changes?", "within person longitudinal proteomics protein biomarkers repeated measures set point variation 蛋白组"], "noise": ["How can we distinguish true aging dynamics from artifacts of measurement error?", "bias reproducibility precision assay batch effect technical variation repeated measurement"], "organ_order": ["Can noisy longitudinal observations reveal the true order of organ aging?", "organ clocks sequence timing order organs first lead lag asynchronous temporal dynamics"], "cell_composition": ["How much age-related omics variation comes from shifts in cell proportions?", "single cell RNA sequencing scRNAseq cellular diversity immune cells"], "spatial": ["Which regions within an organ show the earliest signs of aging?", "spatial omics tissue atlas cellular heterogeneity single cell"], "translational": ["How can we select aging biomarkers that replicate across species and platforms?", "proteomic biomarkers proteomics plasma blood proteins replication external validation Olink SomaScan human mouse 蛋白组"], "frailty": ["Are there reversible stages and irreversible tipping points in frailty progression?", "frailty index deficit accumulation functional decline disability physical function mobility ADL"]};
+const common=new Set('what how can is a an the do does did who where which why of on from into to with for or and there by at we about are as our my when it in be older adults people affect effects than us has have could would will may your that this show me find tell research questions related role between during across'.split(' '));
+const generic=new Set('age aging longevity healthy health old ages long 衰老 长寿 健康 研究 问题 如何 能否 是否 哪些 什么 变化 影响 一个 可以 我们 之间 老年 人的 为何'.split(' '));
+const normalize=s=>normKB(s).replace(/老化/g,'衰老').replace(/衰弱/g,'虚弱').replace(/health span/g,'healthspan').replace(/life span/g,'lifespan').replace(/multi omics/g,'multiomics').replace(/glp 1/g,'glp1').replace(/igf 1/g,'igf1');
+const idx=portfolio.questions.map((q,i)=>{
+ const [en='',tags='']=english[q.id]||[];
+ const fields=[q.title,q.area,(q.keywords||[]).join(' '),en,tags,q.summary,q.why+' '+q.test].map(normalize);
+ const words=new Map();
+ fields.forEach((f,j)=>{for(const t of f.match(/[a-z0-9]+/g)||[])if(!words.has(t))words.set(t,[12,12,11,9,8,6,4][j])});
+ return {q,i,en,fields,words,packed:fields.map(dense)};
+});
+const vocab=[...new Set(idx.flatMap(x=>[...x.words.keys()]))];
+function rankQuestions(raw){
+ const norm=normalize(raw),flat=dense(norm);
+ if(!raw)return idx;
+ if(!flat)return [];
+ const tokens=[...new Set((norm.match(/[a-z0-9]+|[\u3400-\u9fff]+/g)||[]).filter(t=>!common.has(t)))].slice(0,24);
+ const terms=tokens.map(t=>{
+ const zh=/[\u3400-\u9fff]/.test(t);
+ const grams=zh&&t.length>2?[...new Set(Array.from(t.slice(0,80).slice(1),(_,i)=>t.slice(i,i+2)).filter(g=>!generic.has(g)))]:[];
+ const near=new Map();
+ if(!zh&&t.length>1)for(const w of vocab){
+ if(t===w)near.set(w,1);
+ else if(t.length===4&&w.length===4&&[...t].filter((c,i)=>c!==w[i]).length===1&&!vocab.includes(t))near.set(w,.55);
+ else if(t.length>=3&&w.startsWith(t))near.set(w,.78);
+ else if(t.length>=4&&w.length>=4&&(w.includes(t)||t.startsWith(w)))near.set(w,.59);
+ else if(t.length>=5&&!vocab.includes(t)&&nearKB(t,w))near.set(w,.65);
+ }
+ return {t,zh,grams,near};
  });
- if(scores.length&&scores.every(x=>x>0))best=Math.max(best,400+scores.reduce((a,b)=>a+b,0)/scores.length);
- return best;
+ const scores=idx.map(item=>{
+ const {q,i,fields,words,packed}=item;
+ let score=0,primary=0;
+ if(/^(q ?)?\d{1,2}$/.test(norm)&&Number(norm.replace(/^q ?/,''))===i+1)return {...item,score:500};
+ const exact=packed.findIndex(f=>f.includes(flat));
+ if(exact>=0&&(flat.length>2||/[^a-z0-9]/.test(flat)))score+= [35,32,26,20,16,10,5][exact];
+ for(const {t,zh,grams,near} of terms){
+ let hit=0;
+ if(zh){
+ const k=fields.findIndex(f=>f.includes(t));
+ if(k>=0)hit=[14,13,12,9,8,6,4][k];
+ else for(const g of grams){const n=fields.findIndex(f=>f.includes(g));if(n>=0)hit+=n<3?4:1.5}
+ }else for(const [w,factor] of near)hit=Math.max(hit,(words.get(w)||0)*factor);
+ if(hit&&!generic.has(t))primary++;
+ score+=hit*(generic.has(t)?.12:1);
+ }
+ return {...item,score:score+primary*3,primary};
+ });
+ const specific=scores.some(x=>x.primary);
+ const direct=scores.filter(x=>x.score>0&&(!specific||x.primary||x.score>=5)).sort((a,b)=>b.score-a.score||a.i-b.i);
+ const groups=['mitochondria autophagy metabolism nutrient','telomere dna_damage cell_senescence stemcell','proteostasis autophagy intercellular','speed clock_target multimodal epigenetics','healthspan genetics diet exercise drugs trials','immune inflammation cell_senescence','memory frailty resilience muscle','organ_order organs vascular cardiac','brain_aging circadian vascular','species translational','noise setpoint variation','spatial cell_composition stemcell','microbiome diet metabolism','reprogramming epigenetics stemcell','personal combinations trials','random causes dna_damage','sex genetics variation environment','kidney cardiac vascular','liver metabolism nutrient','ecm intercellular spatial'];
+ if(direct.length&&direct.length<5&&!/^q? *[0-9]+$/.test(norm)){
+ const ids=new Set(groups.map(g=>g.split(' ')).filter(g=>g.includes(direct[0].q.id)).flat());
+ for(const x of idx)if(ids.has(x.q.id)&&!direct.some(v=>v.i===x.i)&&direct.length<8)direct.push({...x,related:true});
+ }
+ return direct;
 }
 function setQOpen(open){
  hits.hidden=!open;
@@ -2665,10 +2694,11 @@ function setQOpen(open){
 }
 function filterQ(){
  const query=input.value.trim();
- const ranked=portfolio.questions.map((q,i)=>({q,i,score:qrank(q,query)})).filter(v=>v.score>0).sort((a,b)=>query?b.score-a.score||a.i-b.i:a.i-b.i);
- const render=({q,i})=>`<button type="button" data-question="${safe(q.id)}"><span class="qrank">${String(i+1).padStart(2,'0')}</span><span class="qtitle">${safe(q.title)}</span></button>`;
- hits.innerHTML=query?'<div class="qgroup" role="status">'+ranked.length+' / '+portfolio.questions.length+' 个匹配问题</div>'+ranked.map(render).join(''):'<div class="qgroup">优先关注 · 01–10</div>'+ranked.slice(0,10).map(render).join('')+'<div class="qgroup">更多重要问题 · '+ranked.slice(10).length+' 项</div>'+ranked.slice(10).map(render).join('');
- if(!ranked.length)hits.innerHTML+='<p>未找到相关问题，请尝试中文或英文关键词</p>';
+ const ranked=rankQuestions(query);
+ const bilingual=/[a-z]/i.test(normKB(query));
+ const render=({q,i,en})=>`<button type="button" data-question="${safe(q.id)}"><span class="qrank">${String(i+1).padStart(2,'0')}</span><span class="qtitle">${safe(q.title)}${bilingual&&en?'<small lang="en">'+safe(en)+'</small>':''}</span></button>`;
+ hits.innerHTML=query?'<div class="qgroup" role="status">'+ranked.length+' / '+portfolio.questions.length+' 个相关问题</div>'+ranked.map((v,i)=>(v.related&&!ranked[i-1]?.related?'<div class="qgroup">延伸问题</div>':'')+render(v)).join(''):'<div class="qgroup">优先关注 · 01–10</div>'+ranked.slice(0,10).map(render).join('')+'<div class="qgroup">更多重要问题 · '+ranked.slice(10).length+' 项</div>'+ranked.slice(10).map(render).join('');
+ if(!ranked.length)hits.innerHTML='<div class="qgroup" role="status">暂无直接匹配 · 推荐浏览优先问题</div>'+idx.slice(0,10).map(render).join('');
  hits.scrollTop=0;setQOpen(true);
 }
 input.onfocus=input.oninput=filterQ;
