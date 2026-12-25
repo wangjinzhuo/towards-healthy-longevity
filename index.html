@@ -614,6 +614,10 @@ body.landing .header-inner{width:100%;height:auto;padding:16px clamp(16px,3.2vw,
  .search-landing #hits{max-height:calc(var(--q-height,100dvh) - 138px)}
  .dashboard .topics{max-height:60vh}
 }
+@media(max-width:365px){
+ .search-landing form{gap:6px;padding-inline:11px 8px}
+ .search-landing #findQ::placeholder{font-size:clamp(12px,4.3vw,15px)}
+}
 .header-inner a.brand img{height:auto;aspect-ratio:1;flex:none}
 body.landing .header-inner{flex-wrap:nowrap;align-items:center;justify-content:space-between}
 body.landing header a.brand{display:inline-flex;align-items:center;order:-1;min-height:44px;gap:10px;font:600 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#152d30;text-decoration:none}
