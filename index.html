@@ -462,20 +462,20 @@ body:has(dialog[open]){overflow:hidden}
 .qfind form{padding:10px 12px 10px 21px;border-radius:32px;border:1px solid #dedede;box-shadow:0 3px 12px #0000000d;color:#757575}
 .qfind form:focus-within{border-color:#999}
 #findQ{border:none;outline:none;flex:1;min-width:0;font:16px system-ui;color:#222;background:transparent}
-#projects .qfind form button{border-radius:50%;width:36px;height:36px;background:#202123;color:white;font-size:22px}
+.qfind form button{flex:none;line-height:1;border-radius:50%;width:36px;height:36px;background:#202123;color:white;font-size:22px}
 #hits{position:absolute;z-index:5;top:calc(100% + 6px);background:white;border:1px solid #eee;border-radius:18px;box-shadow:0 8px 30px #0001;width:100%;padding:8px;max-height:40vh;overflow:auto}
-#hits button,#hits p{display:block;text-align:left;width:100%;padding:11px;border-radius:10px}
+#hits a,#hits p{display:block;text-align:left;width:100%;padding:11px;border-radius:10px}
 #hits{max-height:min(58vh,540px);overscroll-behavior:contain}
 #hits .qgroup{font-size:12px;color:#666;font-weight:600;padding:9px 11px 4px;letter-spacing:.02em;background:#fff;position:sticky;top:0;z-index:1}
-#hits button{display:flex;align-items:baseline;gap:12px;font-size:clamp(13px,1.3vw,16px);line-height:1.55;white-space:normal}
+#hits a{display:flex;align-items:baseline;gap:12px;font-size:clamp(13px,1.3vw,16px);line-height:1.55;white-space:normal}
 #hits .qrank{flex:0 0 24px;font-variant-numeric:tabular-nums;color:#747474}
 #hits .qtitle{min-width:0;overflow-wrap:anywhere}
-#hits button:hover,#hits button:focus-visible{background:#f3f4f6}
+#hits a:hover,#hits a:focus-visible{background:#f3f4f6}
 #flowInfo{max-height:260px;overflow:auto;overscroll-behavior:contain}
 @media(max-width:600px){#hits{max-height:50vh}#findQ{font-size:14px}}
 .tools,.rail{justify-content:center;color:#707070;flex-wrap:wrap}
 #projects .tools>*{padding:7px 16px;border-radius:22px;border:1px solid #e4e4e4;color:#484848;font-size:13px;text-decoration:none}
-#hits button:hover,.tools>*:hover,.taskrow:hover{background:#f6f6f6}
+#hits a:hover,.tools>*:hover,.taskrow:hover{background:#f6f6f6}
 .duo{display:grid;grid-template-columns:1.2fr 1fr;gap:7%}
 #projects .panel{padding:0;background:none;box-shadow:none;border:0;display:flex;flex-direction:column;gap:16px}
 .linehead,.pt,.rail,.legend,.dStats{font-size:13px;color:#737373}
@@ -512,7 +512,6 @@ body:has(dialog[open]){overflow:hidden}
 #projects .inquiry{padding:36px 0 22px}
 #projects .eyeline{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
 .eyeline span{color:#995807;background:#fff6e9;padding:2px 10px;border-radius:20px}
-#projects .qfind{margin-top:21px}
 #news,#story,#flowBtns,#flowInfo,#growthBtns,.totals{display:flex;align-items:center;gap:12px}
 #news{background:#f7f8fa;border-radius:14px;min-height:58px;padding:12px 18px;margin:0 auto 32px}
 #news>span{color:#2b649c;font-weight:600}
@@ -543,7 +542,7 @@ body:has(dialog[open]){overflow:hidden}
 .totals{grid-template-columns:repeat(4,1fr);margin:16px 0;color:#666}
 .totals strong{display:block;font-size:26px;color:#222}
 @media(prefers-reduced-motion:no-preference){#story a,#flowInfo>*,#growthList>*{animation:arrive .45s ease-out}#net path{stroke-dasharray:180;animation:trace .8s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(6px)}}@keyframes trace{from{stroke-dashoffset:180}}}
-@media(max-width:760px){#discover{grid-template-columns:1fr;gap:36px}#news{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px 14px;margin-bottom:20px}#story{grid-row:2;grid-column:1/-1;display:grid;gap:3px;min-height:73px;align-content:start}#news button{grid-column:2;grid-row:1}#flowBtns{gap:4px}#projects #flowBtns button{font-size:13px}#flowBtns b{display:block;margin:1px 0 0}#projects #growthBtns button{padding:4px 7px}.edges>div{padding:4px}.totals{gap:4px;font-size:12px}#projects .inquiry{padding-top:26px}.eyeline{font-size:12px}#projects .qfind{margin-top:16px}}
+@media(max-width:760px){#discover{grid-template-columns:1fr;gap:36px}#news{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:10px 14px;margin-bottom:20px}#story{grid-row:2;grid-column:1/-1;display:grid;gap:3px;min-height:73px;align-content:start}#news button{grid-column:2;grid-row:1}#flowBtns{gap:4px}#projects #flowBtns button{font-size:13px}#flowBtns b{display:block;margin:1px 0 0}#projects #growthBtns button{padding:4px 7px}.edges>div{padding:4px}.totals{gap:4px;font-size:12px}#projects .inquiry{padding-top:26px}.eyeline{font-size:12px}}
 #projects .totals{grid-template-columns:repeat(5,1fr)}
 #projects .totals a{padding:12px;border-radius:14px;background:#f7f8fa;color:#475b72}
 #projects .totals a:hover{background:#edf3fa}
@@ -574,55 +573,68 @@ body:has(dialog[open]){overflow:hidden}
 #kbFields{margin:12px 0;display:flex;gap:4px}#kbFields[hidden],#kbOrder[hidden]{display:none}#kbFields button{border-radius:22px;padding:6px 15px;font:14px system-ui;color:#575b61}#kbFields button:hover{background:#f2f3f4}#kbFields [aria-pressed=true]{background:#222;color:white}#kbFields [aria-pressed=true]:hover{background:#222}.kbWhy{font-size:13px;margin-top:6px;color:#365e83}@media(max-width:450px){#kbFields button{padding:6px 10px}#kb .kbFilters input{flex-basis:100%}#kb .kbFilters select{font-size:13px}}
 </style>
 <style>
-.home-nav{display:none}
-body.dashboard header{position:absolute;inset:0 0 auto;z-index:4;border:0;background:transparent}
-body.dashboard .header-inner{width:100%;height:auto;padding:16px clamp(16px,3.2vw,48px);justify-content:flex-end;gap:0}
-.dashboard header .brand,.dashboard header nav,.dashboard header .edition{display:none}
-.dashboard .home-nav{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
+.home-nav,.landing footer,.landing .fallback{display:none}
+.header-inner nav a{white-space:nowrap}
+@media(min-width:931px){.header-inner nav{gap:clamp(12px,6vw - 49px,36px)}}
+@media(max-width:1060px){.header-inner .edition{display:none}}
+@media(max-width:450px){
+ .header-inner nav{flex-wrap:wrap;height:auto;padding:4px 0}
+ .header-inner nav a{flex:1 0 22%;justify-content:center;min-height:38px}
+ .header-inner nav a:nth-child(-n+3){flex-basis:30%}
+}
+.question-page{max-width:760px;margin-inline:auto;padding-bottom:36px}
+.question-page h1{font-size:clamp(1.55rem,3vw,2.25rem)}
+.question-page h2{font:650 1.1rem/1.55 system-ui,sans-serif;margin-bottom:5px}
+.question-page .recordBody section{padding-top:19px;border-top:1px solid var(--edge)}
+.question-page .caption{margin-top:8px}
+body.landing header{position:absolute;inset:0 0 auto;z-index:4;border:0;background:transparent}
+body.landing .header-inner{width:100%;height:auto;padding:16px clamp(16px,3.2vw,48px);justify-content:flex-end;gap:0}
+.landing header .brand,.landing header nav,.landing header .edition{display:none}
+.landing .home-nav{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
 .home-nav>*{font:500 15px/1.5 system-ui,sans-serif;color:#242424;display:flex;align-items:center;min-height:44px;padding:0 5px;white-space:nowrap}
 .home-nav>*:hover{color:#000;text-decoration:underline;text-underline-offset:5px}
 .dashboard main#content,.dashboard #projects,.dashboard #monitor{margin-block-start:0;padding-block-start:0;border-top:0}
-.dashboard .search-landing{display:grid;place-items:center;min-height:100vh;min-height:100dvh}
-.dashboard #projects .search-landing .qfind{width:min(100%,680px);min-width:0;margin:0;grid-area:1/1}
+.landing .search-landing{font:14px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;min-height:100dvh}
+.search-landing .qfind{width:100%;min-width:0;margin:0;grid-area:1/1}
 .search-landing form{background:#fff;border-color:#dedede;box-shadow:0 2px 8px #0000000a;padding:10px 12px 10px 21px;min-height:60px}
 .search-landing form:focus-within{border-color:#bbb;box-shadow:0 3px 14px #00000010}
 .search-landing #findQ{font-size:16px}
 .search-landing #hits{max-height:min(43dvh,calc(50dvh - 52px),510px);scroll-padding-top:38px}
-#projects #ongoing{scroll-margin-top:0;padding:44px 0 30px}
-#ongoing:focus{outline:none}
-#ongoing .tools{margin-top:20px}
-#projects #ongoing h1{font-size:clamp(26px,3.2vw,36px)}
+#projects #current-study{padding:44px 0 30px}
+#current-study .tools{margin-top:20px}
+#projects #current-study h1{font-size:clamp(26px,3.2vw,36px)}
 .dashboard .topics{max-height:42rem;overflow:auto;scrollbar-width:thin}
 .dashboard #talk{margin-top:42px}
 @media(max-width:650px),(max-height:550px){
- .dashboard .header-inner{padding:8px 14px}
+ .landing .header-inner{padding:8px 14px}
  .home-nav>*{font-size:14px}
  .search-landing form{padding:8px 9px 8px 15px;gap:9px;min-height:54px}
  .search-landing form svg,.search-landing form button{flex-shrink:0}
- .dashboard #projects .search-landing .qfind:has(#hits:not([hidden])){align-self:start;margin-top:calc(var(--q-offset,0px) + 62px)}
+ .search-landing .qfind:has(#hits:not([hidden])){align-self:start;margin-top:calc(var(--q-offset,0px) + 62px)}
  .search-landing #hits{max-height:calc(var(--q-height,100dvh) - 138px)}
  .dashboard .topics{max-height:60vh}
 }
 .header-inner a.brand img{height:auto;aspect-ratio:1;flex:none}
-body.dashboard .header-inner{flex-wrap:nowrap;align-items:center;justify-content:space-between}
-body.dashboard header a.brand{display:inline-flex;align-items:center;order:-1;min-height:44px;gap:10px;font:600 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#152d30;text-decoration:none}
-body.dashboard header a.brand img{width:38px}
-@media(max-width:650px),(max-height:550px){body.dashboard .header-inner{padding:8px 14px}}
+body.landing .header-inner{flex-wrap:nowrap;align-items:center;justify-content:space-between}
+body.landing header a.brand{display:inline-flex;align-items:center;order:-1;min-height:44px;gap:10px;font:600 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#152d30;text-decoration:none}
+body.landing header a.brand img{width:38px}
+@media(max-width:650px),(max-height:550px){body.landing .header-inner{padding:8px 14px}}
 @media(max-width:560px){
- body.dashboard header a.brand{gap:6px;font-size:20px;letter-spacing:-.02em}
- body.dashboard header a.brand span{display:none}
- body.dashboard header a.brand:after{content:"THL"}
- body.dashboard header a.brand img{width:32px}
+ body.landing header a.brand{gap:6px;font-size:20px;letter-spacing:-.02em}
+ body.landing header a.brand span{display:none}
+ body.landing header a.brand:after{content:"THL"}
+ body.landing header a.brand img{width:32px}
 }
-@media(max-width:300px){body.dashboard header a.brand:after{content:none}}
+@media(max-width:300px){body.landing header a.brand:after{content:none}}
 #hits .qtitle small{display:block;font:400 14px/1.45 system-ui;color:#58636b;margin-top:4px}</style></head>
 <body>
+<script>if(!location.hash||location.hash==='#home')document.body.classList.add('dashboard','landing');</script>
 <a class="skip" href="#content">跳至正文</a>
 <header><div class="wrap header-inner">
-<div class="home-nav" role="navigation" aria-label="首页导航"><a href="#library/papers">知识库</a><button type="button" id="toOngoing" aria-controls="ongoing">在研课题</button></div>
+<div class="home-nav" role="navigation" aria-label="首页导航"><a href="#library/papers">知识库</a><a href="#ongoing">在研课题</a></div>
 <a href="#home" class="brand" aria-label="Towards Healthy Longevity 首页"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNC4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBzdHJva2U9IiMxMDNFNDIiIGQ9Ik0yNiA0LjFBMjAgMjAgMCAxIDAgNDMuOSAyMiIvPgo8cGF0aCBzdHJva2U9IiMwOTdDNzYiIGQ9Ik0yMyAxMS41QTEyLjYgMTIuNiAwIDEgMCAzNi41IDI1Ii8+CjxwYXRoIHN0cm9rZT0iIzE1QUE5MCIgZD0iTTI0IDE4LjdBNS4zIDUuMyAwIDEgMCAyOS4zIDI0Ii8+CjwvZz48Y2lyY2xlIGN4PSIzNyIgY3k9IjExIiByPSI1LjEiIGZpbGw9IiMxMkFDODkiLz48L3N2Zz4=" width="40" height="40" alt=""><span lang="en">Towards Healthy Longevity</span></a>
 <nav aria-label="项目导航">
-<a href="#home">首页</a><a href="#library">知识库</a><a href="#project">课题详情</a><a href="#log">迭代日志</a><a href="#analysis">数据分析</a><a href="#files">文件归档</a>
+<a href="#home">首页</a><a href="#library">知识库</a><a href="#ongoing">在研课题</a><a href="#project">课题详情</a><a href="#log">迭代日志</a><a href="#analysis">数据分析</a><a href="#files">文件归档</a>
 </nav>
 <div class="edition"><svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>只读</div>
 </div></header>
@@ -2611,15 +2623,11 @@ return {name:safe(m.name),code:String(i+1).padStart(2,'0'),cls:['ok','hold','go'
 const tones=['#3e70b8','#94afd1','#ccd8e5'];
 const meter=(nums,labels)=>`<div class="meter">${nums.map((n,i)=>`<i style="flex:${n};background:${tones[i]}"></i>`).join('')}</div><div class="legend">${labels.map((l,i)=>`<span><i style="background:${tones[i]}"></i>${l} <b>${nums[i]}</b></span>`).join('')}</div>`;
 const jump=(id,name)=>`<button class="deep" data-scroll="${id}">${name} ↘</button>`;
-$('#monitor').innerHTML=`<div class="search-landing"><div class="qfind">
-<form role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" autocomplete="off" aria-label="搜索衰老长寿重要问题" placeholder="搜索衰老长寿重要问题 · EN" id="findQ"><button type="submit" aria-label="展开或收起问题列表" aria-expanded="false" aria-controls="hits">↓</button></form>
-<div id="hits" role="region" aria-label="研究问题检索结果" hidden></div>
-</div>
-</div><div id="ongoing" class="inquiry" tabindex="-1">
+$('#monitor').innerHTML=`<div id="current-study" class="inquiry">
 <div class="eyeline"><a href="#project/${p.id}">当前研究 · ${p.id} ↗</a><span>${safe(p.status)}</span></div>
 <h1>${safe(p.title)}</h1>
 <p>${p.id==="A01-R01"&&p.summary.includes("尚无稳定")?"在这组小鼠中，早期虚弱评分的先后顺序能否改善预测，取决于如何分组。目前还不能确定衰老有记忆。":safe(p.summary)}</p>
-<div class="tools"><button data-allq>全部问题</button><a href="#project/${p.id}">课题详情</a><button data-scroll="talk">写留言</button></div>
+<div class="tools"><button data-scroll="questions">全部问题</button><a href="#project/${p.id}">课题详情</a><button data-scroll="talk">写留言</button></div>
 </div>
 <div id="news"></div><div id="obs"></div><div class="duo"><section class="work"><div class="linehead"><h2>任务进度</h2><span>${done} / ${ms.length} 已完成</span></div>
 ${rows.map((m,i)=>`<button class="taskrow ${m.cls}" data-pick="${i}" aria-expanded="${picked===i}"><i>${m.cls==='ok'?'✓':m.code}</i><strong>${m.name}</strong><span>${m.label}</span><b>${picked===i?'−':'+'}</b></button>${picked===i?`<div class="taskinfo"><p>${safe(m.r[1])}</p><p>下一步　${safe(m.r[2])}</p><a href="#log/${p.id}${m.r[3]?'?stage='+m.r[3]:''}">查看依据 ↗</a></div>`:''}`).join('')}</section>
@@ -2630,7 +2638,33 @@ ${meter(inventory,['人类','小鼠','跨物种'])}
 <div class="pt lower"><span>核对于 ${safe(f.checked)}</span><a href="#analysis/${p.id}">数据分析 ↗</a></div></section>
 </div><div id="discover"></div><section class="panel ledger"><div class="pt"><h2>最近动态</h2><a href="#log/${p.id}">迭代日志 ↗</a></div>
 ${liveFeed.activities.slice(0,6).map(v=>`<div class="dEvent"><time>${new Date(v.date).toLocaleString('sv-SE',{timeZone:'Asia/Shanghai'})}</time><strong>${safe(v.type)}</strong><span>${safe(v.text)}</span></div>`).join('')}</section>`;
-fitSearch();observatory();const input=$('#findQ'),hits=$('#hits');
+observatory();
+$('#monitor').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.scroll){
+  const target=document.getElementById(b.dataset.scroll);
+  target.focus({preventScroll:true});target.scrollIntoView({block:'start'});
+ }
+ if(b.dataset.pick){
+  const y=b.getBoundingClientRect().top;
+  picked=picked===Number(b.dataset.pick)?rows.length:Number(b.dataset.pick);
+  paintPulse();
+  const r=$('[data-pick="'+b.dataset.pick+'"]');
+  r.focus({preventScroll:true});window.scrollBy(0,r.getBoundingClientRect().top-y)
+ }
+}
+}
+
+function searchHome(){
+ return `<div class="search-landing"><div class="qfind">
+<form role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" autocomplete="off" aria-label="搜索衰老长寿重要问题" placeholder="搜索衰老长寿重要问题 · EN" id="findQ"><button type="button" aria-label="展开或收起问题列表" aria-expanded="false" aria-controls="hits">↓</button></form>
+<div id="hits" role="region" aria-label="研究问题检索结果" hidden></div>
+</div>
+</div>`;
+}
+function mountSearch(){
+fitSearch();
+const input=$('#findQ'),hits=$('#hits');
 const english={"healthspan": ["Can we delay multiple chronic diseases and disability together to extend healthspan?", "health span life span healthy aging longevity mortality comorbidity geroscience disease free survival centenarians"], "causes": ["Which changes drive aging and which are protective responses?", "cause effect mechanisms reverse causation causal inference hallmarks of aging"], "speed": ["How can we tell if a person's pace of aging has changed?", "slow down faster accelerated deceleration speed biological aging rate longitudinal trajectories DunedinPACE aging clock"], "trials": ["Do improvements in aging biomarkers predict health benefits from interventions?", "clinical outcomes surrogate markers randomized controlled trials RCT validation proteomic biomarkers"], "variation": ["Why do health trajectories diverge among people of the same age?", "variability population cohort divergence longitudinal aging heterogeneity"], "organs": ["Can aging in one organ accelerate aging in others?", "organ clocks multi-organ aging organ age gap cross talk asynchrony systemic coupling organ specific proteomics"], "resilience": ["Can we detect loss of resilience before functional decline?", "stress response robustness homeostasis physical function recovery capacity"], "random": ["How does random damage produce predictable aging trajectories?", "stochasticity accumulation information loss noise"], "species": ["Which findings about aging in mice apply to humans?", "animal models rodents murine comparative biology DRiDO primates worms drosophila"], "memory": ["Does aging have a memory?", "biological memory past exposure early life history frailty index DRiDO mice"], "cell_senescence": ["Which senescent cells should be removed and which are needed for tissue repair?", "cellular senescence cell clearance removal senolytic therapy senomorphic p16 p21 SASP"], "immune": ["Does immune aging drive systemic aging?", "immune system immunology T cells immune dysfunction adaptive innate immunity inflammation infection"], "inflammation": ["How does chronic low-grade inflammation lead to organ dysfunction?", "immune inflammatory markers IL6 TNF inflammaging senescence SASP"], "mitochondria": ["Why does mitochondrial dysfunction follow different aging trajectories across tissues?", "mitochondrion oxidative stress reactive oxygen species energy metabolism mtDNA mitophagy"], "proteostasis": ["How does loss of protein homeostasis progress from molecular damage to organ dysfunction?", "proteomic proteomics plasma blood proteins misfolding proteasome protein turnover 蛋白组 蛋白质组"], "autophagy": ["Can restoring autophagy improve tissue function in old age without increasing other risks?", "lysosomal degradation cellular clearance recycling mTOR protein turnover"], "epigenetics": ["Is epigenetic age change a cause, consequence or marker of aging?", "DNA methylation clocks DNAm epigenome chromatin Horvath GrimAge PhenoAge age acceleration"], "reprogramming": ["Can partial reprogramming restore tissue function while preserving cell identity?", "age reversal epigenetic reset cellular rejuvenation reverse aging"], "dna_damage": ["Which limits healthspan more, accumulating DNA damage or declining repair capacity?", "genomic instability somatic mutations genotoxic stress"], "telomere": ["When and in which cells does telomere shortening limit regeneration?", "telomeres attrition replicative senescence length"], "stemcell": ["How do stem cell exhaustion and an aging niche jointly limit regeneration?", "stem cells tissue renewal regenerative medicine depletion"], "ecm": ["How does extracellular matrix stiffening affect tissue aging and repair?", "collagen elasticity crosslinking senescence"], "metabolism": ["Does loss of metabolic flexibility precede functional decline in older adults?", "metabolomic biomarkers metabolites diabetes insulin resistance glucose obesity lipid metabolism"], "nutrient": ["Why do nutrient sensing pathways have different effects across tissues and ages?", "IGF-1 signaling rapamycin diet calorie restriction fasting growth hormone"], "microbiome": ["Do changes in the gut microbiome contribute to functional decline in later life?", "gut bacteria gut brain axis microbial metabolites diet intestinal microbiota"], "intercellular": ["How does cell communication spread local damage and impair tissue function?", "cell signaling secretome exosomes circulating factors plasma proteins"], "brain_aging": ["When does normal brain aging become pathological cognitive decline?", "memory loss neurodegeneration cognitive impairment AD PD MCI Alzheimer Parkinson dementia cognition"], "muscle": ["Why might muscle strength decline before muscle mass?", "physical performance weakness mobility exercise function sarcopenia"], "vascular": ["Where does vascular decline fit into multi-organ aging?", "arterial stiffness blood vessels cardiovascular hypertension heart"], "kidney": ["How can we distinguish normal kidney aging from early chronic kidney disease?", "renal function filtration creatinine nephrology"], "liver": ["How do changes in liver metabolism and secretion affect systemic aging?", "fatty liver metabolic dysfunction hepatocytes"], "cardiac": ["Can we detect a loss of cardiac reserve before resting measures become abnormal?", "heart failure CVD cardiovascular function"], "sex": ["How do sex and menopause shape aging trajectories and differences between organs?", "gender female male women men hormonal reproductive aging ovarian"], "genetics": ["Which genetic variants influence healthspan and through which pathways?", "heritability polygenic risk centenarian lifespan longevity genes genomics exceptional longevity"], "environment": ["How do long-term environmental and social factors shape individual aging trajectories?", "lifestyle exposure inequality education socioeconomic stress air pollution"], "circadian": ["Is circadian disruption an early sign or a driver of aging?", "sleep wake insomnia melatonin rhythm"], "exercise": ["Does exercise benefit different organs and aging phenotypes equally?", "fitness lifestyle aerobic resistance training muscle physical activity intervention"], "diet": ["When does diet extend healthspan and when does it reduce physiological reserve?", "intermittent fasting dietary restriction time restricted eating nutrition diet lifespan calorie restriction DRiDO mice"], "drugs": ["How can we assess benefits and side effects of candidate anti-aging drugs across organs?", "pharmacology antiaging therapeutics medicine treatment therapy GLP-1 semaglutide mTOR NAD supplements"], "combinations": ["Do combined aging interventions act synergistically or antagonistically?", "drug combinations exercise nutrition interactions multidomain trials"], "personal": ["Can we predict which older adults will benefit most from a specific intervention?", "personalised therapy precision medicine response treatment heterogeneity"], "multimodal": ["Can combining biological ages from different modalities capture overall health better?", "multiomics multi omics proteomics metabolomics imaging MRI AI machine learning composite clocks biological aging 蛋白组 多组学"], "clock_target": ["What do chronological age clocks and mortality risk clocks measure?", "biological age prediction survival aging clocks epigenetic clock protein aging clock proteomic age risk death lifespan 蛋白时钟"], "setpoint": ["How can we separate a stable personal baseline from long-term aging changes?", "within person longitudinal proteomics protein biomarkers repeated measures set point variation 蛋白组"], "noise": ["How can we distinguish true aging dynamics from artifacts of measurement error?", "bias reproducibility precision assay batch effect technical variation repeated measurement"], "organ_order": ["Can noisy longitudinal observations reveal the true order of organ aging?", "organ clocks sequence timing order organs first lead lag asynchronous temporal dynamics"], "cell_composition": ["How much age-related omics variation comes from shifts in cell proportions?", "single cell RNA sequencing scRNAseq cellular diversity immune cells"], "spatial": ["Which regions within an organ show the earliest signs of aging?", "spatial omics tissue atlas cellular heterogeneity single cell"], "translational": ["How can we select aging biomarkers that replicate across species and platforms?", "proteomic biomarkers proteomics plasma blood proteins replication external validation Olink SomaScan human mouse 蛋白组"], "frailty": ["Are there reversible stages and irreversible tipping points in frailty progression?", "frailty index deficit accumulation functional decline disability physical function mobility ADL"]};
 const common=new Set('what how can is a an the do does did who where which why of on from into to with for or and there by at we about are as our my when it in be older adults people affect effects than us has have could would will may your that this show me find tell research questions related role between during across'.split(' '));
 const generic=new Set('age aging longevity healthy health old ages long 衰老 长寿 健康 研究 问题 如何 能否 是否 哪些 什么 变化 影响 一个 可以 我们 之间 老年 人的 为何'.split(' '));
@@ -2696,26 +2730,51 @@ function filterQ(){
  const query=input.value.trim();
  const ranked=rankQuestions(query);
  const bilingual=/[a-z]/i.test(normKB(query));
- const render=({q,i,en})=>`<button type="button" data-question="${safe(q.id)}"><span class="qrank">${String(i+1).padStart(2,'0')}</span><span class="qtitle">${safe(q.title)}${bilingual&&en?'<small lang="en">'+safe(en)+'</small>':''}</span></button>`;
+ const render=({q,i,en})=>`<a href="#question/${encodeURIComponent(q.id)}"><span class="qrank">${String(i+1).padStart(2,'0')}</span><span class="qtitle">${safe(q.title)}${bilingual&&en?'<small lang="en">'+safe(en)+'</small>':''}</span></a>`;
  hits.innerHTML=query?'<div class="qgroup" role="status">'+ranked.length+' / '+portfolio.questions.length+' 个相关问题</div>'+ranked.map((v,i)=>(v.related&&!ranked[i-1]?.related?'<div class="qgroup">延伸问题</div>':'')+render(v)).join(''):'<div class="qgroup">优先关注 · 01–10</div>'+ranked.slice(0,10).map(render).join('')+'<div class="qgroup">更多重要问题 · '+ranked.slice(10).length+' 项</div>'+ranked.slice(10).map(render).join('');
  if(!ranked.length)hits.innerHTML='<div class="qgroup" role="status">暂无直接匹配 · 推荐浏览优先问题</div>'+idx.slice(0,10).map(render).join('');
  hits.scrollTop=0;setQOpen(true);
 }
 input.onfocus=input.oninput=filterQ;
 input.onclick=()=>{if(hits.hidden)filterQ()};
-input.form.querySelector('button').onclick=e=>{e.preventDefault();if(hits.hidden)filterQ();else setQOpen(false)};
-input.form.querySelector('button').onmousedown=e=>e.preventDefault();
-input.form.onsubmit=e=>{e.preventDefault();if(!hits.hidden&&!input.value.trim()&&document.activeElement!==input)setQOpen(false);else{filterQ();hits.querySelector('button')?.focus()}};
-$('#monitor').onkeydown=e=>{if(e.key==='Escape'){input.focus();setQOpen(false)}else if(e.key==='ArrowDown'&&e.target===input){e.preventDefault();if(hits.hidden)filterQ();hits.querySelector('button')?.focus()}else if(['ArrowDown','ArrowUp'].includes(e.key)&&hits.contains(e.target)){const buttons=[...hits.querySelectorAll('button')],i=buttons.indexOf(e.target);e.preventDefault();if(e.key==='ArrowUp'&&i===0)input.focus();else buttons[Math.max(0,Math.min(buttons.length-1,i+(e.key==='ArrowDown'?1:-1)))]?.focus()}};
-$('#monitor').onclick=e=>{
-const b=e.target.closest('button');if(!b)return;
-if(b.dataset.question&&hits.contains(b))setQOpen(false);
-if(b.hasAttribute('data-allq')){input.value='';window.scrollTo(0,0);input.focus({preventScroll:true});filterQ()}
-if(b.dataset.scroll)document.getElementById(b.dataset.scroll).scrollIntoView({block:'start'});
-if(b.dataset.pick){const y=b.getBoundingClientRect().top;picked=picked===Number(b.dataset.pick)?rows.length:Number(b.dataset.pick);paintPulse();const r=$('[data-pick="'+b.dataset.pick+'"]');r.focus({preventScroll:true});window.scrollBy(0,r.getBoundingClientRect().top-y)}
+const toggle=input.form.querySelector('button');
+toggle.onclick=()=>{if(hits.hidden)filterQ();else setQOpen(false)};
+toggle.onmousedown=e=>e.preventDefault();
+function focusFirst(){
+ if(hits.hidden)filterQ();
+ hits.querySelector('a')?.focus();
+}
+input.form.onsubmit=e=>{e.preventDefault();focusFirst()};
+$('.qfind').onkeydown=e=>{
+ if(e.isComposing)return;
+ if(e.key==='Escape'){input.focus();setQOpen(false)}
+ else if(e.key==='ArrowDown'&&e.target===input){e.preventDefault();focusFirst()}
+ else if(['ArrowDown','ArrowUp'].includes(e.key)&&hits.contains(e.target)){
+  const links=[...hits.querySelectorAll('a')],i=links.indexOf(e.target);
+  e.preventDefault();
+  if(e.key==='ArrowUp'&&i===0)input.focus();
+  else links[Math.min(links.length-1,i+(e.key==='ArrowDown'?1:-1))]?.focus();
+ }
+};
+// Restore the search only when returning to this history entry from a result.
+hits.onclick=e=>{
+ const link=e.target.closest('a');
+ if(link&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey)
+  history.replaceState({search:{value:input.value,top:hits.scrollTop,href:link.hash}},'');
+};
+const saved=history.state?.search;
+if(saved){
+ input.value=saved.value;filterQ();
+ hits.scrollTop=saved.top;
+ [...hits.querySelectorAll('a')].find(a=>a.hash===saved.href)?.focus({preventScroll:true});
+ history.replaceState(null,'');
 }
 }
-document.addEventListener('click',e=>{if($('#hits')&&!e.target.closest('.qfind,[data-allq]')){ $('#hits').hidden=true; $('#findQ')?.form.querySelector('button')?.setAttribute('aria-expanded','false') }});
+document.addEventListener('click',e=>{
+ if($('#hits')&&!e.target.closest('.qfind')){
+  $('#hits').hidden=true;$('#findQ').form.querySelector('button').setAttribute('aria-expanded','false')
+ }
+});
 const bjFormat=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
 let bjTimer,talkTimer,talkAbort;
 function updateBeijingClock(){
@@ -2830,7 +2889,7 @@ function startLiveDashboard(){
  mountTalk();
  clearInterval(cycle);clearInterval(poll);const token=++epoch;
  const el=$('#projects')||$('#kb');if(!el||!$('#sync'))return;
- if(section==='home')paintPulse();
+ if(section==='ongoing')paintPulse();
  async function syncPulse(){
  try{
  const res=await fetch('./research-live.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
@@ -2839,7 +2898,7 @@ function startLiveDashboard(){
  if(token!==epoch)return;
  if(!Array.isArray(d.projects)||!d.projects.length||!d.projects.every(p=>/^[\w-]+$/.test(p.id)&&p.title&&p.next&&p.milestones.every(m=>m.name))||!d.activities.every(a=>a.text&&Number.isFinite(Date.parse(a.date))))throw Error();
  d.activities.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
- if(JSON.stringify(d)!==JSON.stringify(liveFeed)){liveFeed=d;li=ai=0;if(section==='home')paintPulse();else drawKB()}
+ if(JSON.stringify(d)!==JSON.stringify(liveFeed)){liveFeed=d;li=ai=0;if(section==='ongoing')paintPulse();else drawKB()}
  el.classList.add('online');$('#sync').textContent='研究同步于 '+bjFormat.format(new Date())
  }catch(e){if(token===epoch){el.classList.remove('online');$('#sync').textContent='连接不可用 · 最近快照'}}
  }
@@ -2856,10 +2915,9 @@ function startLiveDashboard(){
  syncPulse();syncKB();poll=setInterval(()=>{syncPulse();syncKB()},60000);
 
 }
-function portfolioHome(){
+function ongoingPage(){
  species='全部';
- const {datasets,projects,questions,files}=portfolio;
- const jumps=[['questions',questions.length,'关键问题'],['datasets',datasets.length,'公共数据'],['cohorts',4,'受限队列'],['projects',projects.length,'在研项目']];
+ const {questions,files}=portfolio;
  return dashboardMarkup()+'<section id="cohorts" class="catalog" tabindex="-1"><div class="topic-head"><h2>受限访问队列</h2><span class="metadata">4 个队列 · 6 个分析人群</span></div><p class="deck">仅展示研究概况，不提供个体数据下载。人数按本研究纳入范围统计，UKB 三个人群有重叠，不能直接相加。</p><div class="co-grid"><details class="cohort"><summary><span class="co-name">UK Biobank</span><span class="co-site">英国 · 人群随访</span><span class="co-count"><b>35,836</b> 人　Olink 主分析</span><span class="co-text">14,766 人具备蛋白、功能和代谢三维数据。另有 1,006 人接受三次蛋白组测量。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>多维衰老与疾病风险</strong><p>主分析涵盖 11 个器官，使用 2,922 种血浆蛋白。三维交集还包括 21 项功能指标和 107 项核磁共振代谢指标。</p><p>三访共同测量 1,463 种蛋白，首末访间隔中位数为 12 年。998 人至少两次可计算器官衰老异步性（OA²），894 人三次齐全。三访与主分析有 87 人重叠。</p><p><b>访问条件　</b>通过 UK Biobank 申请，在获批项目范围内使用。</p></div></details><details class="cohort"><summary><span class="co-name">湖北 HMACS</span><span class="co-site">武汉及大悟 · 社区老年人</span><span class="co-count"><b>911</b> 人　血浆质谱蛋白组</span><span class="co-text">结合握力、步速、虚弱评分和认知评估，研究身体功能与认知衰退的关系。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>高龄人群的功能与认知</strong><p>覆盖武汉 31 个城市社区和大悟县 60 个村。血浆采用数据非依赖采集质谱（DIA-MS）测量。</p><p>905 人有认知诊断，411 人有虚弱评分。部分参与者另有 APOE 基因型及血清淀粉样蛋白、磷酸化 tau 等标志物，各项可用人数不同。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">复旦华山 HNBC</span><span class="co-site">上海 · 神经专科门诊</span><span class="co-count"><b>57</b> 人　不重复参与者</span><span class="co-text">32 人提供脑脊液，54 人提供血浆，其中 29 人同时提供两种样本。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>中枢与外周衰老</strong><p>华山医院队列包括阿尔茨海默病、帕金森病患者及神经科对照。两种体液均有蛋白组和代谢组测量。</p><p>质控后脑脊液保留 1,011 种蛋白，血浆保留 1,931 种。比较同一个人的中枢与外周信号时，应以配对样本为准。</p><p><b>访问条件　</b>须经研究团队及所属机构审批，并遵守数据使用协议。</p></div></details><details class="cohort"><summary><span class="co-name">北京社区 CMCS</span><span class="co-site">北京 · 18 年纵向随访</span><span class="co-count"><b>2,621</b> 人　蛋白组子队列</span><span class="co-text">四轮共 5,458 份血浆样本，527 人四次测量齐全。</span><span class="co-action">研究范围与访问条件</span></summary><div class="co-body"><strong>个体衰老轨迹与长期结局</strong><p>中国多省市队列研究的北京社区蛋白组子队列。采用 SomaScan 11K 平台，共 10,776 个适配体。</p><p>按本研究分析范围，2002、2007、2012 和 2020 年分别有 2,621、1,056、1,048 和 733 人。可结合死亡、心力衰竭和心血管事件研究长期轨迹。</p><p><b>访问条件　</b>须向 CMCS 数据访问委员会申请。</p></div></details></div></section>'+
  '<div class="home-columns"><section id="questions" class="catalog" tabindex="-1"><div class="topic-head"><h2>衰老长寿重要问题</h2></div><p class="deck">前 10 位为当前优先关注问题，其余为持续维护的候选方向。点击查看研究思路、候选数据与文献。</p><div class="topics">'+
  questions.map((q,i)=>'<button class="topic" data-question="'+q.id+'"><span class="discipline"><span class="priority">'+String(i+1).padStart(2,"0")+'</span>'+q.area+'</span><span class="question-label"><b>'+safe(q.title)+'</b><span>'+safe(q.summary)+'</span></span><span class="plus" aria-hidden="true">+</span></button>').join('')+
@@ -2874,19 +2932,30 @@ function openRecord(caption,title,body){
  $('#modalTitle').focus({preventScroll:true});
  dialog.scrollTop=0;
 }
-function chapter(h,content){return '<section><h3>'+h+'</h3>'+content+'</section>'}
-function connections(ps){
+function chapter(h,content,tag='h3'){return '<section><'+tag+'>'+h+'</'+tag+'>'+content+'</section>'}
+function connections(ps,tag='h3'){
  return ps.length?chapter('关联课题','<div class="sources">'+ps.map(p=>{
    let r=runs.find(x=>x.id===p.run);
    return '<a class="textlink" href="'+path('project',r.id)+'">'+r.id+' · '+safe(r.title)+'</a><span class="status '+r.route+'">'+r.status+'</span>'
- }).join('')+'</div>'):'';
+ }).join('')+'</div>',tag):'';
+}
+function questionBody(q,tag='h3'){
+ const part=(heading,body)=>chapter(heading,body,tag);
+ return part('难点在哪里','<p>'+safe(q.why)+'</p>')+
+ part('怎样检验','<p>'+safe(q.test)+'</p>')+
+ connections(portfolio.projects.filter(p=>p.question===q.id),tag)+
+ part('可用于探索的现有数据','<div class="sources">'+(q.datasets.map(d=>itemLink('dataset',d,byId(portfolio.datasets,d).name)).join('')||'<span>候选公开数据待核查</span>')+'</div><p class="caption">各资源只能检验问题的一部分，需结合具体研究设计判断。</p>')+
+ part('代表文献','<div class="sources">'+(q.refs.map(([journal,doi])=>paperLink(journal,'https://doi.org/'+doi)).join('')||'<span>代表文献待补充核查</span>')+'</div>');
 }
 function showQuestion(id){
  const q=byId(portfolio.questions,id);
- openRecord('关键问题 · '+q.area,q.title,chapter('难点在哪里','<p>'+safe(q.why)+'</p>')+chapter('怎样检验','<p>'+safe(q.test)+'</p>')+
- connections(portfolio.projects.filter(p=>p.question===id))+
- chapter('可用于探索的现有数据','<div class="sources">'+(q.datasets.map(d=>itemLink('dataset',d,byId(portfolio.datasets,d).name)).join('')||'<span>候选公开数据待核查</span>')+'</div><p class="caption">各资源只能检验问题的一部分，需结合具体研究设计判断。</p>')+
- chapter('代表文献','<div class="sources">'+(q.refs.map(([journal,doi])=>paperLink(journal,'https://doi.org/'+doi)).join('')||'<span>代表文献待补充核查</span>')+'</div>'));
+ openRecord('关键问题 · '+safe(q.area),q.title,questionBody(q))
+}
+function questionPage(q){
+ return `<article class="question-page">
+ <div class="intro"><div class="eyebrow">关键问题 · ${safe(q.area)}</div>
+ <h1>${safe(q.title)}</h1><p>${safe(q.summary)}</p></div>
+ <div class="recordBody">${questionBody(q,'h2')}</div></article>`;
 }
 function showData(id){
  const d=byId(portfolio.datasets,id);
@@ -2901,7 +2970,7 @@ function inventory(){
  const f=portfolio.files;
  openRecord('公共数据 · '+date(f.checked),'数据范围与来源',
   '<p>12 月 19 日的下载索引共 '+f.total+' 个文件与分卷，合计 '+disk(corpusBytes)+'，含三个工具脚本。已逐项核对文件库中的文件名和大小。</p>'+
-  chapter('资源如何计数','<p>首页按可分析的数据类型分组。一个资源可能分成多卷，一个压缩包也可能包含多项资源。DRiDO 的两个来源合并展示。Luciano 随访来自后续 A01 工作目录，未计入上述容量。</p>')+
+  chapter('资源如何计数','<p>公共数据按可分析的数据类型分组。一个资源可能分成多卷，一个压缩包也可能包含多项资源。DRiDO 的两个来源合并展示。Luciano 随访来自后续 A01 工作目录，未计入上述容量。</p>')+
   chapter('已完成的检查','<p>三个压缩包可正常读取。人类和小鼠核心包中的 169 个文件与原清单校验值一致。A01 的五份输入文件也通过校验。本次未重新下载并合并大型矩阵分卷。</p>')+
   chapter('数据访问','<p>各数据条目附有原始研究或公开数据入口。请按照数据提供方的要求使用。课题报告、分析代码和复现包可在“文件归档”下载。</p>'));
 }
@@ -2974,8 +3043,8 @@ const file=n=>{
 const saveAs=n=>n===run.id+'-log.md'?run.id+'-迭代日志.md':n;
 const dl=(n,label,cls='textlink')=>'<a class="'+cls+'" href="'+file(n)+'" download="'+saveAs(n)+'">'+label+'</a>';
 let run=runs[0], section='home', filter='全部', query='', gainMode='批次', sortKey='default';
-const pages={library:'知识库',home:'健康长寿研究总览',project:'课题详情',log:'迭代日志',analysis:'数据分析',files:'文件归档'};
-const path=(section,id=run.id)=>section==='library'?'#library/papers':section==='home'?'#home':'#'+section+'/'+id;
+const pages={library:'知识库',home:'首页',ongoing:'在研课题',question:'关键问题',project:'课题详情',log:'迭代日志',analysis:'数据分析',files:'文件归档'};
+const path=(section,id=run.id)=>section==='library'?'#library/papers':['home','ongoing'].includes(section)?'#'+section:'#'+section+'/'+id;
 function badge(){
  return '<span class="status '+run.route+'">'+(run.route==='HOLD'?icon('pause',14):'')+run.status+'</span>'
 }
@@ -3094,14 +3163,13 @@ function fitSearch(){
 }
 window.visualViewport?.addEventListener('resize',fitSearch);
 window.visualViewport?.addEventListener('scroll',fitSearch);
-document.getElementById('toOngoing').onclick=()=>{
- const target=document.getElementById('ongoing');
- if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
-};
+$('.skip').onclick=e=>{e.preventDefault();$('main').focus()};
 function render(){
  const [route,args]=location.hash.slice(1).split('?'),[name,id]=route.split('/');
- if(name==='content'&&$('main h1')&&!$('.fallback')){$('main').focus();return}
- section=Object.hasOwn(pages,name)?name:'home';document.body.classList.toggle('dashboard',section==='home');
+ const question=name==='question'&&byId(portfolio.questions,id);
+ section=Object.hasOwn(pages,name)&&(name!=='question'||question)?name:'home';
+ document.body.classList.toggle('dashboard',section==='home'||section==='ongoing');
+ document.body.classList.toggle('landing',section==='home');
  run=runs.find(x=>x.id===id)||runs[0];
  filter='全部';query='';gainMode='批次';sortKey='default';
  if($('#details').open)$('#details').close();
@@ -3110,10 +3178,12 @@ function render(){
    if(section===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
    a.href=path(page);
  });
- document.title=section==='home'?'Towards Healthy Longevity':pages[section]+' · '+run.id+' | Towards Healthy Longevity';
- $('main').innerHTML=({library:libraryPage,home:portfolioHome,project,log:logs,analysis:results,files:archive})[section]();
- if(section==='library'){document.title='知识库 · Towards Healthy Longevity';drawKB();$('#kbSearch').oninput=drawKB;$('#kbOrder').onchange=drawKB;}
- $('#update').textContent=section==='library'?'Towards Healthy Longevity · 公开知识库':'记录更新于 '+date(section==='home'?portfolio.files.checked:run.updated);
+ const title=question?question.title:['ongoing','library'].includes(section)?pages[section]:pages[section]+' · '+run.id;
+ document.title=section==='home'?'Towards Healthy Longevity':title+' | Towards Healthy Longevity';
+ $('main').innerHTML=({home:searchHome,ongoing:ongoingPage,question:questionPage,library:libraryPage,project,log:logs,analysis:results,files:archive})[section](question);
+ if(section==='home')mountSearch();
+ if(section==='library'){drawKB();$('#kbSearch').oninput=drawKB;$('#kbOrder').onchange=drawKB;}
+ $('#update').textContent=section==='library'?'Towards Healthy Longevity · 公开知识库':'记录更新于 '+date(['ongoing','question'].includes(section)?portfolio.files.checked:run.updated);
  drawLoop();gain();models();files();
  if($('#query'))$('#query').oninput=e=>{query=e.target.value;files()};
  if($('#round'))$('#round').onchange=e=>{location.hash=path(section,e.target.value)};
