@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Towards Healthy Longevity 健康长寿研究。探索衰老机制、功能衰退与健康寿命，查阅关键问题、公共数据和在研项目。">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NCAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjk1MmRjIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPHBhdGggZD0iTTI2IDE4QzIwIDEwIDE3IDYgMTIuNSA2IDYgNiAyIDExIDIgMThTNiAzMCAxMi41IDMwQzIzIDMwIDMxIDYgNDEuNSA2IDQ4IDYgNTIgMTEgNTIgMThTNDggMzAgNDEuNSAzMEMzNyAzMCAzNCAyNiAzMSAyMiIvPgo8L3N2Zz4K">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNC4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBzdHJva2U9IiMxMDNFNDIiIGQ9Ik0yNiA0LjFBMjAgMjAgMCAxIDAgNDMuOSAyMiIvPgo8cGF0aCBzdHJva2U9IiMwOTdDNzYiIGQ9Ik0yMyAxMS41QTEyLjYgMTIuNiAwIDEgMCAzNi41IDI1Ii8+CjxwYXRoIHN0cm9rZT0iIzE1QUE5MCIgZD0iTTI0IDE4LjdBNS4zIDUuMyAwIDEgMCAyOS4zIDI0Ii8+CjwvZz48Y2lyY2xlIGN4PSIzNyIgY3k9IjExIiByPSI1LjEiIGZpbGw9IiMxMkFDODkiLz48L3N2Zz4=">
 
 <title>Towards Healthy Longevity</title>
 <meta name="application-name" content="Towards Healthy Longevity">
@@ -603,12 +603,24 @@ body.dashboard .header-inner{width:100%;height:auto;padding:16px clamp(16px,3.2v
  .search-landing #hits{max-height:calc(var(--q-height,100dvh) - 138px)}
  .dashboard .topics{max-height:60vh}
 }
+.header-inner a.brand img{height:auto;aspect-ratio:1;flex:none}
+body.dashboard .header-inner{flex-wrap:nowrap;align-items:center;justify-content:space-between}
+body.dashboard header a.brand{display:inline-flex;align-items:center;order:-1;min-height:44px;gap:10px;font:600 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#152d30;text-decoration:none}
+body.dashboard header a.brand img{width:38px}
+@media(max-width:650px),(max-height:550px){body.dashboard .header-inner{padding:8px 14px}}
+@media(max-width:560px){
+ body.dashboard header a.brand{gap:6px;font-size:20px;letter-spacing:-.02em}
+ body.dashboard header a.brand span{display:none}
+ body.dashboard header a.brand:after{content:"THL"}
+ body.dashboard header a.brand img{width:32px}
+}
+@media(max-width:300px){body.dashboard header a.brand:after{content:none}}
 </style></head>
 <body>
 <a class="skip" href="#content">跳至正文</a>
 <header><div class="wrap header-inner">
 <div class="home-nav" role="navigation" aria-label="首页导航"><a href="#library/papers">知识库</a><button type="button" id="toOngoing" aria-controls="ongoing">在研课题</button></div>
-<a href="#home" class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NCAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjk1MmRjIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPHBhdGggZD0iTTI2IDE4QzIwIDEwIDE3IDYgMTIuNSA2IDYgNiAyIDExIDIgMThTNiAzMCAxMi41IDMwQzIzIDMwIDMxIDYgNDEuNSA2IDQ4IDYgNTIgMTEgNTIgMThTNDggMzAgNDEuNSAzMEMzNyAzMCAzNCAyNiAzMSAyMiIvPgo8L3N2Zz4K" width="41" height="28" alt=""><span lang="en">Towards Healthy Longevity</span></a>
+<a href="#home" class="brand" aria-label="Towards Healthy Longevity 首页"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNC4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgo8cGF0aCBzdHJva2U9IiMxMDNFNDIiIGQ9Ik0yNiA0LjFBMjAgMjAgMCAxIDAgNDMuOSAyMiIvPgo8cGF0aCBzdHJva2U9IiMwOTdDNzYiIGQ9Ik0yMyAxMS41QTEyLjYgMTIuNiAwIDEgMCAzNi41IDI1Ii8+CjxwYXRoIHN0cm9rZT0iIzE1QUE5MCIgZD0iTTI0IDE4LjdBNS4zIDUuMyAwIDEgMCAyOS4zIDI0Ii8+CjwvZz48Y2lyY2xlIGN4PSIzNyIgY3k9IjExIiByPSI1LjEiIGZpbGw9IiMxMkFDODkiLz48L3N2Zz4=" width="40" height="40" alt=""><span lang="en">Towards Healthy Longevity</span></a>
 <nav aria-label="项目导航">
 <a href="#home">首页</a><a href="#library">知识库</a><a href="#project">课题详情</a><a href="#log">迭代日志</a><a href="#analysis">数据分析</a><a href="#files">文件归档</a>
 </nav>
